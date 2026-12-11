@@ -1,0 +1,179 @@
+/* life.log app. Every selector is scoped under .app-life (window body, peek card, and the lightbox
+   overlay, which is appended to <body> with the same class). Guide: docs/LIFE.md. */
+
+.app-life p, .app-life h3, .app-life h4, .app-life figure, .app-life ol { margin: 0; }
+.app-life .lf-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.app-life .lf-label { font: 600 .66rem/1.4 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--bar); }
+.app-life .lf-gap { color: rgba(20, 24, 58, .68); font-style: italic; }
+
+/* track tints: one variable, used by tags, chips, card stripes and peek pills */
+.app-life .lf-tint-white { --lf-tint: #fff; }
+.app-life .lf-tint-pink { --lf-tint: var(--note); }
+.app-life .lf-tint-blue { --lf-tint: var(--blue); }
+.app-life .lf-tint-yellow { --lf-tint: var(--wall); }
+.app-life .lf-tint-mint { --lf-tint: var(--screen); }
+
+/* ---------- header + controls ---------- */
+.app-life .lf-head { display: flex; flex-direction: column; gap: 4px; }
+.app-life .lf-intro { font-size: .9rem; line-height: 1.45; }
+.app-life .lf-profiles { gap: 6px; }
+
+.app-life .lf-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.app-life .lf-chip {
+  display: inline-flex; align-items: center; gap: 6px; max-width: 100%;
+  font: 600 .74rem/1.3 var(--font-mono); color: var(--ink); text-align: left;
+  padding: 5px 9px; border: 2px solid var(--ink); border-radius: 999px;
+  background: var(--lf-tint, #fff); cursor: pointer;
+}
+.app-life .lf-chip__n { font-weight: 500; opacity: .75; }
+.app-life .lf-chip:hover { box-shadow: var(--shadow-sm); }
+.app-life .lf-chip[aria-pressed="true"] { background: var(--ink); color: var(--win); box-shadow: 3px 3px 0 var(--wall); }
+
+.app-life .lf-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.app-life .lf-toggle {
+  display: inline-flex; align-items: center; gap: 8px; padding: 4px 2px;
+  font: 600 .76rem/1.3 var(--font-mono); color: var(--ink); background: none; border: 0; cursor: pointer;
+}
+.app-life .lf-toggle__box { width: 16px; height: 16px; flex: none; border: 2px solid var(--ink); background: #fff; }
+.app-life .lf-toggle[aria-pressed="true"] .lf-toggle__box { background: var(--note); box-shadow: inset 0 0 0 2px #fff; }
+.app-life .lf-count { font-family: var(--font-mono); }
+
+/* ---------- timeline ---------- */
+.app-life .lf-timeline { display: flex; flex-direction: column; gap: 8px; }
+.app-life .lf-year { color: var(--bar); font-size: 1.5rem; border-bottom: 2px solid var(--ink); padding-bottom: 2px; margin-top: 4px; }
+.app-life .lf-year--none { color: rgba(20, 24, 58, .68); border-bottom-style: dashed; font-size: 1.15rem; }
+.app-life .lf-year__sub { font-family: var(--font-mono); font-size: .72rem; }
+.app-life .lf-list { list-style: none; padding: 0 0 0 12px; display: flex; flex-direction: column; gap: 10px; border-left: 2px solid var(--ink); }
+.app-life .lf-item { min-width: 0; }
+.app-life .lf-empty { font-weight: 500; }
+
+.app-life .lf-card {
+  position: relative; display: flex; flex-direction: column; gap: 6px; min-width: 0;
+  padding: 10px 12px 12px 18px; overflow-wrap: anywhere;
+  background: #fff; border: 2px solid var(--ink); box-shadow: var(--shadow-sm);
+}
+.app-life .lf-card::before {   /* track stripe */
+  content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 6px;
+  background: var(--lf-tint, var(--wall)); border-right: 2px solid var(--ink);
+}
+.app-life .lf-card::after {    /* the dot on the timeline rail */
+  content: ""; position: absolute; left: -21px; top: 12px; width: 10px; height: 10px;
+  background: var(--lf-tint, var(--wall)); border: 2px solid var(--ink); border-radius: 50%;
+}
+.app-life .lf-card.is-highlight { box-shadow: 5px 5px 0 var(--note); }
+.app-life .lf-card.is-planned { border-style: dashed; box-shadow: none; }
+/* a known gap: dashed, striped, quieter. Still readable (text stays above 4.5:1). */
+.app-life .lf-card.is-todo {
+  border-style: dashed; box-shadow: none; color: rgba(20, 24, 58, .74);
+  background: repeating-linear-gradient(135deg, #fbf8ea 0 8px, #f3efdc 8px 16px);
+}
+.app-life .lf-card.is-todo::before { background: transparent; border-right-style: dashed; }
+.app-life .lf-card.is-todo::after { background: var(--win); }
+
+.app-life .lf-card__meta { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+.app-life .lf-tag { background: var(--lf-tint, var(--wall)); white-space: normal; }
+.app-life .lf-tag--hi { background: var(--note); }
+.app-life .lf-tag--todo { background: #fff; }
+.app-life .lf-card__when { font: 600 .76rem/1.4 var(--font-mono); }
+.app-life .lf-card__when .os-muted { font-weight: 500; font-size: .7rem; }
+.app-life .lf-card__title { font: 700 1.02rem/1.25 var(--font-body); }
+.app-life .lf-card__place { font-size: .82rem; }
+.app-life .lf-card__text { font-size: .9rem; line-height: 1.5; white-space: pre-line; }
+.app-life .lf-card__caveat { font: 500 .72rem/1.45 var(--font-mono); padding: 5px 8px; border: 2px dashed rgba(20, 24, 58, .5); background: #fff7d6; }
+
+/* ---------- pictures (pattern underneath, image on top, never a broken icon) ---------- */
+.app-life .lf-pic { position: relative; display: block; width: 100%; height: 100%; overflow: hidden; background-color: var(--blue); }
+.app-life .lf-pat-0 { background-color: var(--blue); background-image: radial-gradient(rgba(20, 24, 58, .28) 2px, transparent 2px); background-size: 12px 12px; }
+.app-life .lf-pat-1 { background-color: #ffe27a; background-image: repeating-linear-gradient(45deg, rgba(20, 24, 58, .16) 0 4px, transparent 4px 12px); }
+.app-life .lf-pat-2 { background-color: var(--note); background-image: linear-gradient(rgba(20, 24, 58, .16) 2px, transparent 2px), linear-gradient(90deg, rgba(20, 24, 58, .16) 2px, transparent 2px); background-size: 14px 14px; }
+.app-life .lf-pat-3 { background-color: var(--screen); background-image: repeating-linear-gradient(-45deg, rgba(20, 24, 58, .14) 0 2px, transparent 2px 9px), repeating-linear-gradient(45deg, rgba(20, 24, 58, .14) 0 2px, transparent 2px 9px); }
+.app-life .lf-pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; }
+.app-life .lf-pic.has-img img { opacity: 1; }
+.app-life .lf-pic__none {
+  position: absolute; inset: 0; display: grid; place-items: center; text-align: center; padding: 6px;
+  font: 600 .66rem/1.3 var(--font-mono); color: var(--ink);
+}
+.app-life .lf-pic__none:empty { display: none; }
+.app-life .lf-pic.has-img .lf-pic__none { display: none; }
+
+.app-life .lf-thumbs { display: flex; gap: 6px; overflow-x: auto; padding: 2px 2px 6px; }
+.app-life .lf-thumb { flex: none; width: 76px; height: 76px; padding: 0; border: 2px solid var(--ink); background: #fff; cursor: pointer; }
+.app-life .lf-thumb:hover { box-shadow: var(--shadow-sm); }
+
+/* ---------- saved Instagram / Threads post ---------- */
+.app-life .lf-snap { display: flex; flex-direction: column; gap: 6px; padding: 8px; border: 2px solid var(--ink); background: var(--win); }
+.app-life .lf-card.is-todo .lf-snap { border-style: dashed; background: transparent; }
+.app-life .lf-snap__head { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
+.app-life .lf-snap__author { font: 700 .78rem var(--font-mono); }
+.app-life .lf-snap__shot { display: block; width: 100%; max-width: 280px; aspect-ratio: 4 / 5; padding: 0; border: 2px solid var(--ink); background: #fff; }
+.app-life button.lf-snap__shot { cursor: zoom-in; }
+.app-life .lf-snap__shot .lf-pic img { object-fit: contain; background: #fff; }   /* a screenshot must never be cropped */
+.app-life .lf-card.is-todo .lf-snap__shot { aspect-ratio: 16 / 7; border-style: dashed; opacity: .8; }
+.app-life .lf-snap__cap { font-size: .88rem; line-height: 1.5; white-space: pre-wrap; border-left: 4px solid var(--note); padding: 2px 0 2px 10px; }
+
+/* ---------- YouTube ---------- */
+.app-life .lf-yt { display: flex; flex-direction: column; gap: 6px; }
+.app-life .lf-yt__frame { position: relative; width: 100%; aspect-ratio: 16 / 9; border: 2px solid var(--ink); background: var(--ink); overflow: hidden; }
+.app-life .lf-card.is-todo .lf-yt__frame { aspect-ratio: 16 / 7; border-style: dashed; opacity: .8; }
+.app-life .lf-yt__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.app-life .lf-yt__play { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: pointer; }
+.app-life .lf-yt__btn {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  display: inline-flex; align-items: center; gap: 8px; white-space: nowrap;
+  font: 700 .8rem var(--font-mono); color: var(--ink);
+  background: var(--wall); border: 2px solid var(--ink); box-shadow: var(--shadow-sm); padding: 7px 12px;
+}
+.app-life .lf-yt__tri { width: 0; height: 0; border-style: solid; border-width: 6px 0 6px 10px; border-color: transparent transparent transparent var(--ink); }
+.app-life .lf-yt__play:focus-visible { outline-offset: -5px; outline-color: var(--wall); }
+
+/* ---------- lightbox (on <body>) ---------- */
+.app-life.lf-lb {
+  position: fixed; inset: 0; z-index: 9700;
+  display: flex; align-items: center; justify-content: center; padding: 12px;
+  background: rgba(20, 24, 58, .82);
+  overflow-y: auto; overscroll-behavior: contain;
+}
+.app-life .lf-lb__panel {
+  width: min(640px, 100%); max-height: 100%; overflow-y: auto; margin: auto;
+  display: flex; flex-direction: column; gap: 10px;
+  background: var(--win); color: var(--ink); border: 2px solid var(--ink); box-shadow: 8px 8px 0 var(--wall);
+  padding: 0 12px 12px; font-size: .9rem; overflow-wrap: anywhere; outline: none;
+}
+.app-life .lf-lb__bar {
+  position: sticky; top: 0; z-index: 1; margin: 0 -12px; padding: 5px 8px 5px 10px;
+  display: flex; align-items: center; gap: 8px; background: var(--bar); color: #fff;
+}
+.app-life .lf-lb__bar :focus-visible { outline-color: var(--wall); }
+.app-life .lf-lb__count { flex: 1; font: 700 .9rem var(--font-pixel); }
+.app-life .lf-lb__stage { height: min(56vh, 460px); border: 2px solid var(--ink); background: var(--ink); }
+.app-life .lf-lb__stage .lf-pic img { object-fit: contain; background: var(--ink); }
+.app-life .lf-lb__stage .lf-pic__none { font-size: .8rem; padding: 16px; }
+.app-life .lf-lb__title { font-size: 1.05rem; }
+.app-life .lf-lb__nav { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.app-life .lf-lb__keys { text-align: center; font-family: var(--font-mono); font-size: .68rem; }
+
+/* ---------- peek card ---------- */
+/* the card clips at about 220px tall, so these stay tiny */
+.app-life .lf-peek__tracks { display: flex; flex-wrap: wrap; gap: 3px; }
+.app-life .lf-peek__track { font: 500 .62rem/1.25 var(--font-mono); padding: 0 5px; border: 1px solid var(--ink); border-radius: 999px; background: var(--lf-tint, #fff); }
+.app-life .lf-peek__last { font: 500 .72rem/1.4 var(--font-mono); background: var(--ink); color: var(--screen); padding: 5px 7px; }
+.app-life .lf-peek__last .lf-label { color: var(--wall); }
+
+/* ---------- small screens ---------- */
+@media (max-width: 760px) {
+  .app-life .lf-chip { padding: 9px 12px; }
+  .app-life .lf-toggle { padding: 9px 2px; }
+}
+@media (max-width: 420px) {
+  .app-life .lf-lb__keys { display: none; }
+  .app-life.lf-lb { padding: 8px; align-items: flex-start; }
+  .app-life .lf-lb__stage { height: 48vh; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .app-life .lf-chip, .app-life .lf-thumb { transition: box-shadow .12s ease, background-color .12s ease; }
+  .app-life .lf-pic img { transition: opacity .15s ease; }
+  .app-life .lf-lb__panel { animation: lf-pop .16s ease-out; }
+  @keyframes lf-pop { from { transform: translateY(8px) scale(.97); opacity: 0; } to { transform: none; opacity: 1; } }
+}
+

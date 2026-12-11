@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (Analytics, property "capacitator.github.io" in sufalncut@gmail.com) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PSPFVVN2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page not found (404) · Sufal OS</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#14183a">
+<link rel="icon" href="/img/sufal-face.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=IBM+Plex+Mono:wght@500;700&amp;family=Pixelify+Sans:wght@700&amp;display=swap">
+<!-- Self-contained on purpose: a 404 can be served from any path, so no relative CSS/JS files and every link starts with "/". -->
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:grid;place-items:center;padding:16px;
+    background:#ffc83d radial-gradient(rgba(20,24,58,.13) 1.5px,transparent 1.5px) 0 0/18px 18px;
+    color:#14183a;font:16px/1.5 "DM Sans",system-ui,sans-serif}
+  .win{width:100%;max-width:460px;background:#fffdf5;border:2px solid #14183a;box-shadow:6px 6px 0 #14183a}
+  .bar{background:#2a37b8;color:#fff;font:700 .95rem "Pixelify Sans",ui-monospace,monospace;padding:5px 10px}
+  .in{padding:16px;display:grid;gap:12px}
+  .screen{background:#14183a;color:#b8ffd0;font:700 1.1rem "IBM Plex Mono",ui-monospace,monospace;padding:12px;overflow-wrap:anywhere}
+  h1{font:700 1.5rem/1.2 "Pixelify Sans",ui-monospace,monospace;margin:0}
+  h2{font:700 1.05rem/1.2 "Pixelify Sans",ui-monospace,monospace;margin:4px 0 0;padding-top:12px;border-top:2px dashed rgba(20,24,58,.3)}
+  p{margin:0}
+  a.btn{justify-self:start;font:700 .9rem "IBM Plex Mono",ui-monospace,monospace;color:#14183a;background:#ffc83d;
+    border:2px solid #14183a;box-shadow:3px 3px 0 #14183a;padding:8px 12px;text-decoration:none}
+  a.btn:hover{transform:translate(-1px,-2px);box-shadow:5px 6px 0 #14183a}
+  a.btn:focus-visible,.list a:focus-visible{outline:3px solid #2a37b8;outline-offset:2px}
+  .guess{border:2px dashed #14183a;background:#fff;padding:8px 10px;font:500 .85rem/1.45 "IBM Plex Mono",ui-monospace,monospace;overflow-wrap:anywhere}
+  .list{list-style:none;margin:0;padding:0;display:grid;gap:2px;font-size:.95rem}
+  .list a{display:inline-block;padding:5px 0;color:#2a37b8;font-weight:700;text-underline-offset:2px}
+  .list a:hover{background:#2a37b8;color:#fff;text-decoration:none}
+  .zh{font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei","Heiti TC",sans-serif;font-size:.9rem}
+  .zh a{color:#14183a;font-weight:700}
+  @media (prefers-reduced-motion:no-preference){a.btn{transition:transform .12s,box-shadow .12s}}
+</style>
+</head>
+<body>
+<main class="win">
+  <div class="bar">error.exe</div>
+  <div class="in">
+    <div class="screen">404 = 405 (trust me)</div>
+    <h1>This page does not exist.</h1>
+    <p>Either you typed it wrong, or I never built it. Honestly, both are very possible. I'm an organising freak with an unorganised life.</p>
+    <p class="guess" id="guess" hidden></p>
+    <a class="btn" href="/">Back to the desktop</a>
+    <h2>Pages that do exist</h2>
+    <ul class="list">
+      <li><a href="/about/">About</a>: who I am, and a timeline.</li>
+      <li><a href="/life/">Life log</a>: everything I have done that has a date.</li>
+      <li><a href="/writing/">Writing</a> and <a href="/poems/">poems</a>.</li>
+      <li><a href="/now/">Now</a>: what I am doing at the moment.</li>
+      <li><a href="/pro/">The serious CV</a>, for employers.</li>
+      <li><a href="/links.html">All my links</a> in one list.</li>
+      <li><a href="/sasta/">Sasta</a>: flight price finder.</li>
+      <li><a href="/sasta/saman/">Sasta saman</a>: shopping and grocery price finder.</li>
+      <li><a href="/flights/">Sasti Flight</a>: flight search with card offers.</li>
+      <li><a href="https://capacitator.github.io/taiwan-tools/">Taiwan Tools</a>: calculators for foreigners in Taiwan.</li>
+    </ul>
+    <p class="zh" lang="zh-Hant">這一頁不存在。<a href="/?lang=zh">回到桌面（中文版）</a></p>
+  </div>
+</main>
+<script>
+// If the address looks like one of the desktop apps (/about, /chai.html, /terminal ...), offer that window.
+(function () {
+  var APPS = { about: 'about', life: 'life', writing: 'writing', poems: 'poems', poem: 'poems', now: 'now', links: 'links', link: 'links',
+    miscalc: 'miscalc', miscalculator: 'miscalc', calculator: 'miscalc', memories: 'memories', photos: 'memories', book: 'book',
+    coffee: 'coffee', chai: 'coffee', tip: 'coffee', shop: 'shop', mandarin: 'mandarin', chinese: 'mandarin', terminal: 'terminal',
+    readme: 'readme', trash: 'trash' };
+  var PAGES = { cv: '/pro/', resume: '/pro/', flight: '/flights/', sasti: '/flights/', saman: '/sasta/saman/', shopping: '/sasta/saman/',
+    grocery: '/sasta/saman/' };
+  var parts = String(location.pathname || '').toLowerCase().split('/').filter(Boolean);
+  var last = (parts[parts.length - 1] || '').replace(/\.[a-z0-9]+$/, '').replace(/[^a-z0-9-]/g, '');
+  var box = document.getElementById('guess');
+  var has = Object.prototype.hasOwnProperty;   // so /constructor or /valueOf does not match a built-in
+  var to = has.call(APPS, last) ? '/#' + APPS[last] : has.call(PAGES, last) ? PAGES[last] : '';
+  if (!box || !to) return;
+  var a = document.createElement('a');
+  a.href = to;
+  a.textContent = 'capacitator.github.io' + to;
+  box.appendChild(document.createTextNode('Were you looking for '));
+  box.appendChild(a);
+  box.appendChild(document.createTextNode('?'));
+  box.hidden = false;
+})();
+</script>
+</body>
+</html>

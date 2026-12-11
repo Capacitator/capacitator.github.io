@@ -1,0 +1,26 @@
+Sasti Flight
+Copyright (c) 2026 Sufal Chhabra. All rights reserved.
+
+This covers everything in this folder: the page, its text, the search parser,
+the link builders, the card-offer calculator, the airport list as arranged here
+and the offer data as compiled here.
+
+You are welcome to use the page. You may read the code to learn from it.
+You may not copy, republish, resell or host this code or text, in whole or in
+part, or build a product from it, without written permission from the author.
+
+Permission requests: sufalkchhabra@gmail.com
+
+Not covered, because they are not mine:
+- The names and trademarks of the flight sites, banks and airlines mentioned.
+  They belong to their owners and appear only to say where a link goes or
+  whose offer is being described.
+- Card offers and prices. Those are the sellers' and banks' own; each one
+  links to its source.
+- Exchange rates: European Central Bank reference rates, served by the open
+  source Frankfurter project (frankfurter.dev).
+- Fonts: DM Sans, IBM Plex Mono and Pixelify Sans, each under the SIL Open
+  Font License, loaded from Google Fonts.
+
+The page is provided as it is, with no warranty. Check every price and offer
+on the seller's own site before you pay.

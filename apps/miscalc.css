@@ -1,0 +1,12 @@
+/* miscalc.exe styles. Every selector starts with .app-miscalc (the window body and the peek card both carry it).
+   This is the reference pair with apps/miscalc.js: copy both when you add an app. */
+.app-miscalc .mc-screen { display: flex; flex-direction: column; justify-content: flex-end; gap: 2px; }
+.app-miscalc .mc-screen small { font: 500 .68rem var(--font-mono); opacity: .7; letter-spacing: .06em; text-transform: uppercase; }
+.app-miscalc .mc-screen[data-kind="roast"] { color: var(--note); }
+.app-miscalc .mc-screen[data-kind="error"] { color: var(--wall); }
+.app-miscalc .mc-keys { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 7px; }
+.app-miscalc .mc-keys .os-btn { padding: 9px 0; font-size: 1rem; }
+.app-miscalc .mc-op { background: var(--blue); }
+
+/* inside the hover peek card */
+.app-miscalc--peek .mc-screen { font-size: .92rem; min-height: 0; padding: 9px; }

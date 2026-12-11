@@ -1,0 +1,1431 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Built by tools/build_pages.py from site/data/writing.json and site/data/life.json. Do not edit by hand. -->
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+<title>Sufal: writing and life log</title>
+<subtitle>Substack posts, YouTube videos and life-log entries by Sufal Chhabra, newest first.</subtitle>
+<id>https://capacitator.github.io/feed.xml</id>
+<link rel="self" type="application/atom+xml" href="https://capacitator.github.io/feed.xml"/>
+<link rel="alternate" type="text/html" href="https://capacitator.github.io/life/"/>
+<updated>2026-11-28T00:00:00Z</updated>
+<author><name>Sufal Chhabra</name><uri>https://capacitator.github.io/about/</uri></author>
+<icon>https://capacitator.github.io/img/sufal-face.jpg</icon>
+<entry>
+<title>Started building this website</title>
+<id>https://capacitator.github.io/life/#chapter-website</id>
+<link rel="alternate" type="text/html" href="https://capacitator.github.io/life/#chapter-website"/>
+<published>2026-11-28T00:00:00Z</published>
+<updated>2026-11-28T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Sufal OS, the formal CV page and this life log, all in one weekend.</summary>
+</entry>
+<entry>
+<title>Indian's experience of Taiwan's Temple</title>
+<id>https://capacitator.github.io/life/#yt-DMHP0x9IE00</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/DMHP0x9IE00"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-DMHP0x9IE00"/>
+<published>2026-11-25T00:00:00Z</published>
+<updated>2026-11-25T00:00:00Z</updated>
+<category term="taiwan" label="Taiwan life &amp; trips"/>
+<summary>Short on my YouTube channel. 1,190 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/DMHP0x9IE00"&gt;&lt;img src="https://i.ytimg.com/vi/DMHP0x9IE00/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 1,190 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>First Taiwanese temple visit</title>
+<id>https://capacitator.github.io/life/#first-temple-visit</id>
+<link rel="alternate" type="text/html" href="https://capacitator.github.io/life/#first-temple-visit"/>
+<published>2026-11-23T00:00:00Z</published>
+<updated>2026-11-23T00:00:00Z</updated>
+<category term="taiwan" label="Taiwan life &amp; trips"/>
+<summary>Taichung My first visit to a Taiwanese temple. Still to confirm with myself: the temple's name (my notes say 立成宮, it may be 樂成宮) and the exact date.</summary>
+</entry>
+<entry>
+<title>Cars going nowhere - Poem by sufal</title>
+<id>https://capacitator.github.io/life/#yt-_WCnJMvXddY</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/_WCnJMvXddY"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-_WCnJMvXddY"/>
+<published>2026-11-21T00:00:00Z</published>
+<updated>2026-11-21T00:00:00Z</updated>
+<category term="writing" label="Poems &amp; writing"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/_WCnJMvXddY"&gt;&lt;img src="https://i.ytimg.com/vi/_WCnJMvXddY/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>21 November 2026</title>
+<id>https://capacitator.github.io/life/#yt-0Gz2QiGkNTA</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/0Gz2QiGkNTA"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-0Gz2QiGkNTA"/>
+<published>2026-11-20T00:00:00Z</published>
+<updated>2026-11-20T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/0Gz2QiGkNTA"&gt;&lt;img src="https://i.ytimg.com/vi/0Gz2QiGkNTA/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Is this the best dark chocolate bar? Let's try</title>
+<id>https://capacitator.github.io/life/#yt-E9s9gSwAcVI</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/E9s9gSwAcVI"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-E9s9gSwAcVI"/>
+<published>2026-11-20T00:00:00Z</published>
+<updated>2026-11-20T00:00:00Z</updated>
+<category term="food" label="Food &amp; cooking"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/E9s9gSwAcVI"&gt;&lt;img src="https://i.ytimg.com/vi/E9s9gSwAcVI/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Mandrin Practice Day 5/100 #freemandarinchinese</title>
+<id>https://capacitator.github.io/life/#yt-j2PId1XsoXc</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/j2PId1XsoXc"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-j2PId1XsoXc"/>
+<published>2026-11-03T00:00:00Z</published>
+<updated>2026-11-03T00:00:00Z</updated>
+<category term="mandarin" label="Learning Mandarin"/>
+<summary>Short on my YouTube channel. 107 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/j2PId1XsoXc"&gt;&lt;img src="https://i.ytimg.com/vi/j2PId1XsoXc/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 107 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Vary your #sentence length in English</title>
+<id>https://capacitator.github.io/life/#yt-0nm9tSpHMAg</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/0nm9tSpHMAg"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-0nm9tSpHMAg"/>
+<published>2026-10-30T00:00:00Z</published>
+<updated>2026-10-30T00:00:00Z</updated>
+<category term="teaching" label="English teaching"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/0nm9tSpHMAg"&gt;&lt;img src="https://i.ytimg.com/vi/0nm9tSpHMAg/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Mandarin Speaking Challenge | Day 4/100 中文口說挑戰</title>
+<id>https://capacitator.github.io/life/#yt-HzMu4mwLPQQ</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/HzMu4mwLPQQ"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-HzMu4mwLPQQ"/>
+<published>2026-10-29T00:00:00Z</published>
+<updated>2026-10-29T00:00:00Z</updated>
+<category term="mandarin" label="Learning Mandarin"/>
+<summary>Short on my YouTube channel. 355 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/HzMu4mwLPQQ"&gt;&lt;img src="https://i.ytimg.com/vi/HzMu4mwLPQQ/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 355 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Mandarin Practice | Day 3/100 中文口說練習 第 3/100 天</title>
+<id>https://capacitator.github.io/life/#yt-hhFP2loVq4A</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/hhFP2loVq4A"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-hhFP2loVq4A"/>
+<published>2026-10-26T00:00:00Z</published>
+<updated>2026-10-26T00:00:00Z</updated>
+<category term="mandarin" label="Learning Mandarin"/>
+<summary>Short on my YouTube channel. 1,108 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/hhFP2loVq4A"&gt;&lt;img src="https://i.ytimg.com/vi/hhFP2loVq4A/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 1,108 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Mandrin practice Day 2/100</title>
+<id>https://capacitator.github.io/life/#yt-zSlnNKDO-V0</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/zSlnNKDO-V0"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-zSlnNKDO-V0"/>
+<published>2026-10-25T00:00:00Z</published>
+<updated>2026-10-25T00:00:00Z</updated>
+<category term="mandarin" label="Learning Mandarin"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/zSlnNKDO-V0"&gt;&lt;img src="https://i.ytimg.com/vi/zSlnNKDO-V0/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>My detailed travel plan and itinerary for taoyuan in Mandrin</title>
+<id>https://capacitator.github.io/life/#yt-b1y79Au4C4A</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/b1y79Au4C4A"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-b1y79Au4C4A"/>
+<published>2026-10-24T00:00:00Z</published>
+<updated>2026-10-24T00:00:00Z</updated>
+<category term="mandarin" label="Learning Mandarin"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/b1y79Au4C4A"&gt;&lt;img src="https://i.ytimg.com/vi/b1y79Au4C4A/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Started speaking Mandarin on camera</title>
+<id>https://capacitator.github.io/life/#chapter-mandarin-challenge</id>
+<link rel="alternate" type="text/html" href="https://capacitator.github.io/life/#chapter-mandarin-challenge"/>
+<published>2026-10-24T00:00:00Z</published>
+<updated>2026-10-24T00:00:00Z</updated>
+<category term="mandarin" label="Learning Mandarin"/>
+<summary>Began a 100-day Mandarin speaking challenge. Days 2 to 5 are on YouTube.</summary>
+</entry>
+<entry>
+<title>When will I grow up?</title>
+<id>https://lordloosearts.substack.com/p/when-will-i-grow-up</id>
+<link rel="alternate" type="text/html" href="https://capacitator.github.io/writing/when-will-i-grow-up/"/>
+<link rel="related" type="text/html" href="https://lordloosearts.substack.com/p/when-will-i-grow-up"/>
+<published>2026-09-12T00:00:00Z</published>
+<updated>2026-09-12T00:00:00Z</updated>
+<category term="loose" label="Lord of the Loose Arts"/>
+<summary>My mother keeps asking me so her I go... When will I grow up?? When retire from books? Join the real world and cook, Toil away in front of a screen. Chasing others' dreams Will I grow up? When I leave my home, start…</summary>
+<content type="html">&lt;pre&gt;When will I grow up??
+When retire from books?
+Join the real world and cook,
+Toil away in front of a screen.
+Chasing others' dreams
+
+Will I grow up?
+When I leave my home, start one of my own?
+Birth little chubbies,
+Lift their tiny tubbies,
+Or wait till I ask, when u comin' home?
+
+I grew up?
+When, retiring worldly worries.
+Truly a kid with a kid deep in tubbies.
+Forgetting bills and even pills
+Waiting for a way back home...
+
+Up?
+When all shall cry,
+that I came and went by,
+Or will I still stay a child of my mom?&lt;/pre&gt;
+&lt;p&gt;print&lt;/p&gt;
+&lt;p&gt;Originally published on Substack: &lt;a href="https://lordloosearts.substack.com/p/when-will-i-grow-up"&gt;https://lordloosearts.substack.com/p/when-will-i-grow-up&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>We care too much</title>
+<id>https://lordloosearts.substack.com/p/we-care-too-much</id>
+<link rel="alternate" type="text/html" href="https://capacitator.github.io/writing/we-care-too-much/"/>
+<link rel="related" type="text/html" href="https://lordloosearts.substack.com/p/we-care-too-much"/>
+<published>2026-08-28T00:00:00Z</published>
+<updated>2026-08-28T00:00:00Z</updated>
+<category term="loose" label="Lord of the Loose Arts"/>
+<summary>An raw and broken poem reflecting the world we live in You see You meet You talk You wait and stop They talk They stop There came people 2 Leaves one out I start with the poem to catch you off guard. No introduction to muddle with your head. No prescription of the meaning. You have…</summary>
+<content type="html">&lt;blockquote&gt;&lt;p&gt;You see&lt;/p&gt;
+&lt;p&gt;You meet &lt;/p&gt;
+&lt;p&gt;You talk &lt;/p&gt;
+&lt;p&gt;You wait and stop&lt;/p&gt;
+&lt;p&gt;They talk&lt;/p&gt;
+&lt;p&gt;They stop&lt;/p&gt;
+&lt;p&gt;There came people 2&lt;/p&gt;
+&lt;p&gt;Leaves &lt;/p&gt;
+&lt;p&gt;one out&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;I start with the poem to catch you off guard. No introduction to muddle with your head. No prescription of the meaning. You have to make your own meaning with this poem. It can mean a variety of things. The question is, what do you see? Find it out for yourself.&lt;/p&gt;
+&lt;p&gt;Moreover, we think too much before writing. Is it in the right format, are the words on point, yada yada yada. I forgo everything and write in the most childish way possible to show how the simplest of words can create profound meaning.&lt;/p&gt;
+&lt;p&gt;Don't agree with me. Read it again.&lt;/p&gt;
+&lt;p&gt;Originally published on Substack: &lt;a href="https://lordloosearts.substack.com/p/we-care-too-much"&gt;https://lordloosearts.substack.com/p/we-care-too-much&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Just something...</title>
+<id>https://heartoutmy.substack.com/p/just-something</id>
+<link rel="alternate" type="text/html" href="https://capacitator.github.io/writing/just-something/"/>
+<link rel="related" type="text/html" href="https://heartoutmy.substack.com/p/just-something"/>
+<published>2026-08-24T00:00:00Z</published>
+<updated>2026-08-24T00:00:00Z</updated>
+<category term="heart" label="Heart out"/>
+<summary>There’s this notion, that good writing needs to have a structure. There’s this notion, that good writing needs to have a structure. That, you have to toil and check again and again and again to make sure it’s on point and impeccable. Iron the shit out of it. Just the thought of this makes me sequeal.…</summary>
+<content type="html">&lt;p&gt;There’s this notion, that good writing needs to have a structure. That, you have to toil and check again and again and again to make sure it’s on point and impeccable. Iron the shit out of it. Just the thought of this makes me sequeal. &lt;/p&gt;
+&lt;p&gt;Why does a pleasant exercise like writing has to sound so cumbersome? &lt;/p&gt;
+&lt;p&gt;Why do we have to care bout the small details so pedantically?&lt;/p&gt;
+&lt;p&gt;These questions discourage so many writers to even try. Sure, a book or a published article should be devoid of glaring errors but not all writing needs to be that way. Sometimes, you can publish a messy substack article you wrote in one go - similar to this one :-} - just to exercise your free will and feel that you are free. We worry too much about the quality and how our writing should be structured. The same is seen while making art, singing and heck even making tiktoks. Why do we have to think so much before making brainrot cringe content. Don’t u see the irony in all this? Not to mention the structure we think we should have - where does it come from? Who decided you always have to structure paragraphs a certain way or sing a particular rhythm or use only the most trendy track and your choice means little anyways?&lt;/p&gt;
+&lt;p&gt;That’s what bothers me, we humans with boundless freedom chose to conform to a structure we don’t even know the source of or why we even are following it. It’s just is. My point is more to the lack of examination in our decisions than the constraints we adopt. Most people don’t even stop to question these things. The one’s that do are not welcome in the pack, are ridiculed and mocked. Thus, we not only let go of our own ability to question but take other’s as well. The few that do escape all this have to work in isolation devoid of interactions, social circles and often even respect. Only for it all to return in their last years, that too if they achieved anything of it. A lot them never do, but that doesn’t make their endevaours any less worthwhile. &lt;/p&gt;
+&lt;p&gt;So you are expecting a conclusion: Do you still expect an article on conformity to conform to standards. Even if I did and told you not to and gave you ways. It would be too awkward for you to follow. The age old what will people say and you will live to confrom another day…&lt;/p&gt;
+&lt;p&gt;Originally published on Substack: &lt;a href="https://heartoutmy.substack.com/p/just-something"&gt;https://heartoutmy.substack.com/p/just-something&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>What if?</title>
+<id>https://lordloosearts.substack.com/p/what-if</id>
+<link rel="alternate" type="text/html" href="https://capacitator.github.io/writing/what-if/"/>
+<link rel="related" type="text/html" href="https://lordloosearts.substack.com/p/what-if"/>
+<published>2026-08-21T00:00:00Z</published>
+<updated>2026-08-21T00:00:00Z</updated>
+<category term="loose" label="Lord of the Loose Arts"/>
+<summary>A poem on love, not the way society potrays it but the way it should be felt This one goes entirely to Katrina and Nial. They started a poetry club in Taichung, and honestly, it was the catalyst I needed to wake up. I had been pressing the snooze button ever since I left writing behind in high school. I was a…</summary>
+<content type="html">&lt;p&gt;This one goes entirely to Katrina and Nial.&lt;/p&gt;
+&lt;p&gt;They started a poetry club in Taichung, and honestly, it was the catalyst I needed to wake up. I had been pressing the snooze button ever since I left writing behind in high school.&lt;/p&gt;
+&lt;p&gt;I was a novice then, and I’m still a novice now, but I remember how much I loved the feeling of forming a poem on my own. Somehow, I love it even more now.&lt;/p&gt;
+&lt;p&gt;I cannot thank them enough. They put so much effort into starting this club and have single-handedly organised it every month. They deserve all the credit, and then some.&lt;/p&gt;
+&lt;p&gt;If I were any older, I would bless them with &lt;em&gt;“Phulo Phalo”&lt;/em&gt;, a Hindi blessing that roughly means, “May you flourish and prosper.” It can also be used to wish someone a fruitful, lasting relationship, sometimes with the rather direct implication of “may you have children.”&lt;/p&gt;
+&lt;p&gt;I definitely intended the former. XD&lt;/p&gt;
+&lt;p&gt;Talking about the poem, credits also go to Dr. Rajul Jain for making this poem possible.&lt;/p&gt;
+&lt;p&gt;She came up with the idea that a love poem shouldn’t merely be about romantic love. Love is much more than that. Let the poem capture its essence, rather than confining it to one particular kind of love.&lt;/p&gt;
+&lt;p&gt;She also helped me finish the poem, right up until the day of the presentation at the club.&lt;/p&gt;
+&lt;p&gt;This time, I slacked off pretty hard. I had to step outside the comfort zone of my usual ideas, which included my beloved metaphors about “terminal illness.” Thankfully, she was glad I didn’t follow that route. Instead, I ended up with colors.&lt;/p&gt;
+&lt;p&gt;And thanks to Muraena Bucol, the youngest poet in our club, for the idea of connecting colors with emotions. That little suggestion eventually became the metaphor that held this poem together.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;What If&lt;/em&gt; was first presented at a Poetry Club meet on July 4, 2026.&lt;/p&gt;
+&lt;p&gt;Don’t remind me how many beautiful poems I missed that day, or that I was the last person to present.&lt;/p&gt;
+&lt;p&gt;But hey, I made it.&lt;/p&gt;
+&lt;p&gt;Watch me present it below or read the full version below that!!!&lt;/p&gt;
+&lt;pre&gt;
+&lt;strong&gt;What if&lt;/strong&gt; love
+isn't just
+the butterflies,
+the roses,
+or the colour red?
+
+&lt;strong&gt;What if&lt;/strong&gt; it's yellow,
+felt after surviving terribly tiring night…
+
+&lt;strong&gt;What if&lt;/strong&gt; it's purple,
+When that familiar voice
+checks on you before the cellphone ever can,
+
+&lt;strong&gt;What if&lt;/strong&gt; it's white,
+When A stranger, 
+gives you more than everything, 
+without you asking for anything
+
+&lt;strong&gt;What if&lt;/strong&gt; it's blue,
+When the office boy, 
+gives away his meal with care, 
+even when it's more than he can share.
+And Also &lt;strong&gt;red&lt;/strong&gt;,
+
+
+When your partner, 
+let's go to war with words, 
+to win the peace with you.
+
+What if love isn't rare.
+&lt;strong&gt;What if&lt;/strong&gt;
+it's as common as air-
+Flowing around-
+gentle hug which surrounds…
+
+Add that lily to the bouquet.
+Or a dandelion,
+make the roses a happy companion!
+
+Because love is not just red.
+It has always been
+
+purple,
+
+yellow,
+
+White,
+
+And - &lt;strong&gt;red&lt;/strong&gt;  
+                                                                                                           - Sufal and Dr. Rajul Jain&lt;/pre&gt;
+&lt;p&gt;Originally published on Substack: &lt;a href="https://lordloosearts.substack.com/p/what-if"&gt;https://lordloosearts.substack.com/p/what-if&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Flush</title>
+<id>https://merebol.substack.com/p/flush</id>
+<link rel="alternate" type="text/html" href="https://capacitator.github.io/writing/flush/"/>
+<link rel="related" type="text/html" href="https://merebol.substack.com/p/flush"/>
+<published>2026-08-19T00:00:00Z</published>
+<updated>2026-08-19T00:00:00Z</updated>
+<category term="life" label="Life in Words"/>
+<summary>How my broken flush made a realise a deeper problem of life. So yesterday, I couldn’t go to work all the way to Taipei as I do every Monday, coz drumroll… my flush wouldn't let me - it started leaking too violently. I tried shutting the valve, but let alone my small screwdriver, no force on earth…</summary>
+<content type="html">&lt;p&gt;So yesterday, I couldn’t go to work all the way to Taipei as I do every Monday, coz drumroll… my flush wouldn't let me - it started leaking too violently. I tried shutting the valve, but let alone my small screwdriver, no force on earth could move it; it was  set in its place like Thor’s hammer.  If I left it like this now, it would be in this state for the next three days straight. So I decided to stay back and get it fixed instead; after all, I didn’t have much choice since I was too late trying to find the building’s main valve. OOps!&lt;/p&gt;
+&lt;p&gt;IT had been leaking ever so slightly from the day I shifted into the room. It would keep flowing long after I left the tank undisturbed. I am not sure why I let it be that way, now that I think of it - I have been wasting so much water. Note: this disqualifies you from preaching to others on saving water and electricity. But, at the time, since the leak was miniscule: I lived with it. Over time, however, it went from a hizz to a whirl, and soon I became so accustomed to it that it became my background white noise. When there was silence all around, you could hear the water gushing down. It had become more than a companion. It had become my silence.&lt;/p&gt;
+&lt;p&gt;But one fine day, the round thing(flap) at the juncture of the tank and the commode, which is supposed to be holding water from violently gushing down, wouldn’t fit in its place after I pulled it. I had to open the tank and put it in its place. Not once; I did it again and again, until it became routine, and I had to do it almost every other day. Until one day, when my friend made it worse and caused the flow of water to increase. I should have fixed it then and there. But as routine goes, that went on for another week or two; it was always at the back of my mind. I was contemplating whether to call a plumber or take up arms and do it myself. All while being busy with something or another, or as they say, “life happened”. All this while, what kept me from urgently acting were two things: one, it still worked, but more importantly, that it had become “routine”. &lt;/p&gt;
+&lt;p&gt;IT was not until yesterday, when that “routine” stopped working, and all hell broke loose, quite literally, all at once. Honestly, I did a tad bit more than I had to, when I tried to fix it once and for all, knowing I had to leave in 10 minutes, stupid me. But that did force me to deal with it once and for all. Do what’s uncomfortable and make sure I got the new flush like today. What ensued was numerous calls and messages to the owner and the plumber. But I got done what I had been postponing for God knows how long. &lt;/p&gt;
+&lt;p&gt;I have seen this happen in my life over and over again. I realised what was wrong, figured out how to fix it, but didn’t act on it and got stuck in that loop. That’s how powerful it is. It’s almost like a background process on your laptop that keeps draining the battery, and out of nowhere it shuts down at the most crucial moment. And it keeps running until you manually kill the process, and somehow make sure it doesn't start again. For me, the flush was a wake-up call to find the root cause. It may sound stupid, but it was my hesitation to call up my landlord and have that uncomfortable conversation.  &lt;/p&gt;
+&lt;p&gt;Now, it’s not that I hesitate to ask for things. But in some cases I just feel I am asking for too much or that the other person might not like my request. I know that sounds weird, and your reason for things might too. But no matter how weird it is, you have to accept it. This time I just had to accept being in the uncomfortable spot and get it done. Other times, I felt it was about starting small; I used to pent up after going through rough days. But starting my journal and writing my own Substack gave me the release valve. [It’s funny how sometimes what we want out doesn’t automatically come out, and other times, when we want it to stop, things just won’t, like the water from my flush. :-)] I could do it only because I started small, with just a few words to begin with, and it worked. Now I write mile-long articles. &lt;/p&gt;
+&lt;p&gt;Whatever the case may be, next time I need to realise it, examine it, and figure out a solution before the flush breaks down completely, that is. &lt;/p&gt;
+&lt;p&gt;Originally published on Substack: &lt;a href="https://merebol.substack.com/p/flush"&gt;https://merebol.substack.com/p/flush&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>India's 80th Independence day</title>
+<id>https://heartoutmy.substack.com/p/indias-80th-independence-day</id>
+<link rel="alternate" type="text/html" href="https://capacitator.github.io/writing/indias-80th-independence-day/"/>
+<link rel="related" type="text/html" href="https://heartoutmy.substack.com/p/indias-80th-independence-day"/>
+<published>2026-08-15T00:00:00Z</published>
+<updated>2026-08-15T00:00:00Z</updated>
+<category term="heart" label="Heart out"/>
+<summary>An Indian's reflections on the lesser known facts about the Independence day of our country and what it truly means. August 15th, 2026 marks the 80th Independence Day of our marvellous nation, India. As any patriotic Indian, my chest swells with pride on this day. I woke up in a foreign land today but was wished by all my friends and family back home, reminding…</summary>
+<content type="html">&lt;p&gt;August 15th, 2026 marks the 80th Independence Day of our marvellous nation, India. As any patriotic Indian, my chest swells with pride on this day. I woke up in a foreign land today but was wished by all my friends and family back home, reminding me of my roots.&lt;/p&gt;
+&lt;p&gt;Instead of attending the usual unfurling of the flag and celebrating with ladoos in school or halwa, I was watching social media posts for hours, both celebrating and questioning whether we have truly gained Independence. I personally feel regardless of the state of the nation, it is a day to be celebrated while not forgetting the problems, but rather making a firm resolve to solve them and claim a higher sense of freedom for ourselves. Today, we should remember the great freedom fighters, whose sacrifices we may never be able to match. Let’s dig into what truly means to be an Independent country. &lt;/p&gt;
+&lt;h2&gt;Dominion?&lt;/h2&gt;
+&lt;p&gt;I came across this captivating &lt;a href="https://scroll.in/article/1094953/history-remembered-when-pakistan-wanted-to-fly-its-flag-at-londons-india-house-on-august-15-1947" target="_blank" rel="noopener noreferrer"&gt;post&lt;/a&gt; about how the iconic India House in London came under scrutiny during the partition and division of assets between the newly formed Pakistan and India after it was suddenly declared in June 1947 that India will gain its Independence in August of 1947. Here’s the link to the article. However, what caught my attention more than the tussle and subsequent resolution that it belonged rightfully to India is that in the speeches on Independence Day, again and again, from the King and other British officials, India was addressed as a &lt;strong&gt;Dominion of the British Commonwealth&lt;/strong&gt;, which I found offputting since dominion is a smaller part of the whole and doesn’t Independence mean we break free from this derogatory term. Before you start going on the conspiracy route, let me break it down for you:&lt;/p&gt;
+&lt;p&gt;So India was actually independent yet still a dominion of the British up until the 26th January of 1950. Although, I knew like all Indians we became a Republic on this day and we celebrate it for that reason, I didn’t know between that and Independence we were still, on paper, a British monarchy, with their King as head of state. Obviously, that was only on paper; in reality, we were an independent nation. Still, knowing it was referred to as a dominion for 2 more years is shocking to know and I am sure most Indians won’t be aware of this.&lt;/p&gt;
+&lt;p&gt;This also got me wondering, when did Pakistan shed its dominion status, and a ChatGPT search revealed it was not until 1956, which is insane to me since they were a much smaller and less diverse nation to begin with. The crazier part is their initial constitution was short lived and lasted only till 1958, and their political instability and coups ensued, ultimately culminating in the further partition and formation of Bangladesh, in part due to India’s intervention in 1971. Finally, they adopted a new parliamentarian constitution similar to the first in 1973, which continues to this day.&lt;/p&gt;
+&lt;p&gt;This goes to show how our political leaders of the time developed a system by common consensus and resolved the differences of so distinct groups of people. It’s an exercise which will give nightmares to the political leaders of today. Worth remembering are leaders of the time, Sardar Vallabhbhai Patel, Abul Kalam Azad, Pt. Nehru and of course, father of the Indian Constitution, B. R. Ambedkar.&lt;/p&gt;
+&lt;h3&gt;Gandhi&lt;/h3&gt;
+&lt;p&gt;There’s another interesting &lt;a href="https://indianexpress.com/article/explained/explained-history/why-gandhi-spent-august-15-1947-in-calcutta-instead-of-delhi-10833699/" target="_blank" rel="noopener noreferrer"&gt;post &lt;/a&gt;from the Indian Express which mentions how M. G. Gandhi, considered one of the defining figures of the Indian Independence movement, was not in Delhi for the celebrations and was instead in Kolkata. He was there to help people torn by communal riots. As the article mentions, he pointed the BBC to Pt. Nehru when asked for a person who represents India. He was vehemently opposed to celebrations there when people didn’t have food to eat and had lost family members. Perhaps, he was torn to see the cost at which India had gained independence, the Partition based on communal lines. If I remember correctly, a series portrayed Gandhi calling it similar to losing a limb of his body. How can he accept that, he said.&lt;/p&gt;
+&lt;h3&gt;Conclusion&lt;/h3&gt;
+&lt;p&gt;Thus, I would like to end on this note: gaining Independence didn’t solve all our problems on 15th August 1947. Technically, the British Crown was still the official head of state till the 1950s. Even on 26th January 1950, when we shed our colonial staus completely and declared a sovereign republic, we didn’t suddenly become devoid of our problems as a nation. This made us the masters of our nation’s destiny and gave us even more responsibility.&lt;/p&gt;
+&lt;p&gt;As Gandhi said, India as a nation should set an example in front of the world of what freedom and Independence looks like.&lt;/p&gt;
+&lt;p&gt;On the 80th Independence Day, that responsibility seems more evident than ever. Jai Hind!&lt;/p&gt;
+&lt;p&gt;Originally published on Substack: &lt;a href="https://heartoutmy.substack.com/p/indias-80th-independence-day"&gt;https://heartoutmy.substack.com/p/indias-80th-independence-day&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>My first day at work</title>
+<id>https://merebol.substack.com/p/my-first-day-at-work</id>
+<link rel="alternate" type="text/html" href="https://capacitator.github.io/writing/my-first-day-at-work/"/>
+<link rel="related" type="text/html" href="https://merebol.substack.com/p/my-first-day-at-work"/>
+<published>2026-08-07T00:00:00Z</published>
+<updated>2026-08-07T00:00:00Z</updated>
+<category term="life" label="Life in Words"/>
+<summary>This a post on my very first day working as an intern in Syncrobotic a subdivison of the Megacorp Foxlink I haven’t written in a while, and I beat myself up because of that. I shouldn’t do that anymore, since it clearly doesn’t work. What works, though, is being well-fed, on time for your work, and having a routine, no matter how messed up that…</summary>
+<content type="html">&lt;p&gt;I haven’t written in a while, and I beat myself up because of that. I shouldn’t do that anymore, since it clearly doesn’t work. What works, though, is being well-fed, on time for your work, and having a routine, no matter how messed up that is. Not having to cook, being in a comfortable environment, and not having to worry about money is perhaps where inspiration springs out of.&lt;/p&gt;
+&lt;p&gt;Without further ado, let’s dive into what was my first day at Foxlink or &lt;span lang="zh"&gt;正崴精密&lt;/span&gt; in their newly formed AI department (R&amp;amp;D), which I came to know just today — i.e. Day 2 — but more importantly, &lt;span lang="zh"&gt;正崴&lt;/span&gt; or Zhèngwěi stands for “morally upright” — a deep meaning indeed. You can see the &lt;span lang="zh"&gt;正&lt;/span&gt; is literally like a pole covered on both sides, but I’m not sure why it’s named Foxlink. No one knows here either. My guess was that since it is loosely linked to Foxconn, it might be inspired by that, but then it begs the question: why is &lt;span lang="zh"&gt;鴻海科技集團&lt;/span&gt;, or Hónghǎi Kējì Jítuán, named Foxconn in the first place?&lt;/p&gt;
+&lt;p&gt;Enough discussing the name; let’s dive into the experience. For the most part, the day was about getting started. The IT department took their sweet time setting up PCs for us, and hence we had pretty much nothing to do in the first half. We still had a meeting explaining workflows for monitoring and managing video data. The highlight was the expansive office and amenities. It houses hundreds of people; if I had to guess, maybe around 1,000 people in just one building. It has a huge mess to feed them, with food costing a mere 35 NT. On top of that, you get an unbelievable free dinner as well, as long as you put in the request before 2 PM, which I remembered and did, but couldn’t because of Google Form issues. Maybe tomorrow, I’ll get to experience the dinner box. For today, all I have is dinner in the Zhongshan area with a friend. (Writing this after a long time: he cancelled, and I had to settle for a fried chicken shop.)&lt;/p&gt;
+&lt;a href="https://substackcdn.com/image/fetch/$s_!8kH8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F392bfd1a-1335-4b92-82d7-fee222b7d80b_899x1599.jpeg" target="_blank" rel="noopener noreferrer"&gt;&lt;img src="https://substackcdn.com/image/fetch/$s_!8kH8!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F392bfd1a-1335-4b92-82d7-fee222b7d80b_899x1599.jpeg" width="315" height="560" alt="" loading="lazy" decoding="async"&gt;&lt;/a&gt;&lt;p&gt;                     A picture with the lovely coffee shop owner in the office building!!&lt;/p&gt;
+&lt;p&gt;Now, let’s come to the interesting part — The absolute highlight of the day was the sweet, sweet &lt;span lang="zh"&gt;饅頭夫婦&lt;/span&gt; from &lt;strong&gt;&lt;span lang="zh"&gt;方王媽媽堅果饅頭&lt;/span&gt; (Fāng Wáng Mā Mā Jiānguǒ Mántóu)&lt;/strong&gt; in Zhonghe, known for their &lt;strong&gt;&lt;span lang="zh"&gt;煙燻乳酪堅果饅頭&lt;/span&gt;&lt;/strong&gt; (smoked cheese nut mantou). We had a mutually agreed-upon meeting for me to taste their &lt;span lang="zh"&gt;饅頭&lt;/span&gt; and celebrate my first day of internship. TheI had almost forgotten about it since the joining date was delayed by like a month, but recalled it just in time for me to head to their place.&lt;/p&gt;
+&lt;p&gt;I was delayed since I had to stop to attend another meeting. After that, I hurriedly caught the metro to make up for lost time. While switching metros, at around 7, it struck me like a stroke of lightning to check their closing times, which is often around 6–7 in Taiwan. The reason I know is that I have missed having a good meal because of that. Indeed, it was 7 — like it always is with me, the late Latif. I immediately messaged and, right after, panickingly called. The lady was so sweet. She said, “Yes, we are open. Take your time,” in Mandarin. She even messaged me, “&lt;span lang="zh"&gt;我們在加班，不要擔心，慢慢來&lt;/span&gt;” — we are working overtime, don’t worry, come slowly.&lt;/p&gt;
+&lt;p&gt;I missed the yellow MRT by the narrowest of margins and had to wait another 10 minutes. That’s what happens when you travel in unknown territory. Nonetheless, I arrived before 8, and their reaction was priceless. I wish I could record it. It’s sad that it only remains in my memories.&lt;/p&gt;
+&lt;p&gt;They were super excited to see me. I kid you not, when the &lt;span lang="zh"&gt;饅頭&lt;/span&gt; lady came out of the shop, she started jumping in her place. Never have I seen anybody more happy to meet me. I was truly touched.&lt;/p&gt;
+&lt;p&gt;This is what I mean when I say I want to bring smiles to people’s faces, give them a reason to be happy in, at times, a depressing world. I tasted their iconic candy, which the maker herself told me was completely natural, and they offered me freshly made &lt;span lang="zh"&gt;饅頭&lt;/span&gt;, which I could eat only later. They were super soft, filled with dry fruits, and a completely new dish for me.&lt;/p&gt;
+&lt;p&gt;More than that, what brought me happiness was their willingness to know about me and my culture and share their culture with me. They wanted to learn some Indian greetings and words from friends, etc., and know how to and where to go around in India. I am always more than happy to take people around my country and be a host and a friend and a tour guide (&lt;span lang="zh"&gt;導遊&lt;/span&gt; / Dǎoyóu) all in one. I wish I get a chance to host them someday.&lt;/p&gt;
+&lt;p&gt;I delayed finishing this post by a few days, and they even made an appreciation video for me in the meantime. It was so nice!! I really love meeting this awesome couple — my BHAI and bhabhi, or didi and jija, hehe, as we say in Hindi. Honestly, it’s hard to pick who to make my brother or sister. Both were so warm to me. The chef’s parents were sweet as well.&lt;/p&gt;
+&lt;p&gt;My Bhai wanted to do a language exchange. I hope I can find time to chat with him. These are the interactions I love to have and want to spend my life having!&lt;/p&gt;
+&lt;p&gt;Thank you so much, Taiwan, for having me and making me meet so many friendly people. Now, I want to buy Meta glasses even more so that I don’t miss recording such interactions!&lt;/p&gt;
+&lt;p&gt;Love you, Taiwan. Peace&lt;/p&gt;
+&lt;a href="https://substackcdn.com/image/fetch/$s_!GlwO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F66ed7782-b6fb-4b66-b133-63e9de463921_1200x1600.jpeg" target="_blank" rel="noopener noreferrer"&gt;&lt;img src="https://substackcdn.com/image/fetch/$s_!GlwO!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F66ed7782-b6fb-4b66-b133-63e9de463921_1200x1600.jpeg" width="420" height="560" alt="" loading="lazy" decoding="async"&gt;&lt;/a&gt;&lt;p&gt;                                              Picture with my bro or BHAI  &lt;/p&gt;
+&lt;a href="https://substackcdn.com/image/fetch/$s_!BxGM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb0b9bb2c-d771-4875-8f25-a855653037ae_1200x1600.jpeg" target="_blank" rel="noopener noreferrer"&gt;&lt;img src="https://substackcdn.com/image/fetch/$s_!BxGM!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb0b9bb2c-d771-4875-8f25-a855653037ae_1200x1600.jpeg" width="420" height="560" alt="" loading="lazy" decoding="async"&gt;&lt;/a&gt;&lt;p&gt;                                                         Picture with both of them&lt;/p&gt;
+&lt;a href="https://substackcdn.com/image/fetch/$s_!p87p!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F657fdfc7-0de7-4635-a393-1da378ff6c17_721x1600.jpeg" target="_blank" rel="noopener noreferrer"&gt;&lt;img src="https://substackcdn.com/image/fetch/$s_!p87p!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F657fdfc7-0de7-4635-a393-1da378ff6c17_721x1600.jpeg" width="252" height="560" alt="" loading="lazy" decoding="async"&gt;&lt;/a&gt;&lt;p&gt;                                                    Taipei MRT pic so funny&lt;/p&gt;
+&lt;a href="https://substackcdn.com/image/fetch/$s_!0oTj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc2cb1c6d-709e-4b9b-8740-9fe75b7b561e_1600x1229.jpeg" target="_blank" rel="noopener noreferrer"&gt;&lt;img src="https://substackcdn.com/image/fetch/$s_!0oTj!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc2cb1c6d-709e-4b9b-8740-9fe75b7b561e_1600x1229.jpeg" width="640" height="492" alt="" loading="lazy" decoding="async"&gt;&lt;/a&gt;&lt;p&gt;                                                  My whole trip in a single photo&lt;/p&gt;
+&lt;p&gt;If you have come this far care to subscribe, don’t worry I spam all the time hehe!!&lt;/p&gt;
+&lt;p&gt;Originally published on Substack: &lt;a href="https://merebol.substack.com/p/my-first-day-at-work"&gt;https://merebol.substack.com/p/my-first-day-at-work&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>台中公園。非常有趣！</title>
+<id>https://capacitator.github.io/life/#yt-SrDLVRF-jDI</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/SrDLVRF-jDI"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-SrDLVRF-jDI"/>
+<published>2026-07-25T00:00:00Z</published>
+<updated>2026-07-25T00:00:00Z</updated>
+<category term="mandarin" label="Learning Mandarin"/>
+<summary>Short on my YouTube channel. 134 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/SrDLVRF-jDI"&gt;&lt;img src="https://i.ytimg.com/vi/SrDLVRF-jDI/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 134 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Tid bits 小知识 (xiǎo zhīshi)</title>
+<id>https://taiwanmandrin.substack.com/p/tid-bits-xiao-zhishi</id>
+<link rel="alternate" type="text/html" href="https://taiwanmandrin.substack.com/p/tid-bits-xiao-zhishi"/>
+<published>2026-07-10T00:00:00Z</published>
+<updated>2026-07-10T00:00:00Z</updated>
+<category term="mandarin" label="Mandrin Journey"/>
+<summary>Small pieces I want to share Since my summer vacation has already begun, my internship has yet to start, and Typhoon Bavi is on its way, I find myself in a strange in-between phase where I feel like doing absolutely nothing. But whenever I step outside and strike up a conversation…</summary>
+</entry>
+<entry>
+<title>Peppa Pig(小豬佩奇) - Lunch(午餐)</title>
+<id>https://taiwanmandrin.substack.com/p/peppa-pig-lunch</id>
+<link rel="alternate" type="text/html" href="https://taiwanmandrin.substack.com/p/peppa-pig-lunch"/>
+<published>2026-07-07T00:00:00Z</published>
+<updated>2026-07-07T00:00:00Z</updated>
+<category term="mandarin" label="Mandrin Journey"/>
+<summary>Xiǎo Zhū Pèiqí - wǔ cān Today’s lesson was about a lunch party in Peppa Pig. I have been considering moving this series to my personal Notion because, honestly, sharing my journey of forming simple Chinese sentences feels a little pointless when hardly anyone reads it. But there is something about…</summary>
+</entry>
+<entry>
+<title>Peppa pig (小 豬) - Shopping (購物)</title>
+<id>https://taiwanmandrin.substack.com/p/peppa-pig-shopping</id>
+<link rel="alternate" type="text/html" href="https://taiwanmandrin.substack.com/p/peppa-pig-shopping"/>
+<published>2026-06-27T00:00:00Z</published>
+<updated>2026-06-27T00:00:00Z</updated>
+<category term="mandarin" label="Mandrin Journey"/>
+<summary>Today, I watched an episode of Peppa Pig — which is literally translated into Chinese as 小猪 (xiǎo zhū), meaning “little pig.” Hehe. Today, I watched an episode of Peppa Pig — which is literally translated into Chinese as 小猪 (xiǎo zhū), meaning “little pig.” Hehe. Just like watching cartoons is a great way for kids to learn a language, it is also useful for adults trying to…</summary>
+</entry>
+<entry>
+<title>A random one shot poem</title>
+<id>https://uglywriter.substack.com/p/a-random-one-shot-poem</id>
+<link rel="alternate" type="text/html" href="https://capacitator.github.io/writing/a-random-one-shot-poem/"/>
+<link rel="related" type="text/html" href="https://uglywriter.substack.com/p/a-random-one-shot-poem"/>
+<published>2026-06-06T00:00:00Z</published>
+<updated>2026-06-06T00:00:00Z</updated>
+<category term="poems" label="Poems"/>
+<summary>My rant at midnight I started this page to write like a writer, a professional, polished and articulate one. Something, I have always aspired to be, wanted to be. But wanting alone is not enough, you have to hammer on your craft: write, rewrite, scratch it and start again.…</summary>
+<content type="html">&lt;p&gt;I started this page to write like a writer, a professional, polished and articulate one. Something, I have always aspired to be, wanted to be. But wanting alone is not enough, you have to hammer on your craft: write, rewrite, scratch it and start again. Now that, feels less glamorous. Not exactly how I envisioned it when I started to write. I have often failed to follow this template for polishing my writing and as a result, have dozens of skeletons in my closet - dying, collecting dust - waiting to be unearthed. &lt;br&gt;&lt;br&gt;So today, at midnight a present to you a rant. A rant should not be polished, because then it loses it voice. Writing random slam poetry or I guess screaming at the top of my lungs at the middle of the night. &lt;/p&gt;
+&lt;p&gt;It goes something like&lt;br&gt;&lt;br&gt;”Write something random random&lt;/p&gt;
+&lt;p&gt;Who cares Who cares&lt;/p&gt;
+&lt;p&gt;Who caresssss&lt;/p&gt;
+&lt;p&gt;I f*ck up my schedule everyday&lt;/p&gt;
+&lt;p&gt;Everyday&lt;/p&gt;
+&lt;p&gt;I am consistent but&lt;/p&gt;
+&lt;p&gt;In a bad wayyy&lt;/p&gt;
+&lt;p&gt;Bad wayyyy&lt;/p&gt;
+&lt;p&gt;Write something random random&lt;/p&gt;
+&lt;p&gt;Who cares Who cares&lt;/p&gt;
+&lt;p&gt;Stop thinking if its good or baddd&lt;/p&gt;
+&lt;p&gt;Good or bad&lt;/p&gt;
+&lt;p&gt;It’s bad&lt;/p&gt;
+&lt;p&gt;Write something random random&lt;/p&gt;
+&lt;p&gt;Who cares Who cares&lt;/p&gt;
+&lt;p&gt;Never lived a life I dreamt of&lt;/p&gt;
+&lt;p&gt;Did I even dream the dream&lt;/p&gt;
+&lt;p&gt;Who cares&lt;/p&gt;
+&lt;p&gt;Even I don’t care&lt;/p&gt;
+&lt;p&gt;Why should I care&lt;/p&gt;
+&lt;p&gt;Nobody cares&lt;/p&gt;
+&lt;p&gt;WE talk big and big and big&lt;/p&gt;
+&lt;p&gt;Do so less&lt;/p&gt;
+&lt;p&gt;So freaking less&lt;/p&gt;
+&lt;p&gt;Write something random random&lt;/p&gt;
+&lt;p&gt;Who cares Who cares&lt;/p&gt;
+&lt;p&gt;Feel like a drunk&lt;/p&gt;
+&lt;p&gt;When I just cracked&lt;/p&gt;
+&lt;p&gt;Just Cracked&lt;/p&gt;
+&lt;p&gt;Write something random random&lt;/p&gt;
+&lt;p&gt;Who cares Who cares&lt;/p&gt;
+&lt;p&gt;Don’t attach to meaning&lt;/p&gt;
+&lt;p&gt;Made up meaning&lt;/p&gt;
+&lt;p&gt;That only lives in ur head&lt;/p&gt;
+&lt;p&gt;Ur f*cking head&lt;/p&gt;
+&lt;p&gt;Write something random random&lt;/p&gt;
+&lt;p&gt;Who cares Who cares&lt;/p&gt;
+&lt;p&gt;Tired of screaming at you,&lt;/p&gt;
+&lt;p&gt;You hear me, don’t u&lt;/p&gt;
+&lt;p&gt;U hiding coward&lt;/p&gt;
+&lt;p&gt;Never even moved an inch&lt;/p&gt;
+&lt;p&gt;From your lies&lt;/p&gt;
+&lt;p&gt;Lies&lt;/p&gt;
+&lt;p&gt;All lies&lt;/p&gt;
+&lt;p&gt;Do this&lt;/p&gt;
+&lt;p&gt;Do that&lt;/p&gt;
+&lt;p&gt;Today, Tomorrow&lt;/p&gt;
+&lt;p&gt;Ur life is sorrow&lt;/p&gt;
+&lt;p&gt;No morrow, No plan&lt;/p&gt;
+&lt;p&gt;Do it, god d*mn”&lt;/p&gt;
+&lt;p&gt;Am I going to far if I try to highlight beginning of every stanza. I don’t think so. &lt;br&gt;The probability that this will ever be read is slim so I can write whatever I want. &lt;br&gt;You still reading, you sure are a hard nut, then. &lt;/p&gt;
+&lt;p&gt;Anyways, in this era of AI slop, this must feel like a breath of fresh air or uhmm rant’.&lt;/p&gt;
+&lt;p&gt;Thanks for reading or tolerating, but I am sure it’s not worse than tolerating yourself, or is it.&lt;/p&gt;
+&lt;p&gt;Enough for a midnight rant in one go. &lt;/p&gt;
+&lt;p&gt;SEE YOU probably never …&lt;/p&gt;
+&lt;p&gt;Originally published on Substack: &lt;a href="https://uglywriter.substack.com/p/a-random-one-shot-poem"&gt;https://uglywriter.substack.com/p/a-random-one-shot-poem&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Poem - DEALS</title>
+<id>https://uglywriter.substack.com/p/poem-deals</id>
+<link rel="alternate" type="text/html" href="https://capacitator.github.io/writing/poem-deals/"/>
+<link rel="related" type="text/html" href="https://uglywriter.substack.com/p/poem-deals"/>
+<published>2026-05-27T00:00:00Z</published>
+<updated>2026-05-27T00:00:00Z</updated>
+<category term="poems" label="Poems"/>
+<summary>A poem on supermarket deals and the constant cycle of unfulfillment felt in the pursuit... All comments and critique are welcome He looks and looks and looks, a deal that he never finds. Is it inside that aisle, or somewhere stacked outside? He looks and looks and looks, all he finds is hope maybe another store, maybe another door. He looks and looks and looks, deals…</summary>
+<content type="html">&lt;p&gt;He looks and looks and looks,&lt;/p&gt;
+&lt;p&gt;a deal that he never finds.&lt;/p&gt;
+&lt;p&gt;Is it inside that aisle,&lt;/p&gt;
+&lt;p&gt;or somewhere stacked outside?&lt;/p&gt;
+&lt;p&gt;He looks and looks and looks,&lt;/p&gt;
+&lt;p&gt;all he finds is hope&lt;/p&gt;
+&lt;p&gt;maybe another store,&lt;/p&gt;
+&lt;p&gt;maybe another door.&lt;/p&gt;
+&lt;p&gt;He looks and looks and looks,&lt;/p&gt;
+&lt;p&gt;deals and deals and deals.&lt;/p&gt;
+&lt;p&gt;Which to buy,&lt;/p&gt;
+&lt;p&gt;which to leave,&lt;/p&gt;
+&lt;p&gt;he shakes his wallet,&lt;/p&gt;
+&lt;p&gt;rolls up his sleeves.&lt;/p&gt;
+&lt;p&gt;He packs his bags&lt;/p&gt;
+&lt;p&gt;has he got all the needs?&lt;/p&gt;
+&lt;p&gt;He looks and looks and looks,&lt;/p&gt;
+&lt;p&gt;the deals all done.&lt;/p&gt;
+&lt;p&gt;Hopes brighter than the sun.&lt;/p&gt;
+&lt;p&gt;He checks out of the store—&lt;/p&gt;
+&lt;p&gt;A thought roams his mind.&lt;/p&gt;
+&lt;p&gt;Something’s still missing, he sighs.&lt;/p&gt;
+&lt;p&gt;He looks and looks and looks,&lt;/p&gt;
+&lt;p&gt;For the solace&lt;/p&gt;
+&lt;p&gt;He may never find…&lt;/p&gt;
+&lt;p&gt;Originally published on Substack: &lt;a href="https://uglywriter.substack.com/p/poem-deals"&gt;https://uglywriter.substack.com/p/poem-deals&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Hope this never happens to you. Bank complaint</title>
+<id>https://capacitator.github.io/life/#yt-2d1HCell2SY</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/2d1HCell2SY"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-2d1HCell2SY"/>
+<published>2026-04-25T00:00:00Z</published>
+<updated>2026-04-25T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/2d1HCell2SY"&gt;&lt;img src="https://i.ytimg.com/vi/2d1HCell2SY/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>A saturday in Taichung, Taiwan</title>
+<id>https://capacitator.github.io/life/#yt-NCEfYCU88e4</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=NCEfYCU88e4"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-NCEfYCU88e4"/>
+<published>2026-04-17T00:00:00Z</published>
+<updated>2026-04-17T00:00:00Z</updated>
+<category term="taiwan" label="Taiwan life &amp; trips"/>
+<summary>Video on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=NCEfYCU88e4"&gt;&lt;img src="https://i.ytimg.com/vi/NCEfYCU88e4/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Video on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>It doesn't get worse than this #taiwan</title>
+<id>https://capacitator.github.io/life/#yt-9I5L7srGfQc</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/9I5L7srGfQc"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-9I5L7srGfQc"/>
+<published>2026-04-08T00:00:00Z</published>
+<updated>2026-04-08T00:00:00Z</updated>
+<category term="taiwan" label="Taiwan life &amp; trips"/>
+<summary>Short on my YouTube channel. 382 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/9I5L7srGfQc"&gt;&lt;img src="https://i.ytimg.com/vi/9I5L7srGfQc/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 382 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>7 April 2026</title>
+<id>https://capacitator.github.io/life/#yt-PpYblxI3h8M</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=PpYblxI3h8M"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-PpYblxI3h8M"/>
+<published>2026-04-06T00:00:00Z</published>
+<updated>2026-04-06T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Video on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=PpYblxI3h8M"&gt;&lt;img src="https://i.ytimg.com/vi/PpYblxI3h8M/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Video on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Have you seen these coins in Taiwan?</title>
+<id>https://capacitator.github.io/life/#yt-mk9q6KBuWGw</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/mk9q6KBuWGw"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-mk9q6KBuWGw"/>
+<published>2026-03-22T00:00:00Z</published>
+<updated>2026-03-22T00:00:00Z</updated>
+<category term="taiwan" label="Taiwan life &amp; trips"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/mk9q6KBuWGw"&gt;&lt;img src="https://i.ytimg.com/vi/mk9q6KBuWGw/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Ac business</title>
+<id>https://capacitator.github.io/life/#yt-ScRVava1tDs</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/ScRVava1tDs"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-ScRVava1tDs"/>
+<published>2026-03-16T00:00:00Z</published>
+<updated>2026-03-16T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/ScRVava1tDs"&gt;&lt;img src="https://i.ytimg.com/vi/ScRVava1tDs/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Have you tried this Taiwanese snack? #food</title>
+<id>https://capacitator.github.io/life/#yt-f1hO5Iwzf2U</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/f1hO5Iwzf2U"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-f1hO5Iwzf2U"/>
+<published>2026-03-13T00:00:00Z</published>
+<updated>2026-03-13T00:00:00Z</updated>
+<category term="food" label="Food &amp; cooking"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/f1hO5Iwzf2U"&gt;&lt;img src="https://i.ytimg.com/vi/f1hO5Iwzf2U/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Zohran mamdani inauguration song "red challenger" with meaning</title>
+<id>https://capacitator.github.io/life/#yt-Ivvj5g0gESU</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/Ivvj5g0gESU"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-Ivvj5g0gESU"/>
+<published>2026-01-05T00:00:00Z</published>
+<updated>2026-01-05T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel. 971 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/Ivvj5g0gESU"&gt;&lt;img src="https://i.ytimg.com/vi/Ivvj5g0gESU/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 971 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>#fyp #taiwan</title>
+<id>https://capacitator.github.io/life/#yt-7es4QU66rfk</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/7es4QU66rfk"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-7es4QU66rfk"/>
+<published>2025-12-24T00:00:00Z</published>
+<updated>2025-12-24T00:00:00Z</updated>
+<category term="taiwan" label="Taiwan life &amp; trips"/>
+<summary>Short on my YouTube channel. 126 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/7es4QU66rfk"&gt;&lt;img src="https://i.ytimg.com/vi/7es4QU66rfk/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 126 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Have you tried it yet? #taiwan</title>
+<id>https://capacitator.github.io/life/#yt-DbMlb6wLebQ</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/DbMlb6wLebQ"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-DbMlb6wLebQ"/>
+<published>2025-12-13T00:00:00Z</published>
+<updated>2025-12-13T00:00:00Z</updated>
+<category term="taiwan" label="Taiwan life &amp; trips"/>
+<summary>Short on my YouTube channel. 137 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/DbMlb6wLebQ"&gt;&lt;img src="https://i.ytimg.com/vi/DbMlb6wLebQ/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 137 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Have you tried this dope #taiwan</title>
+<id>https://capacitator.github.io/life/#yt-NfLixw54ehc</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/NfLixw54ehc"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-NfLixw54ehc"/>
+<published>2025-12-13T00:00:00Z</published>
+<updated>2025-12-13T00:00:00Z</updated>
+<category term="taiwan" label="Taiwan life &amp; trips"/>
+<summary>Short on my YouTube channel. 221 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/NfLixw54ehc"&gt;&lt;img src="https://i.ytimg.com/vi/NfLixw54ehc/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 221 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Just taiwan things #taiwan</title>
+<id>https://capacitator.github.io/life/#yt-2Lo4jmRl45g</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/2Lo4jmRl45g"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-2Lo4jmRl45g"/>
+<published>2025-12-09T00:00:00Z</published>
+<updated>2025-12-09T00:00:00Z</updated>
+<category term="taiwan" label="Taiwan life &amp; trips"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/2Lo4jmRl45g"&gt;&lt;img src="https://i.ytimg.com/vi/2Lo4jmRl45g/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>I didn't win again #taiwan</title>
+<id>https://capacitator.github.io/life/#yt-NTZgT4fN_aM</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/NTZgT4fN_aM"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-NTZgT4fN_aM"/>
+<published>2025-12-05T00:00:00Z</published>
+<updated>2025-12-05T00:00:00Z</updated>
+<category term="taiwan" label="Taiwan life &amp; trips"/>
+<summary>Short on my YouTube channel. 113 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/NTZgT4fN_aM"&gt;&lt;img src="https://i.ytimg.com/vi/NTZgT4fN_aM/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 113 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Happens only in Taiwan #taiwan</title>
+<id>https://capacitator.github.io/life/#yt-KHeZq7ARsdU</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/KHeZq7ARsdU"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-KHeZq7ARsdU"/>
+<published>2025-12-03T00:00:00Z</published>
+<updated>2025-12-03T00:00:00Z</updated>
+<category term="taiwan" label="Taiwan life &amp; trips"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/KHeZq7ARsdU"&gt;&lt;img src="https://i.ytimg.com/vi/KHeZq7ARsdU/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Best chocolate in town #taiwan</title>
+<id>https://capacitator.github.io/life/#yt-VNArxCAxYVc</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/VNArxCAxYVc"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-VNArxCAxYVc"/>
+<published>2025-12-02T00:00:00Z</published>
+<updated>2025-12-02T00:00:00Z</updated>
+<category term="food" label="Food &amp; cooking"/>
+<summary>Short on my YouTube channel. 639 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/VNArxCAxYVc"&gt;&lt;img src="https://i.ytimg.com/vi/VNArxCAxYVc/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 639 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>let's try INDOMIE #food</title>
+<id>https://capacitator.github.io/life/#yt-pfdLmVidhZg</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/pfdLmVidhZg"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-pfdLmVidhZg"/>
+<published>2025-12-01T00:00:00Z</published>
+<updated>2025-12-01T00:00:00Z</updated>
+<category term="food" label="Food &amp; cooking"/>
+<summary>Short on my YouTube channel. 606 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/pfdLmVidhZg"&gt;&lt;img src="https://i.ytimg.com/vi/pfdLmVidhZg/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 606 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Best stop in Taichung</title>
+<id>https://capacitator.github.io/life/#yt-U1arxp2XP88</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/U1arxp2XP88"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-U1arxp2XP88"/>
+<published>2025-11-29T00:00:00Z</published>
+<updated>2025-11-29T00:00:00Z</updated>
+<category term="taiwan" label="Taiwan life &amp; trips"/>
+<summary>Short on my YouTube channel. 126 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/U1arxp2XP88"&gt;&lt;img src="https://i.ytimg.com/vi/U1arxp2XP88/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 126 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Just another day at yizhong night market #taiwan</title>
+<id>https://capacitator.github.io/life/#yt-vmf6zt3OZgc</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/vmf6zt3OZgc"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-vmf6zt3OZgc"/>
+<published>2025-11-27T00:00:00Z</published>
+<updated>2025-11-27T00:00:00Z</updated>
+<category term="food" label="Food &amp; cooking"/>
+<summary>Short on my YouTube channel. 135 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/vmf6zt3OZgc"&gt;&lt;img src="https://i.ytimg.com/vi/vmf6zt3OZgc/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 135 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>THAI yum yum</title>
+<id>https://capacitator.github.io/life/#yt-MtYjFv-VI_w</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/MtYjFv-VI_w"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-MtYjFv-VI_w"/>
+<published>2025-11-26T00:00:00Z</published>
+<updated>2025-11-26T00:00:00Z</updated>
+<category term="food" label="Food &amp; cooking"/>
+<summary>Short on my YouTube channel. 352 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/MtYjFv-VI_w"&gt;&lt;img src="https://i.ytimg.com/vi/MtYjFv-VI_w/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 352 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>How to get breakfast taiwan edition #taiwan</title>
+<id>https://capacitator.github.io/life/#yt-qhok7-8eNXw</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/qhok7-8eNXw"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-qhok7-8eNXw"/>
+<published>2025-11-24T00:00:00Z</published>
+<updated>2025-11-24T00:00:00Z</updated>
+<category term="food" label="Food &amp; cooking"/>
+<summary>Short on my YouTube channel. 454 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/qhok7-8eNXw"&gt;&lt;img src="https://i.ytimg.com/vi/qhok7-8eNXw/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 454 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>I bet you haven't seen this in Taiwan. #taiwan</title>
+<id>https://capacitator.github.io/life/#yt-Pia76_pR0SA</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/Pia76_pR0SA"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-Pia76_pR0SA"/>
+<published>2025-11-23T00:00:00Z</published>
+<updated>2025-11-23T00:00:00Z</updated>
+<category term="taiwan" label="Taiwan life &amp; trips"/>
+<summary>Short on my YouTube channel. 316 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/Pia76_pR0SA"&gt;&lt;img src="https://i.ytimg.com/vi/Pia76_pR0SA/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 316 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Taichung train station in under a minute. #2025商圈嬉遊季</title>
+<id>https://capacitator.github.io/life/#yt-PVcndQEJHic</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/PVcndQEJHic"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-PVcndQEJHic"/>
+<published>2025-11-15T00:00:00Z</published>
+<updated>2025-11-15T00:00:00Z</updated>
+<category term="taiwan" label="Taiwan life &amp; trips"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/PVcndQEJHic"&gt;&lt;img src="https://i.ytimg.com/vi/PVcndQEJHic/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Avoid going here at all costs #taiwan</title>
+<id>https://capacitator.github.io/life/#yt-NIeZqnLBzGY</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/NIeZqnLBzGY"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-NIeZqnLBzGY"/>
+<published>2025-11-09T00:00:00Z</published>
+<updated>2025-11-09T00:00:00Z</updated>
+<category term="taiwan" label="Taiwan life &amp; trips"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/NIeZqnLBzGY"&gt;&lt;img src="https://i.ytimg.com/vi/NIeZqnLBzGY/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Just saw this in Taiwan!! #taiwan</title>
+<id>https://capacitator.github.io/life/#yt-nQtuMq8BeAM</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/nQtuMq8BeAM"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-nQtuMq8BeAM"/>
+<published>2025-09-27T00:00:00Z</published>
+<updated>2025-09-27T00:00:00Z</updated>
+<category term="taiwan" label="Taiwan life &amp; trips"/>
+<summary>Short on my YouTube channel. 192 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/nQtuMq8BeAM"&gt;&lt;img src="https://i.ytimg.com/vi/nQtuMq8BeAM/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 192 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>#funny #lgbtq</title>
+<id>https://capacitator.github.io/life/#yt-D7CXSug8M3I</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/D7CXSug8M3I"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-D7CXSug8M3I"/>
+<published>2025-08-19T00:00:00Z</published>
+<updated>2025-08-19T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/D7CXSug8M3I"&gt;&lt;img src="https://i.ytimg.com/vi/D7CXSug8M3I/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Cotton candy</title>
+<id>https://capacitator.github.io/life/#yt-u1C6MvXYZNM</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/u1C6MvXYZNM"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-u1C6MvXYZNM"/>
+<published>2025-08-17T00:00:00Z</published>
+<updated>2025-08-17T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/u1C6MvXYZNM"&gt;&lt;img src="https://i.ytimg.com/vi/u1C6MvXYZNM/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>How would you feel?</title>
+<id>https://capacitator.github.io/life/#yt-2jbuwPIUK7A</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/2jbuwPIUK7A"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-2jbuwPIUK7A"/>
+<published>2025-08-17T00:00:00Z</published>
+<updated>2025-08-17T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/2jbuwPIUK7A"&gt;&lt;img src="https://i.ytimg.com/vi/2jbuwPIUK7A/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Have you seen this CREED EDIT?</title>
+<id>https://capacitator.github.io/life/#yt-z2az1LHcovI</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/z2az1LHcovI"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-z2az1LHcovI"/>
+<published>2025-08-17T00:00:00Z</published>
+<updated>2025-08-17T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/z2az1LHcovI"&gt;&lt;img src="https://i.ytimg.com/vi/z2az1LHcovI/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Toma Toma Toma Toma</title>
+<id>https://capacitator.github.io/life/#yt-nHTK8BgVKzM</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/nHTK8BgVKzM"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-nHTK8BgVKzM"/>
+<published>2025-08-17T00:00:00Z</published>
+<updated>2025-08-17T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/nHTK8BgVKzM"&gt;&lt;img src="https://i.ytimg.com/vi/nHTK8BgVKzM/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Do you use chopsticks like this?</title>
+<id>https://capacitator.github.io/life/#yt-CjoMtbBC64s</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/CjoMtbBC64s"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-CjoMtbBC64s"/>
+<published>2025-08-17T00:00:00Z</published>
+<updated>2025-08-17T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/CjoMtbBC64s"&gt;&lt;img src="https://i.ytimg.com/vi/CjoMtbBC64s/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>stich pe stich pe stich. Have you seen this?</title>
+<id>https://capacitator.github.io/life/#yt-PFmRz2hffgQ</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/PFmRz2hffgQ"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-PFmRz2hffgQ"/>
+<published>2025-08-17T00:00:00Z</published>
+<updated>2025-08-17T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/PFmRz2hffgQ"&gt;&lt;img src="https://i.ytimg.com/vi/PFmRz2hffgQ/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>What are you looking at?</title>
+<id>https://capacitator.github.io/life/#yt-dgCG1_xGmlk</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/dgCG1_xGmlk"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-dgCG1_xGmlk"/>
+<published>2025-08-17T00:00:00Z</published>
+<updated>2025-08-17T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel. 293 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/dgCG1_xGmlk"&gt;&lt;img src="https://i.ytimg.com/vi/dgCG1_xGmlk/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 293 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>#outofyourleague</title>
+<id>https://capacitator.github.io/life/#yt-uneHeVL_kn8</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/uneHeVL_kn8"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-uneHeVL_kn8"/>
+<published>2025-08-17T00:00:00Z</published>
+<updated>2025-08-17T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/uneHeVL_kn8"&gt;&lt;img src="https://i.ytimg.com/vi/uneHeVL_kn8/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Do you use samsung? #holyfreakingairball</title>
+<id>https://capacitator.github.io/life/#yt-4KTG6xyYQoA</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/4KTG6xyYQoA"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-4KTG6xyYQoA"/>
+<published>2025-08-14T00:00:00Z</published>
+<updated>2025-08-14T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/4KTG6xyYQoA"&gt;&lt;img src="https://i.ytimg.com/vi/4KTG6xyYQoA/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Whaysaup #hello</title>
+<id>https://capacitator.github.io/life/#yt-EVeu2CQ0uN8</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/EVeu2CQ0uN8"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-EVeu2CQ0uN8"/>
+<published>2025-08-13T00:00:00Z</published>
+<updated>2025-08-13T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/EVeu2CQ0uN8"&gt;&lt;img src="https://i.ytimg.com/vi/EVeu2CQ0uN8/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>What happened here? #taiwan #mystery</title>
+<id>https://capacitator.github.io/life/#yt-HA6hq6YaR-M</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/HA6hq6YaR-M"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-HA6hq6YaR-M"/>
+<published>2025-08-12T00:00:00Z</published>
+<updated>2025-08-12T00:00:00Z</updated>
+<category term="taiwan" label="Taiwan life &amp; trips"/>
+<summary>Short on my YouTube channel. 1,164 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/HA6hq6YaR-M"&gt;&lt;img src="https://i.ytimg.com/vi/HA6hq6YaR-M/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 1,164 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Did I nail it? #bottleflip</title>
+<id>https://capacitator.github.io/life/#yt-zSnI5wl9nQc</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/zSnI5wl9nQc"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-zSnI5wl9nQc"/>
+<published>2025-08-12T00:00:00Z</published>
+<updated>2025-08-12T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel. 267 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/zSnI5wl9nQc"&gt;&lt;img src="https://i.ytimg.com/vi/zSnI5wl9nQc/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 267 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>#laugh #taiwan #jet2holiday</title>
+<id>https://capacitator.github.io/life/#yt-eHNTKibaR6M</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/eHNTKibaR6M"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-eHNTKibaR6M"/>
+<published>2025-08-11T00:00:00Z</published>
+<updated>2025-08-11T00:00:00Z</updated>
+<category term="taiwan" label="Taiwan life &amp; trips"/>
+<summary>Short on my YouTube channel. 149 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/eHNTKibaR6M"&gt;&lt;img src="https://i.ytimg.com/vi/eHNTKibaR6M/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 149 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Do you know what this drink is? #minerals #drink #taiwan</title>
+<id>https://capacitator.github.io/life/#yt-xdg1kiaF2xc</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/xdg1kiaF2xc"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-xdg1kiaF2xc"/>
+<published>2025-08-11T00:00:00Z</published>
+<updated>2025-08-11T00:00:00Z</updated>
+<category term="food" label="Food &amp; cooking"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/xdg1kiaF2xc"&gt;&lt;img src="https://i.ytimg.com/vi/xdg1kiaF2xc/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Have you seen this before? #mineral #drink #new #taiwan</title>
+<id>https://capacitator.github.io/life/#yt-sjePbcINgco</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/sjePbcINgco"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-sjePbcINgco"/>
+<published>2025-08-10T00:00:00Z</published>
+<updated>2025-08-10T00:00:00Z</updated>
+<category term="food" label="Food &amp; cooking"/>
+<summary>Short on my YouTube channel. 336 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/sjePbcINgco"&gt;&lt;img src="https://i.ytimg.com/vi/sjePbcINgco/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 336 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Had a wholesome interaction with a hardworking employee #taiwan</title>
+<id>https://capacitator.github.io/life/#yt-txqiui9FiVI</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/txqiui9FiVI"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-txqiui9FiVI"/>
+<published>2025-08-08T00:00:00Z</published>
+<updated>2025-08-08T00:00:00Z</updated>
+<category term="taiwan" label="Taiwan life &amp; trips"/>
+<summary>Short on my YouTube channel. 363 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/txqiui9FiVI"&gt;&lt;img src="https://i.ytimg.com/vi/txqiui9FiVI/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 363 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>#food #taiwan #foodintaiwan</title>
+<id>https://capacitator.github.io/life/#yt-Dsb_LrA8wpM</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/Dsb_LrA8wpM"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-Dsb_LrA8wpM"/>
+<published>2025-08-08T00:00:00Z</published>
+<updated>2025-08-08T00:00:00Z</updated>
+<category term="food" label="Food &amp; cooking"/>
+<summary>Short on my YouTube channel. 256 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/Dsb_LrA8wpM"&gt;&lt;img src="https://i.ytimg.com/vi/Dsb_LrA8wpM/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 256 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Taipei in pictures #taipei</title>
+<id>https://capacitator.github.io/life/#yt-cVlL5Xu4d_Y</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/cVlL5Xu4d_Y"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-cVlL5Xu4d_Y"/>
+<published>2025-08-03T00:00:00Z</published>
+<updated>2025-08-03T00:00:00Z</updated>
+<category term="taiwan" label="Taiwan life &amp; trips"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/cVlL5Xu4d_Y"&gt;&lt;img src="https://i.ytimg.com/vi/cVlL5Xu4d_Y/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>#flow #gyeser</title>
+<id>https://capacitator.github.io/life/#yt-dNCFn5BZyp8</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/dNCFn5BZyp8"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-dNCFn5BZyp8"/>
+<published>2025-07-31T00:00:00Z</published>
+<updated>2025-07-31T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel. 1,418 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/dNCFn5BZyp8"&gt;&lt;img src="https://i.ytimg.com/vi/dNCFn5BZyp8/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 1,418 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Hello World!!!</title>
+<id>https://uglywriter.substack.com/p/hello-world</id>
+<link rel="alternate" type="text/html" href="https://capacitator.github.io/writing/hello-world/"/>
+<link rel="related" type="text/html" href="https://uglywriter.substack.com/p/hello-world"/>
+<published>2025-07-18T00:00:00Z</published>
+<updated>2025-07-18T00:00:00Z</updated>
+<category term="poems" label="Poems"/>
+<summary>My first post I fell in love with writing when I was in middle school (Grade 10) after my mother's book cabinet took my breath away. When I was faced with the gruelling demands of high school (Grade 11/12), my love proved to be fickle (dropped at the…</summary>
+<content type="html">&lt;p&gt;I fell in love with writing when I was in middle school (Grade 10) after my mother's book cabinet took my breath away. When I was faced with the gruelling demands of high school (Grade 11/12), my love proved to be fickle (dropped at the first sign of trouble). Although it's easy to put the blame on the tight schedules or persistent aching stomach, deep down I had no voice left. Nothing.&lt;/p&gt;
+&lt;p&gt;The days were like trying to get on a train I'd long missed, and nights spent stressing that I was still far away from it. Finally, when I had time in college, I just couldn't get myself to it. Now what—was it the scars? I don't know. I may never know. The falling tears might hold the answer.&lt;/p&gt;
+&lt;p&gt;"Didn't I graduate in 2020?" It's been long, hasn't it? Yes, I guess. It's for the "but, then, if, when, can?" to explain—all those years that slipped away while I waited.&lt;/p&gt;
+&lt;p&gt;Why now then, you ask? The silence, the pain suppressed for what feels like an eternity, are aching, kicking to come out of their forced enclosure. They see no other way. I tried to bury them, move with them, but they aren't mine to keep. That's for the world to absorb back, and pass on to the next traveller.&lt;/p&gt;
+&lt;p&gt;So yes, here I am trying to woo my lover again. She's been lingering with AI lately (at the “whimps” of gazillionaries) and the world says she will soon be theirs to keep.&lt;/p&gt;
+&lt;p&gt;But until then, she's mine to flirt with...&lt;/p&gt;
+&lt;p&gt;Originally published on Substack: &lt;a href="https://uglywriter.substack.com/p/hello-world"&gt;https://uglywriter.substack.com/p/hello-world&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>found it #found</title>
+<id>https://capacitator.github.io/life/#yt-a6Atg9QZUSE</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/a6Atg9QZUSE"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-a6Atg9QZUSE"/>
+<published>2025-07-13T00:00:00Z</published>
+<updated>2025-07-13T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel. 298 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/a6Atg9QZUSE"&gt;&lt;img src="https://i.ytimg.com/vi/a6Atg9QZUSE/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 298 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Can anyone answer this? #why #funny</title>
+<id>https://capacitator.github.io/life/#yt-om6Qw6FHbsI</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/om6Qw6FHbsI"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-om6Qw6FHbsI"/>
+<published>2025-07-11T00:00:00Z</published>
+<updated>2025-07-11T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel. 139 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/om6Qw6FHbsI"&gt;&lt;img src="https://i.ytimg.com/vi/om6Qw6FHbsI/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 139 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Do you have them yet? #stunning</title>
+<id>https://capacitator.github.io/life/#yt-UkW3VTz00E0</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/UkW3VTz00E0"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-UkW3VTz00E0"/>
+<published>2025-07-11T00:00:00Z</published>
+<updated>2025-07-11T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel. 1,261 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/UkW3VTz00E0"&gt;&lt;img src="https://i.ytimg.com/vi/UkW3VTz00E0/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 1,261 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Tired of this #tired #frustration</title>
+<id>https://capacitator.github.io/life/#yt-4LFZ9hdaExc</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/4LFZ9hdaExc"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-4LFZ9hdaExc"/>
+<published>2025-07-10T00:00:00Z</published>
+<updated>2025-07-10T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel. 867 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/4LFZ9hdaExc"&gt;&lt;img src="https://i.ytimg.com/vi/4LFZ9hdaExc/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 867 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Does this happen to you like every single day?</title>
+<id>https://capacitator.github.io/life/#yt--jWOAvSjyws</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/-jWOAvSjyws"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt--jWOAvSjyws"/>
+<published>2025-07-05T00:00:00Z</published>
+<updated>2025-07-05T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/-jWOAvSjyws"&gt;&lt;img src="https://i.ytimg.com/vi/-jWOAvSjyws/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Never add this #food #friedrice #taiwan</title>
+<id>https://capacitator.github.io/life/#yt--i8NSR6LX8A</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/-i8NSR6LX8A"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt--i8NSR6LX8A"/>
+<published>2025-07-04T00:00:00Z</published>
+<updated>2025-07-04T00:00:00Z</updated>
+<category term="food" label="Food &amp; cooking"/>
+<summary>Short on my YouTube channel. 1,122 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/-i8NSR6LX8A"&gt;&lt;img src="https://i.ytimg.com/vi/-i8NSR6LX8A/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 1,122 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>When your favourite food spot is closed but you get this instead #food #doggie</title>
+<id>https://capacitator.github.io/life/#yt-uiM87-RJ8E8</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/uiM87-RJ8E8"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-uiM87-RJ8E8"/>
+<published>2025-07-03T00:00:00Z</published>
+<updated>2025-07-03T00:00:00Z</updated>
+<category term="food" label="Food &amp; cooking"/>
+<summary>Short on my YouTube channel. 1,350 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/uiM87-RJ8E8"&gt;&lt;img src="https://i.ytimg.com/vi/uiM87-RJ8E8/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 1,350 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>This always gets me #doggo #doggie</title>
+<id>https://capacitator.github.io/life/#yt-kzaKEpFdvds</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/kzaKEpFdvds"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-kzaKEpFdvds"/>
+<published>2025-07-03T00:00:00Z</published>
+<updated>2025-07-03T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel. 1,041 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/kzaKEpFdvds"&gt;&lt;img src="https://i.ytimg.com/vi/kzaKEpFdvds/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 1,041 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Finally found weenie #oscar #weenie</title>
+<id>https://capacitator.github.io/life/#yt-6sRViGh7Sjg</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/6sRViGh7Sjg"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-6sRViGh7Sjg"/>
+<published>2025-07-03T00:00:00Z</published>
+<updated>2025-07-03T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel. 1,436 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/6sRViGh7Sjg"&gt;&lt;img src="https://i.ytimg.com/vi/6sRViGh7Sjg/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 1,436 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Hey everyone, I am weenie #weenie #oscar</title>
+<id>https://capacitator.github.io/life/#yt-G-ZnYP5d-wY</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/G-ZnYP5d-wY"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-G-ZnYP5d-wY"/>
+<published>2025-07-03T00:00:00Z</published>
+<updated>2025-07-03T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel. 1,516 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/G-ZnYP5d-wY"&gt;&lt;img src="https://i.ytimg.com/vi/G-ZnYP5d-wY/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 1,516 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Do you also need a vacation?</title>
+<id>https://capacitator.github.io/life/#yt-zHJq4F2I1SE</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/zHJq4F2I1SE"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-zHJq4F2I1SE"/>
+<published>2025-07-01T00:00:00Z</published>
+<updated>2025-07-01T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel. 1,228 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/zHJq4F2I1SE"&gt;&lt;img src="https://i.ytimg.com/vi/zHJq4F2I1SE/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 1,228 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>What's stopping you from getting this gaming set-up? #gaming #setup</title>
+<id>https://capacitator.github.io/life/#yt-TW64-bLDAaY</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/TW64-bLDAaY"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-TW64-bLDAaY"/>
+<published>2025-06-29T00:00:00Z</published>
+<updated>2025-06-29T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel. 1,731 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/TW64-bLDAaY"&gt;&lt;img src="https://i.ytimg.com/vi/TW64-bLDAaY/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 1,731 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Sunday #sunday</title>
+<id>https://capacitator.github.io/life/#yt-SW5zksjYjmo</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/SW5zksjYjmo"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-SW5zksjYjmo"/>
+<published>2025-06-28T00:00:00Z</published>
+<updated>2025-06-28T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/SW5zksjYjmo"&gt;&lt;img src="https://i.ytimg.com/vi/SW5zksjYjmo/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Instant cooking #food #cooking #instant</title>
+<id>https://capacitator.github.io/life/#yt-Tk8tsFP9Ng4</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/Tk8tsFP9Ng4"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-Tk8tsFP9Ng4"/>
+<published>2025-06-26T00:00:00Z</published>
+<updated>2025-06-26T00:00:00Z</updated>
+<category term="food" label="Food &amp; cooking"/>
+<summary>Short on my YouTube channel. 2,227 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/Tk8tsFP9Ng4"&gt;&lt;img src="https://i.ytimg.com/vi/Tk8tsFP9Ng4/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 2,227 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Trying out the hyped indomie noodles #indomie #indonesia</title>
+<id>https://capacitator.github.io/life/#yt-7BRY0vDeefM</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/7BRY0vDeefM"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-7BRY0vDeefM"/>
+<published>2025-06-26T00:00:00Z</published>
+<updated>2025-06-26T00:00:00Z</updated>
+<category term="food" label="Food &amp; cooking"/>
+<summary>Short on my YouTube channel. 978 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/7BRY0vDeefM"&gt;&lt;img src="https://i.ytimg.com/vi/7BRY0vDeefM/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 978 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Unacceptable behaviour online #hate #india</title>
+<id>https://capacitator.github.io/life/#yt-8i3ECnbTm0s</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/8i3ECnbTm0s"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-8i3ECnbTm0s"/>
+<published>2025-06-25T00:00:00Z</published>
+<updated>2025-06-25T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel. 297 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/8i3ECnbTm0s"&gt;&lt;img src="https://i.ytimg.com/vi/8i3ECnbTm0s/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 297 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>This will kill all excuses #motivation</title>
+<id>https://capacitator.github.io/life/#yt-upKMyTRYjGE</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/upKMyTRYjGE"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-upKMyTRYjGE"/>
+<published>2025-06-25T00:00:00Z</published>
+<updated>2025-06-25T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel. 243 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/upKMyTRYjGE"&gt;&lt;img src="https://i.ytimg.com/vi/upKMyTRYjGE/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 243 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Day in Taiwan #dayinmylife</title>
+<id>https://capacitator.github.io/life/#yt-GUPtbG25AIQ</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/GUPtbG25AIQ"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-GUPtbG25AIQ"/>
+<published>2025-06-25T00:00:00Z</published>
+<updated>2025-06-25T00:00:00Z</updated>
+<category term="taiwan" label="Taiwan life &amp; trips"/>
+<summary>Short on my YouTube channel. 342 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/GUPtbG25AIQ"&gt;&lt;img src="https://i.ytimg.com/vi/GUPtbG25AIQ/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 342 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Pasta #cooking #pasta</title>
+<id>https://capacitator.github.io/life/#yt-7WbnvVogT_g</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/7WbnvVogT_g"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-7WbnvVogT_g"/>
+<published>2025-06-24T00:00:00Z</published>
+<updated>2025-06-24T00:00:00Z</updated>
+<category term="food" label="Food &amp; cooking"/>
+<summary>Short on my YouTube channel. 1,955 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/7WbnvVogT_g"&gt;&lt;img src="https://i.ytimg.com/vi/7WbnvVogT_g/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 1,955 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>It's Pasta time. Mamamia #cooking</title>
+<id>https://capacitator.github.io/life/#yt-y4S6COI6kZs</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/y4S6COI6kZs"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-y4S6COI6kZs"/>
+<published>2025-06-24T00:00:00Z</published>
+<updated>2025-06-24T00:00:00Z</updated>
+<category term="food" label="Food &amp; cooking"/>
+<summary>Short on my YouTube channel. 211 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/y4S6COI6kZs"&gt;&lt;img src="https://i.ytimg.com/vi/y4S6COI6kZs/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 211 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Guess what is it? #food #cooking</title>
+<id>https://capacitator.github.io/life/#yt-MO78R3kB-AE</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/MO78R3kB-AE"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-MO78R3kB-AE"/>
+<published>2025-06-23T00:00:00Z</published>
+<updated>2025-06-23T00:00:00Z</updated>
+<category term="food" label="Food &amp; cooking"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/MO78R3kB-AE"&gt;&lt;img src="https://i.ytimg.com/vi/MO78R3kB-AE/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Food Food</title>
+<id>https://capacitator.github.io/life/#yt-dV7AOIl21bY</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/dV7AOIl21bY"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-dV7AOIl21bY"/>
+<published>2025-06-23T00:00:00Z</published>
+<updated>2025-06-23T00:00:00Z</updated>
+<category term="food" label="Food &amp; cooking"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/dV7AOIl21bY"&gt;&lt;img src="https://i.ytimg.com/vi/dV7AOIl21bY/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Cooking</title>
+<id>https://capacitator.github.io/life/#yt-tslqc-DkmfI</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/tslqc-DkmfI"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-tslqc-DkmfI"/>
+<published>2025-06-23T00:00:00Z</published>
+<updated>2025-06-23T00:00:00Z</updated>
+<category term="food" label="Food &amp; cooking"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/tslqc-DkmfI"&gt;&lt;img src="https://i.ytimg.com/vi/tslqc-DkmfI/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>I cook so that you don't have to #cooking</title>
+<id>https://capacitator.github.io/life/#yt-0b38rQA7Fmk</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/0b38rQA7Fmk"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-0b38rQA7Fmk"/>
+<published>2025-06-23T00:00:00Z</published>
+<updated>2025-06-23T00:00:00Z</updated>
+<category term="food" label="Food &amp; cooking"/>
+<summary>Short on my YouTube channel. 1,840 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/0b38rQA7Fmk"&gt;&lt;img src="https://i.ytimg.com/vi/0b38rQA7Fmk/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 1,840 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Don't get scammed #lifeisbutadream</title>
+<id>https://capacitator.github.io/life/#yt-kyrrcRjHDlg</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/kyrrcRjHDlg"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-kyrrcRjHDlg"/>
+<published>2025-06-22T00:00:00Z</published>
+<updated>2025-06-22T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/kyrrcRjHDlg"&gt;&lt;img src="https://i.ytimg.com/vi/kyrrcRjHDlg/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Can you do this everyday?</title>
+<id>https://capacitator.github.io/life/#yt-_y6G_yUGfXk</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/_y6G_yUGfXk"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-_y6G_yUGfXk"/>
+<published>2025-06-22T00:00:00Z</published>
+<updated>2025-06-22T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/_y6G_yUGfXk"&gt;&lt;img src="https://i.ytimg.com/vi/_y6G_yUGfXk/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Don't believe everything you see online. People exaggerate all the time.</title>
+<id>https://capacitator.github.io/life/#yt-6AGR66tf34U</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/6AGR66tf34U"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-6AGR66tf34U"/>
+<published>2025-06-22T00:00:00Z</published>
+<updated>2025-06-22T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/6AGR66tf34U"&gt;&lt;img src="https://i.ytimg.com/vi/6AGR66tf34U/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>ting ting ting</title>
+<id>https://capacitator.github.io/life/#yt-hrU94vhBpkQ</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/hrU94vhBpkQ"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-hrU94vhBpkQ"/>
+<published>2025-06-22T00:00:00Z</published>
+<updated>2025-06-22T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/hrU94vhBpkQ"&gt;&lt;img src="https://i.ytimg.com/vi/hrU94vhBpkQ/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Here to help #listening</title>
+<id>https://capacitator.github.io/life/#yt-2Czf3Pm4aRU</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/2Czf3Pm4aRU"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-2Czf3Pm4aRU"/>
+<published>2025-06-22T00:00:00Z</published>
+<updated>2025-06-22T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/2Czf3Pm4aRU"&gt;&lt;img src="https://i.ytimg.com/vi/2Czf3Pm4aRU/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Why we fail #procrastinating</title>
+<id>https://capacitator.github.io/life/#yt-CHjiJ4XSxDA</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/CHjiJ4XSxDA"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-CHjiJ4XSxDA"/>
+<published>2025-06-22T00:00:00Z</published>
+<updated>2025-06-22T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/CHjiJ4XSxDA"&gt;&lt;img src="https://i.ytimg.com/vi/CHjiJ4XSxDA/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Taiwanese food hits different</title>
+<id>https://capacitator.github.io/life/#yt-ZJdDbv4i4Vo</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/ZJdDbv4i4Vo"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-ZJdDbv4i4Vo"/>
+<published>2025-06-22T00:00:00Z</published>
+<updated>2025-06-22T00:00:00Z</updated>
+<category term="food" label="Food &amp; cooking"/>
+<summary>Short on my YouTube channel. 231 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/ZJdDbv4i4Vo"&gt;&lt;img src="https://i.ytimg.com/vi/ZJdDbv4i4Vo/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 231 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Taiwan new food</title>
+<id>https://capacitator.github.io/life/#yt-BhSqrzyjZpE</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/BhSqrzyjZpE"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-BhSqrzyjZpE"/>
+<published>2025-06-22T00:00:00Z</published>
+<updated>2025-06-22T00:00:00Z</updated>
+<category term="food" label="Food &amp; cooking"/>
+<summary>Short on my YouTube channel. 151 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/BhSqrzyjZpE"&gt;&lt;img src="https://i.ytimg.com/vi/BhSqrzyjZpE/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 151 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>#childhood</title>
+<id>https://capacitator.github.io/life/#yt-FnG3YsEwJZI</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/FnG3YsEwJZI"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-FnG3YsEwJZI"/>
+<published>2025-06-20T00:00:00Z</published>
+<updated>2025-06-20T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/FnG3YsEwJZI"&gt;&lt;img src="https://i.ytimg.com/vi/FnG3YsEwJZI/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>ting ting ting</title>
+<id>https://capacitator.github.io/life/#yt-aXIrD5FcTzA</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/aXIrD5FcTzA"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-aXIrD5FcTzA"/>
+<published>2025-06-20T00:00:00Z</published>
+<updated>2025-06-20T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel. 610 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/aXIrD5FcTzA"&gt;&lt;img src="https://i.ytimg.com/vi/aXIrD5FcTzA/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 610 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>tang tang tang #romantic</title>
+<id>https://capacitator.github.io/life/#yt-x-WwGnUVWGY</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/x-WwGnUVWGY"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-x-WwGnUVWGY"/>
+<published>2025-06-20T00:00:00Z</published>
+<updated>2025-06-20T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/x-WwGnUVWGY"&gt;&lt;img src="https://i.ytimg.com/vi/x-WwGnUVWGY/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>tang tang tang</title>
+<id>https://capacitator.github.io/life/#yt-76dy6siNViY</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/76dy6siNViY"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-76dy6siNViY"/>
+<published>2025-06-20T00:00:00Z</published>
+<updated>2025-06-20T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Short on my YouTube channel. 183 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/76dy6siNViY"&gt;&lt;img src="https://i.ytimg.com/vi/76dy6siNViY/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 183 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>How it started Vs How it's going featuring water dispenser #foreigner #lifeintaiwan</title>
+<id>https://capacitator.github.io/life/#yt-kspWXyMYMXo</id>
+<link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/kspWXyMYMXo"/>
+<link rel="related" type="text/html" href="https://capacitator.github.io/life/#yt-kspWXyMYMXo"/>
+<published>2025-05-25T00:00:00Z</published>
+<updated>2025-05-25T00:00:00Z</updated>
+<category term="taiwan" label="Taiwan life &amp; trips"/>
+<summary>Short on my YouTube channel. 783 views when I last checked.</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/kspWXyMYMXo"&gt;&lt;img src="https://i.ytimg.com/vi/kspWXyMYMXo/mqdefault.jpg" width="320" height="180" alt=""&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Short on my YouTube channel. 783 views when I last checked.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>My first video from Taiwan</title>
+<id>https://capacitator.github.io/life/#chapter-first-video</id>
+<link rel="alternate" type="text/html" href="https://capacitator.github.io/life/#chapter-first-video"/>
+<published>2025-05-25T00:00:00Z</published>
+<updated>2025-05-25T00:00:00Z</updated>
+<category term="videos" label="Videos &amp; posts"/>
+<summary>Posted my first Short, about a water dispenser. So I was already in Taiwan by late May 2025.</summary>
+</entry>
+</feed>

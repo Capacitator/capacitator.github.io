@@ -1,0 +1,15 @@
+{
+  "_readme": "One block per poem, any order (the window sorts newest first). text is a list of lines; use an empty string \"\" for a blank line between stanzas. Leave text as [] if you have not typed it up yet: the card then says the words are still to come. date is YYYY-MM-DD or YYYY-MM. url is optional (a video of you reading it, an Instagram post). Add title_zh / text_zh / note_zh for a Chinese version. Template: {\"id\": \"short-name\", \"title\": \"\", \"date\": \"\", \"text\": [\"line one\", \"line two\", \"\", \"next stanza\"], \"note\": \"where or why I wrote it\", \"url\": \"\"}",
+  "poems": [
+    {
+      "id": "cars-going-nowhere",
+      "title": "Cars going nowhere",
+      "title_zh": "哪裡也不去的車",
+      "date": "2026-11-21",
+      "text": [],
+      "note": "I read this one on camera. The written words still need typing up here.",
+      "note_zh": "這首我對著鏡頭唸過，文字版還沒打上來。",
+      "url": "https://www.youtube.com/shorts/_WCnJMvXddY"
+    }
+  ]
+}

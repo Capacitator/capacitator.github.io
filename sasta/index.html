@@ -1,0 +1,780 @@
+<!doctype html>
+<!--
+  Sasta: flight price finder.
+  Copyright (c) 2026 Sufal Chhabra. All rights reserved.
+  Look borrowed from this site's CV page: layout after Bartosz Jarocki's CV (MIT licence),
+  colours are Flexoki by Steph Ango (MIT licence). Notes for maintainers: docs/SASTA.md in the private repo.
+
+  Three parts of this file are written by a script from the site's own code and data, between
+  "gen:" comments: the structured data in the head, the worked example and the card offer tables.
+  Edit data/flight-offers.json or the visible text, then run the script again (sasta_build.py, see docs/SASTA.md).
+-->
+<html lang="en">
+<head>
+<!-- Google tag (Analytics, property "capacitator.github.io") -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PSPFVVN2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sasti flight kaise dhundhe: Hinglish flight search | Sasta</title>
+<meta name="description" content="Sasti flight kaise dhundhe? Type your trip in Hinglish or Hindi. Sasta opens Google Flights, Skyscanner, MakeMyTrip, ixigo with it filled in. No prices fetched.">
+<!-- SEO + AI: share cards and structured data. See docs/SEO.md -->
+<link rel="canonical" href="https://capacitator.github.io/sasta/">
+<link rel="alternate" hreflang="en" href="https://capacitator.github.io/sasta/">
+<link rel="alternate" hreflang="hi" href="https://capacitator.github.io/sasta/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sufal">
+<meta property="og:title" content="Sasta: one line, every flight site">
+<meta property="og:description" content="Type &quot;dilli se mumbai 25 dec 2 log&quot;. Google Flights, Skyscanner, MakeMyTrip, ixigo and six more open with the trip filled in. You read the price there.">
+<meta property="og:url" content="https://capacitator.github.io/sasta/">
+<meta property="og:image" content="https://capacitator.github.io/sasta/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sasta: a search box with the words dilli se mumbai 25 dec 2 log, and a list of flight sites that open with that trip filled in.">
+<meta property="og:locale" content="en_IN">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sasta: one line, every flight site">
+<meta name="twitter:description" content="Type the trip the way you say it. Every flight site opens with it filled in, and Sasta does the card-offer maths on the prices you type back.">
+<meta name="twitter:image" content="https://capacitator.github.io/sasta/og.png">
+<meta name="author" content="Sufal Chhabra">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#FFFCF0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#100F0F" media="(prefers-color-scheme: dark)">
+<link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">
+<link rel="search" type="application/opensearchdescription+xml" title="Sasta flights" href="opensearch.xml">
+<link rel="icon" href="/img/sufal-face.jpg">
+<!-- gen:jsonld -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "@id": "https://capacitator.github.io/sasta/#app",
+   "name": "Sasta",
+   "alternateName": [
+    "Sasta flight price finder",
+    "सस्ता"
+   ],
+   "url": "https://capacitator.github.io/sasta/",
+   "applicationCategory": "TravelApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "inLanguage": [
+    "en",
+    "hi",
+    "hi-Latn"
+   ],
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+   },
+   "description": "Type a trip in Hinglish, Hindi or English and open every major flight site with the search already filled in. Sasta then does the card-offer and forex maths on the prices you type in. It does not fetch prices or book tickets.",
+   "featureList": [
+    "Reads a trip typed in Hinglish, Hindi or English",
+    "Opens 10 flight sites with the trip filled in",
+    "One link per country edition for Google Flights, Skyscanner, Kayak and Trip.com",
+    "Converts a foreign-currency price to rupees with the card forex fee and GST",
+    "Ranks sites after bank card offers for the cards you own",
+    "Link to any result with ?q=",
+    "Voice input where the browser supports it",
+    "No login, no ads, no price scraping"
+   ],
+   "image": "https://capacitator.github.io/sasta/og.png",
+   "datePublished": "2026-12-10",
+   "dateModified": "2026-12-12",
+   "author": {
+    "@type": "Person",
+    "@id": "https://capacitator.github.io/#sufal",
+    "name": "Sufal Chhabra",
+    "url": "https://capacitator.github.io/"
+   },
+   "copyrightHolder": {
+    "@id": "https://capacitator.github.io/#sufal"
+   },
+   "copyrightYear": 2026,
+   "potentialAction": {
+    "@type": "SearchAction",
+    "target": {
+     "@type": "EntryPoint",
+     "urlTemplate": "https://capacitator.github.io/sasta/?q={trip}"
+    },
+    "query-input": "required name=trip"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://capacitator.github.io/sasta/#webpage",
+   "url": "https://capacitator.github.io/sasta/",
+   "name": "Sasti flight kaise dhundhe: Hinglish flight search | Sasta",
+   "description": "Sasti flight kaise dhundhe? Type your trip in Hinglish or Hindi. Sasta opens Google Flights, Skyscanner, MakeMyTrip, ixigo with it filled in. No prices fetched.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://capacitator.github.io/#site"
+   },
+   "mainEntity": {
+    "@id": "https://capacitator.github.io/sasta/#app"
+   },
+   "breadcrumb": {
+    "@id": "https://capacitator.github.io/sasta/#breadcrumb"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://capacitator.github.io/sasta/og.png",
+    "width": 1200,
+    "height": 630
+   },
+   "datePublished": "2026-12-10",
+   "dateModified": "2026-12-12",
+   "author": {
+    "@id": "https://capacitator.github.io/#sufal"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://capacitator.github.io/sasta/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Sufal",
+     "item": "https://capacitator.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Sasta",
+     "item": "https://capacitator.github.io/sasta/"
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://capacitator.github.io/sasta/#howto",
+   "name": "How to find the cheapest flight with Sasta",
+   "inLanguage": "en",
+   "description": "Type the trip in one line, open each flight site with it filled in, type back the prices you see, and let Sasta rank them after card offers and forex.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Type the trip in one line",
+     "text": "Type the trip in one line. Hinglish, Hindi or English, in any order: “mujhe parso bangalore jana hai lucknow se”. Spelling mistakes in city names are fine. If your browser can listen, tap the mic and say it instead.",
+     "url": "https://capacitator.github.io/sasta/#how"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Check what it understood",
+     "text": "Check what it understood. From, to, dates, people and cabin show up in boxes under the search. Fix any box by hand. If you only named where you are going, it starts from your saved home airport.",
+     "url": "https://capacitator.github.io/sasta/#how"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Open the links",
+     "text": "Open the links. Start with Google Flights, Skyscanner or Kayak to find the flight and the cheapest day. Then open the same trip on the booking sites. MakeMyTrip, Goibibo, ixigo, Cleartrip and EaseMyTrip are where bank card offers apply.",
+     "url": "https://capacitator.github.io/sasta/#how"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Type the price each site shows",
+     "text": "Type the price each site shows. Use the final payable amount, after the convenience fee. A price in dollars or another currency is turned into rupees with your card's forex fee added.",
+     "url": "https://capacitator.github.io/sasta/#how"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Tick the cards you own",
+     "text": "Tick the cards you own. The ranking shows each site's price after the best card offer on file for your cards, cheapest first.",
+     "url": "https://capacitator.github.io/sasta/#how"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Book on the site that wins",
+     "text": "Book on the site that wins. Open the offer's source link, read its terms, and pay there. Sasta does not take bookings.",
+     "url": "https://capacitator.github.io/sasta/#how"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://capacitator.github.io/sasta/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does Sasta show flight prices itself?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Flight sites do not let other pages read their prices, and I would rather send you to the real page than show a stale number. You look, you type what you saw, and Sasta does the card and currency maths."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which flight sites does Sasta open?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google Flights, Skyscanner, Kayak, MakeMyTrip, Goibibo, ixigo, Cleartrip, EaseMyTrip, Trip.com and Wego, each with your trip filled in. Yatra's results page cannot be opened from a link, so that row opens Yatra's search form. Google Flights, Skyscanner, Kayak and Trip.com get one link per country edition."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I search in Hindi or Hinglish?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Write it how you would say it: “mujhe parso bangalore jana hai lucknow se”, “चेन्नई से कोलकाता 5 जनवरी को तीन लोग”, or “delhi to goa 25 dec return 30 dec 2 adults”. Spelling mistakes in city names are fine."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is the same flight cheaper on the US version of Google Flights?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sometimes. Airlines and agents publish different fares for different countries, so the same seat can show one price in rupees and another in dollars. Sasta opens the India, USA and local editions side by side. Type the prices you see and it converts them to rupees, adding the forex fee your card charges and the GST on that fee."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which site has the best card offer on flights?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It changes often and depends on your bank, the day of the week and the size of the booking. Tick the cards you own, type the price each site showed you, and Sasta works out the price after the best offer on file for each site. The offers on file were read on 10 Dec 2026, and most of them end on 31 Dec 2026."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Sasta store my searches or card numbers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It never asks for a card number, only the bank name. Your ticked cards, forex fee, home airport and last few searches are saved in your own browser and nowhere else. Sasta has no server of its own. The trip you search does become part of the page address, after ?q=, so that the result can be shared. This site uses Google Analytics, which can record page addresses, and the web host sees the address of a link you open. The page also loads its font from Google Fonts and today's exchange rates from Frankfurter. If you use the mic, your browser does the listening, and some browsers send the audio to their own speech service to turn it into text (MDN, checked 12 Dec 2026)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Sasta free, and who made it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is free. No login, no ads and no affiliate links: nothing on this page earns money from your booking. It was made by Sufal Chhabra, an Indian living in Taiwan."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between Sasta and Sasti Flight?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Both are free and made by the same person. Sasta is the quick one: type the trip the way you speak, Hinglish or Hindi first, and every site opens. It has a twin for shopping and groceries, Sasta saman. Sasti Flight goes deeper into card offers, forex markup and country editions."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Sasti flight kaise dhundhe?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pehle Google Flights ya Skyscanner par sabse sasta din aur flight dekho. Phir wahi flight MakeMyTrip, Goibibo, ixigo, Cleartrip aur EaseMyTrip par kholo, kyunki bank card ka discount wahin milta hai. Convenience fee jodne ke baad ka final amount dekho, card offer ghatao, aur jahan sabse kam pade wahan book karo. Sasta mein trip ek baar likho, jaise “dilli se mumbai 25 dec 2 log”, aur yeh saari sites us trip ke saath khol deta hai.",
+      "inLanguage": "hi-Latn"
+     },
+     "inLanguage": "hi-Latn"
+    },
+    {
+     "@type": "Question",
+     "name": "Sasti flight ticket kaise book kare?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sasta par booking nahi hoti, yahan se sirf sahi site tak pahunchte ho. Upar trip likho, links kholo, aur har site par payment se pehle ka final amount box mein daalo. Apne cards tick karo. Jo site card offer ke baad sabse sasti nikle, usi site par jaakar ticket book karo. Pay karne se pehle offer ki terms uske source link par zaroor padh lo.",
+      "inLanguage": "hi-Latn"
+     },
+     "inLanguage": "hi-Latn"
+    },
+    {
+     "@type": "Question",
+     "name": "Kya Hinglish ya Hindi mein flight search kar sakte hain?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Haan. Jaise bolte ho waise likho: “kal delhi se mumbai 2 log”, “hum 3 log agle shukravar goa pune se 5 din ke liye”, ya “दिल्ली से गोवा कल 2 लोग”. Shehar ki spelling thodi galat ho to bhi chalega. Agar aapka browser sun sakta hai to mic dabakar bol bhi sakte ho.",
+      "inLanguage": "hi-Latn"
+     },
+     "inLanguage": "hi-Latn"
+    },
+    {
+     "@type": "Question",
+     "name": "सस्ती फ्लाइट कैसे ढूंढें?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "पहले Google Flights या Skyscanner पर सबसे सस्ता दिन और फ्लाइट देखिए। फिर वही फ्लाइट MakeMyTrip, Goibibo, ixigo, Cleartrip और EaseMyTrip पर खोलिए, क्योंकि बैंक कार्ड की छूट वहीं मिलती है। Sasta में यात्रा एक बार लिखिए, जैसे “दिल्ली से मुंबई 25 दिसंबर 2 लोग”, और ये सारी साइटें उसी यात्रा के साथ खुल जाती हैं।",
+      "inLanguage": "hi"
+     },
+     "inLanguage": "hi"
+    },
+    {
+     "@type": "Question",
+     "name": "क्या मैं हिंदी में लिखकर फ्लाइट खोज सकता हूँ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "हाँ। जैसे बोलते हैं वैसे ही लिखिए: “चेन्नई से कोलकाता 5 जनवरी को तीन लोग” या “दिल्ली से गोवा कल 2 लोग”। Sasta शहर, तारीख और लोगों की गिनती समझ लेता है। हिंदी, हिंग्लिश और अंग्रेज़ी तीनों चलती हैं।",
+      "inLanguage": "hi"
+     },
+     "inLanguage": "hi"
+    },
+    {
+     "@type": "Question",
+     "name": "क्या Sasta खुद टिकट के दाम दिखाता है या टिकट बुक करता है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "नहीं। Sasta दाम नहीं लाता और टिकट नहीं बेचता। यह हर साइट को आपकी यात्रा के साथ खोल देता है। दाम आप उस साइट पर देखते हैं और यहाँ लिखते हैं। फिर Sasta कार्ड ऑफ़र और फ़ॉरेक्स फ़ीस का हिसाब लगाकर बताता है कि कहाँ सबसे सस्ता पड़ेगा।",
+      "inLanguage": "hi"
+     },
+     "inLanguage": "hi"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- /gen:jsonld -->
+<!-- /SEO -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="sasta.css">
+</head>
+<body>
+<main>
+  <header class="head">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">sufal</a></li><li aria-current="page">sasta</li></ol></nav>
+      <h1>sasta <span class="hi" lang="hi">सस्ता</span></h1>
+      <p class="tagline">Type your trip the way you say it, in Hinglish, Hindi or English. Sasta opens Google Flights, Skyscanner, MakeMyTrip, ixigo and six more sites with it filled in, then does the card-offer and forex maths on the prices you type. It does not fetch prices or book tickets.</p>
+    </div>
+    <nav class="top" aria-label="On this page"><a href="saman/">shopping</a><a href="#cards">my cards</a><a href="#card-offers">offers</a><a href="#how">how it works</a><a href="#tricks">tricks</a><a href="#faq">questions</a><a href="/">sufal</a></nav>
+  </header>
+
+  <section aria-label="Search">
+    <form id="f" autocomplete="off" role="search">
+      <label class="lab" for="q">where and when <span>English, हिंदी or Hinglish</span><span class="key" aria-hidden="true"><kbd>/</kbd> to type</span></label>
+      <div class="ask">
+        <div class="qwrap" id="qwrap">
+          <input id="q" name="q" type="text" inputmode="text" enterkeyhint="search" spellcheck="false" autocapitalize="off"
+                 placeholder="dilli se mumbai 25 dec 2 log" aria-describedby="understood" aria-keyshortcuts="/">
+          <button type="button" class="mic" id="mic" hidden aria-pressed="false" aria-label="Speak your trip" title="Speak your trip"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><path d="M12 19v3"></path></svg></button>
+        </div>
+        <button type="submit" class="go">find</button>
+      </div>
+      <p class="hint" id="michint" role="status" hidden></p>
+      <div class="chips" id="examples" aria-label="Examples"><a href="?q=dilli+se+mumbai+25+dec+2+log">dilli se mumbai 25 dec 2 log</a><a href="?q=%E0%A4%A6%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%80+%E0%A4%B8%E0%A5%87+%E0%A4%97%E0%A5%8B%E0%A4%B5%E0%A4%BE+%E0%A4%95%E0%A4%B2+2+%E0%A4%B2%E0%A5%8B%E0%A4%97" lang="hi">दिल्ली से गोवा कल 2 लोग</a><a href="?q=mujhe+parso+bangalore+jana+hai+lucknow+se">mujhe parso bangalore jana hai lucknow se</a><a href="?q=delhi+to+taipei+25+jan+return+5+feb">delhi to taipei 25 jan return 5 feb</a><a href="?q=hum+3+log+agle+shukravar+goa+pune+se+5+din+ke+liye">hum 3 log agle shukravar goa pune se 5 din ke liye</a></div>
+      <div class="chips" id="recent" aria-label="Your recent searches" hidden></div>
+    </form>
+    <noscript><p class="hint">JavaScript is off, so the box above cannot read your trip or build the links. The rest of this page is plain text and still works: what Sasta does, a worked example, the card offers on file and the questions.</p></noscript>
+
+    <div id="understood" class="got" aria-live="polite" hidden>
+      <h2 class="lab">what I understood <span id="lang"></span></h2>
+      <div class="fields">
+        <label>from<input id="from" list="airports" placeholder="city"></label>
+        <label>to<input id="to" list="airports" placeholder="city"></label>
+        <label>going<input id="depart" type="date"></label>
+        <label>coming back<input id="ret" type="date"></label>
+        <label>adults<input id="adults" type="number" min="1" max="9" value="1"></label>
+        <label>kids<input id="children" type="number" min="0" max="8" value="0"></label>
+        <label>infants<input id="infants" type="number" min="0" max="4" value="0"></label>
+        <label>cabin<select id="cabin"><option value="economy">economy</option><option value="premium">premium economy</option><option value="business">business</option><option value="first">first</option></select></label>
+      </div>
+      <p class="hint" id="hint"></p>
+      <datalist id="airports"></datalist>
+    </div>
+    <p class="sr" id="live" role="status" aria-live="polite"></p>
+  </section>
+
+  <section id="results" hidden>
+    <h2 class="lab">open these <span id="tripline"></span></h2>
+    <p class="hint">Each link opens that site with your trip filled in. On a phone, the link opens the app if you have it. Type the cheapest price you see into the box and the ranking below sorts itself.</p>
+    <div id="sites"></div>
+    <div class="bar">
+      <button type="button" class="btn" id="openall">open all in tabs</button>
+      <button type="button" class="btn" id="share">copy link to this search</button>
+      <a class="btn" id="wa" href="https://wa.me/?text=https%3A%2F%2Fcapacitator.github.io%2Fsasta%2F" target="_blank" rel="noopener">send on WhatsApp</a>
+      <span class="hint" id="barmsg" role="status"></span>
+    </div>
+  </section>
+
+  <section id="rank" hidden>
+    <h2 class="lab">cheapest after card offers</h2>
+    <div id="ranking"></div>
+    <p class="hint" id="fxnote"></p>
+  </section>
+
+  <section id="cards">
+    <h2 class="lab">my cards <span>saved in this browser only</span></h2>
+    <p class="hint">Tick the cards you own. No card numbers, only the bank. Offers are matched against these.</p>
+    <div id="wallet" class="wallet"></div>
+    <div class="fields two">
+      <label>forex fee on my card, %<input id="fxfee" type="number" min="0" max="6" step="0.1" value="3.5"></label>
+      <label>home airport<input id="home" list="airports" placeholder="used when you only type where you are going"></label>
+    </div>
+    <label class="tick"><input id="emi" type="checkbox" checked> count EMI offers too <span>most bank offers on flights need you to pick EMI at payment</span></label>
+  </section>
+
+  <section id="card-offers" class="prose">
+<!-- gen:offers -->
+    <h2 class="lab">card offers on file <span>read from each seller's own page on 10 Dec 2026</span></h2>
+    <p>These are bank card discounts on flights, read by hand from each seller's own offer page on <time datetime="2026-12-10">10 Dec 2026</time>. 128 of them were still running on <time datetime="2026-12-12">12 Dec 2026</time>. Most expire on <time datetime="2026-12-31">31 Dec 2026</time>: 108 of the 128 end that day, 5 end earlier, 11 run past it and 4 show no end date. So this list will be short after that day until it is read again. It holds discount rules only, never prices.</p>
+    <p>When you type a price, Sasta applies the offers for MakeMyTrip, Goibibo, ixigo, Cleartrip, EaseMyTrip and Yatra. Air India's offers are listed for reference only, because Sasta has no Air India link yet. An offer tied to a weekday counts only on that day, and EMI offers count only while “count EMI offers too” is ticked. Tick your cards in “my cards” above and the full list below shows them first. For the deeper tables, see <a href="../flights/card-offers/">flight card offers on Sasti Flight</a>.</p>
+    <div class="scroll">
+      <table class="tbl">
+        <caption>Offers on file by seller, live on 12 Dec 2026. An offer that covers both kinds of flight is counted under both.</caption>
+        <thead><tr><th scope="col">seller</th><th scope="col">offers</th><th scope="col">banks</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">MakeMyTrip</th><td>35: <span class="nw">18 domestic,</span> <span class="nw">17 international</span></td><td>ICICI, Axis, Yes, IDFC FIRST, Amex, Federal, DBS, Kotak, AU, RBL, IDBI, UCO</td></tr>
+          <tr><th scope="row">EaseMyTrip</th><td>34: <span class="nw">17 domestic,</span> <span class="nw">17 international</span></td><td>Axis, IndusInd, Yes, Federal, HDFC, AU, ICICI, IDFC FIRST, Kotak, RBL, HSBC, DBS</td></tr>
+          <tr><th scope="row">Yatra</th><td>24: <span class="nw">12 domestic,</span> <span class="nw">12 international</span></td><td>ICICI, HDFC, Axis, Kotak, DBS, SBI, RBL, IDFC FIRST, AU, Yes, Federal, HSBC</td></tr>
+          <tr><th scope="row">Goibibo</th><td>12: <span class="nw">6 domestic,</span> <span class="nw">6 international</span></td><td>Kotak, ICICI, Federal, IDFC FIRST</td></tr>
+          <tr><th scope="row">ixigo</th><td>9: <span class="nw">6 domestic,</span> <span class="nw">4 international</span></td><td>HDFC, Axis, IDFC FIRST, ICICI</td></tr>
+          <tr><th scope="row">Air India</th><td>8: <span class="nw">4 domestic,</span> <span class="nw">4 international</span></td><td>Amex, ICICI, HDFC, Axis</td></tr>
+          <tr><th scope="row">Cleartrip</th><td>6: <span class="nw">3 domestic,</span> <span class="nw">3 international</span></td><td>PNB, Canara, Axis</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <details id="offerbox">
+      <summary>show every offer <span id="offercount">(128, read from each site on 10 Dec 2026)</span></summary>
+      <div id="offers">
+        <div class="scroll">
+          <table class="tbl wide">
+            <caption>Card offers on file, live on 12 Dec 2026</caption>
+            <thead><tr><th scope="col">seller</th><th scope="col">card</th><th scope="col">discount</th><th scope="col">minimum spend</th><th scope="col">applies to</th><th scope="col">valid till</th><th scope="col">small print</th><th scope="col">source</th><th scope="col">checked</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">ICICI credit EMI</td><td class="nw">12% off, up to ₹2,000</td><td class="nw">₹4,000</td><td>domestic flights, Mon only, code FLYMONEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Page says &#x27;up to 12%&#x27;; Mondays only; 1 booking per card per calendar month; not valid on Amazon Pay ICICI or MakeMyTrip ICICI co-brand cards</td><td><a href="https://www.makemytrip.com/promos/df-icici-02012023.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">ICICI credit</td><td class="nw">10% off, up to ₹1,800</td><td class="nw">₹5,000</td><td>domestic flights, Mon only, code FLYMON</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Page says &#x27;up to 10%&#x27;; Mondays only; 1 booking per card per calendar month; not valid on Amazon Pay ICICI or MakeMyTrip ICICI co-brand cards</td><td><a href="https://www.makemytrip.com/promos/df-icici-02012023.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">ICICI credit EMI</td><td class="nw">12% off, up to ₹10,000</td><td class="nw">₹10,000</td><td>international flights, Mon only, code MMTICICIINTEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Page says &#x27;up to 12%&#x27;; additional Rs 1500 off on 6-month EMI; Mondays only; 1 booking per card per calendar month; not valid on Amazon Pay ICICI or MakeMyTrip ICICI co-brand cards</td><td><a href="https://www.makemytrip.com/promos/if-icici-060224.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">ICICI credit</td><td class="nw">10% off, up to ₹7,500</td><td class="nw">₹15,000</td><td>international flights, Mon only, code MMTICICIINT</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Page says &#x27;up to 10%&#x27;; Mondays only; 1 booking per card per calendar month; not valid on Amazon Pay ICICI or MakeMyTrip ICICI co-brand cards</td><td><a href="https://www.makemytrip.com/promos/if-icici-060224.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">Axis credit</td><td class="nw">8% off, up to ₹7,500</td><td class="nw">₹15,000</td><td>international flights, Wed only, code MMTAXIS</td><td class="nw"><time datetime="2026-12-30">30 Dec 2026</time></td><td>Every Wednesday 7 Oct - 30 Dec 2026; 1 booking per card per month; also valid on interest-bearing EMI</td><td><a href="https://www.makemytrip.com/promos/if-axis-04012023.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">Axis credit EMI</td><td class="nw">10% off, up to ₹1,800</td><td class="nw">₹7,500</td><td>domestic flights, code AXISEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Plus 3-month no-cost EMI; 1 booking per card per category in offer period (1-31 Dec 2026)</td><td><a href="https://www.makemytrip.com/promos/axis-emi-offers-021123.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">Axis credit EMI</td><td class="nw">8% off, up to ₹5,000</td><td class="nw">₹10,000</td><td>international flights, code AXISINTEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Plus 3-month no-cost EMI; 1 booking per card per category in offer period (1-31 Dec 2026)</td><td><a href="https://www.makemytrip.com/promos/axis-emi-offers-021123.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">Yes credit EMI</td><td class="nw">12% off, up to ₹1,800</td><td class="nw">₹5,000</td><td>domestic flights, code MMTYESEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Plus 3/6-month no-cost EMI; valid 1-31 Dec 2026; 1 booking per card per category</td><td><a href="https://www.makemytrip.com/promos/yes-nce-offers-01072022.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">Yes credit EMI</td><td class="nw">10% off, up to ₹5,000</td><td class="nw">₹15,000</td><td>international flights, code MMTYESINTEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Plus 3/6-month no-cost EMI; valid 1-31 Dec 2026; 1 booking per card per category</td><td><a href="https://www.makemytrip.com/promos/yes-nce-offers-01072022.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">IDFC FIRST credit EMI</td><td class="nw">15% off, up to ₹2,000</td><td class="nw">₹5,000</td><td>domestic flights, code MMTIDFCNCEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Plus 3/6-month no-cost EMI; valid 1-31 Dec 2026; not valid on multi-city; Page says &#x27;upto 15%&#x27;</td><td><a href="https://www.makemytrip.com/promos/idfc-nce-07012023.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">IDFC FIRST credit EMI</td><td class="nw">10% off, up to ₹7,500</td><td class="nw">₹10,000</td><td>international flights, code IDFCINTNCEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Plus 3/6-month no-cost EMI; valid 1-31 Dec 2026; not valid on multi-city; Cap rises to Rs 10,000 when booking is Rs 80,000+</td><td><a href="https://www.makemytrip.com/promos/idfc-nce-07012023.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">IDFC FIRST credit EMI</td><td class="nw">10% off, up to ₹2,500</td><td class="nw">none listed</td><td>domestic flights, code MMTIDFCBIZ</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Business class flights only; EMI transactions only; 1 booking per card per calendar month</td><td><a href="https://www.makemytrip.com/promos/idfc-cc-offer-020426.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">IDFC FIRST credit EMI</td><td class="nw">10% off, up to ₹15,000</td><td class="nw">none listed</td><td>international flights, code MMTIDFCBIZ</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Business class flights only; EMI transactions only; 1 booking per card per calendar month</td><td><a href="https://www.makemytrip.com/promos/idfc-cc-offer-020426.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">Amex credit EMI</td><td class="nw">12% off, up to ₹2,000</td><td class="nw">₹7,500</td><td>domestic flights, Thu, Fri, Sat, Sun only, code AMEXEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Valid Thu-Sun from 5 Dec to 31 Dec 2026; interest-free 3/6-month EMI; once per card per category per month; not valid on multi-city</td><td><a href="https://www.makemytrip.com/promos/amex-nce-16072023.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">Amex credit EMI</td><td class="nw">15% off, up to ₹7,500</td><td class="nw">₹20,000</td><td>international flights, Thu, Fri, Sat, Sun only, code AMEXINTEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Valid Thu-Sun from 5 Dec to 31 Dec 2026; interest-free 3/6-month EMI; once per card per category per month; not valid on multi-city</td><td><a href="https://www.makemytrip.com/promos/amex-nce-16072023.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">Federal credit EMI</td><td class="nw">15% off, up to ₹1,800</td><td class="nw">₹5,000</td><td>domestic flights, code FEDERALEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Page says &#x27;upto&#x27;; plus no-cost EMI on 3/6 months; valid 1-31 Dec 2026</td><td><a href="https://www.makemytrip.com/promos/federal-offer-050624.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">Federal credit EMI</td><td class="nw">12% off, up to ₹7,500</td><td class="nw">₹12,000</td><td>international flights, code FEDERALINTEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Page says &#x27;upto&#x27;; plus no-cost EMI on 3/6 months; valid 1-31 Dec 2026</td><td><a href="https://www.makemytrip.com/promos/federal-offer-050624.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">DBS credit</td><td class="nw">12% off, up to ₹1,800</td><td class="nw">₹5,000</td><td>domestic flights, Thu only, code MMTDBS</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Every Thursday 1 Oct - 31 Dec 2026; 1 booking per card per category in offer period</td><td><a href="https://www.makemytrip.com/promos/dbs-bank-cc-offer-201224.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">DBS credit</td><td class="nw">10% off, up to ₹7,500</td><td class="nw">₹15,000</td><td>international flights, Thu only, code MMTDBSINT</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Every Thursday 1 Oct - 31 Dec 2026; 1 booking per card per category in offer period</td><td><a href="https://www.makemytrip.com/promos/dbs-bank-cc-offer-201224.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">DBS credit EMI</td><td class="nw">10% off, up to ₹2,000</td><td class="nw">₹3,000</td><td>domestic flights, Thu, Fri, Sat only, code MMTDBSEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Every Thu/Fri/Sat 1 Oct - 31 Dec 2026; interest-free EMI on 3/6 months</td><td><a href="https://www.makemytrip.com/promos/dbs-bank-cc-emi-offer-201224.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">DBS credit EMI</td><td class="nw">8% off, up to ₹6,000</td><td class="nw">₹10,000</td><td>international flights, Thu, Fri, Sat only, code MMTDBSINTEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Every Thu/Fri/Sat 1 Oct - 31 Dec 2026; interest-free EMI on 3/6 months</td><td><a href="https://www.makemytrip.com/promos/dbs-bank-cc-emi-offer-201224.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">Kotak credit EMI</td><td class="nw">10% off, up to ₹1,800</td><td class="nw">₹5,000</td><td>domestic flights, code KOTAKEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>3-month interest-free EMI only; 1 Oct - 31 Dec 2026; 1 booking per card per category</td><td><a href="https://www.makemytrip.com/promos/kotak-cc-emi-070225.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">Kotak credit EMI</td><td class="nw">10% off, up to ₹5,000</td><td class="nw">₹15,000</td><td>international flights, code KOTAKINTEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>3-month interest-free EMI only; 1 Oct - 31 Dec 2026; 1 booking per card per category</td><td><a href="https://www.makemytrip.com/promos/kotak-cc-emi-070225.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">AU debit</td><td class="nw">12% off, up to ₹1,250</td><td class="nw">₹4,000</td><td>domestic flights, Sat, Sun only, code MMTAUDC</td><td class="nw"><time datetime="2026-12-26">26 Dec 2026</time></td><td>AU Royal Business Chartered Account Debit Card only; Sat &amp; Sun, 3 Oct - 26 Dec 2026</td><td><a href="https://www.makemytrip.com/promos/au-offer-020124.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">AU debit</td><td class="nw">10% off, up to ₹3,000</td><td class="nw">₹10,000</td><td>international flights, Sat, Sun only, code MMTAUDC</td><td class="nw"><time datetime="2026-12-26">26 Dec 2026</time></td><td>AU Royal Business Chartered Account Debit Card only; Sat &amp; Sun, 3 Oct - 26 Dec 2026</td><td><a href="https://www.makemytrip.com/promos/au-offer-020124.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">AU credit</td><td class="nw">12% off, up to ₹1,500</td><td class="nw">none listed</td><td>domestic flights, Tue only, code MMTAU</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Every Tuesday 6 Oct - 31 Dec 2026; select AU credit card BINs only; min spend shown as N/A</td><td><a href="https://www.makemytrip.com/promos/au-bank-cc-offer-310325.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">AU credit EMI</td><td class="nw">12% off, up to ₹1,500</td><td class="nw">₹5,000</td><td>domestic flights, code MMTAUEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>3-month no-cost EMI only; 1 Oct - 31 Dec 2026</td><td><a href="https://www.makemytrip.com/promos/au-bank-emi-cc-250925.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">AU credit EMI</td><td class="nw">10% off, up to ₹5,000</td><td class="nw">₹15,000</td><td>international flights, code MMTAUINTEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>3-month no-cost EMI only; 1 Oct - 31 Dec 2026</td><td><a href="https://www.makemytrip.com/promos/au-bank-emi-cc-250925.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">RBL credit EMI</td><td class="nw">12% off, up to ₹1,800</td><td class="nw">₹5,000</td><td>domestic flights, code MMTRBLEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Plus 3/6-month no-cost EMI; offer period 1-31 Dec 2026 (days of week not stated, taken as whole period)</td><td><a href="https://www.makemytrip.com/promos/rbl-nce-07072023.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">RBL credit EMI</td><td class="nw">10% off, up to ₹5,000</td><td class="nw">₹15,000</td><td>international flights, code MMTRBLINTEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Plus 3/6-month no-cost EMI; offer period 1-31 Dec 2026 (days of week not stated, taken as whole period)</td><td><a href="https://www.makemytrip.com/promos/rbl-nce-07072023.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">IDBI credit</td><td class="nw">12% off, up to ₹1,800</td><td class="nw">₹7,500</td><td>domestic flights, code IDBICC</td><td class="nw"><time datetime="2027-03-31">31 Mar 2027</time></td><td>All days 23 Oct 2026 - 31 Mar 2027; 1 booking per card per month</td><td><a href="https://www.makemytrip.com/promos/idbi-cc-dc-offer-091025.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">IDBI credit</td><td class="nw">10% off, up to ₹3,750</td><td class="nw">₹15,000</td><td>international flights, code IDBIINTCC</td><td class="nw"><time datetime="2027-03-31">31 Mar 2027</time></td><td>All days 23 Oct 2026 - 31 Mar 2027; 1 booking per card per month</td><td><a href="https://www.makemytrip.com/promos/idbi-cc-dc-offer-091025.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">IDBI debit</td><td class="nw">12% off, up to ₹1,400</td><td class="nw">₹7,500</td><td>domestic flights, code IDBIDC</td><td class="nw"><time datetime="2027-03-31">31 Mar 2027</time></td><td>IDBI Signature Debit Card only; 23 Oct 2026 - 31 Mar 2027</td><td><a href="https://www.makemytrip.com/promos/idbi-cc-dc-offer-091025.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">IDBI debit</td><td class="nw">10% off, up to ₹2,700</td><td class="nw">₹15,000</td><td>international flights, code IDBIINTDC</td><td class="nw"><time datetime="2027-03-31">31 Mar 2027</time></td><td>IDBI Signature Debit Card only; 23 Oct 2026 - 31 Mar 2027</td><td><a href="https://www.makemytrip.com/promos/idbi-cc-dc-offer-091025.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">MakeMyTrip</th><td class="nw">UCO debit</td><td class="nw">12% off, up to ₹1,800</td><td class="nw">₹5,000</td><td>domestic flights, code MMTUCODC</td><td class="nw"><time datetime="2027-01-31">31 Jan 2027</time></td><td>Every day 9 Nov 2026 - 31 Jan 2027; eligible UCO debit BINs only</td><td><a href="https://www.makemytrip.com/promos/uco-bank-offer-051126.html" rel="nofollow noopener">makemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">Axis credit EMI</td><td class="nw">10% off, up to ₹1,800</td><td class="nw">₹3,500</td><td>domestic flights, code AXISEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td></td><td><a href="https://www.easemytrip.com/offers/axis-bank-credit-card-emi-deal.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">Axis credit EMI</td><td class="nw">8% off, up to ₹5,000</td><td class="nw">₹10,000</td><td>international flights, code AXISEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td></td><td><a href="https://www.easemytrip.com/offers/axis-bank-credit-card-emi-deal.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">IndusInd credit EMI</td><td class="nw">12% off, up to ₹2,000</td><td class="nw">₹3,500</td><td>domestic flights, code INDUSEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td></td><td><a href="https://www.easemytrip.com/offers/induslnd-bank.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">IndusInd credit EMI</td><td class="nw">10% off, up to ₹6,000</td><td class="nw">₹8,000</td><td>international flights, code INDUSEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td></td><td><a href="https://www.easemytrip.com/offers/induslnd-bank.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">Yes debit</td><td class="nw">10% off, up to ₹1,200</td><td class="nw">₹3,000</td><td>domestic flights, code EMTYESDC</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td></td><td><a href="https://www.easemytrip.com/offers/yes-bank-debit-card.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">Yes debit</td><td class="nw">10% off, up to ₹2,000</td><td class="nw">₹10,000</td><td>international flights, code EMTYESDC</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td></td><td><a href="https://www.easemytrip.com/offers/yes-bank-debit-card.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">Federal credit EMI</td><td class="nw">12% off, up to ₹1,600</td><td class="nw">₹4,000</td><td>domestic flights, code EMTFEDEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Valid on select flights only</td><td><a href="https://www.easemytrip.com/offers/federal-bank-credit-card.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">Federal credit EMI</td><td class="nw">10% off, up to ₹6,000</td><td class="nw">₹10,000</td><td>international flights, code EMTFEDEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Valid on select flights only</td><td><a href="https://www.easemytrip.com/offers/federal-bank-credit-card.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">Yes credit EMI</td><td class="nw">10% off, up to ₹1,200</td><td class="nw">₹5,000</td><td>domestic flights, code YESEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td></td><td><a href="https://www.easemytrip.com/offers/yes-bank-credit-card-emi.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">Yes credit EMI</td><td class="nw">8% off, up to ₹2,500</td><td class="nw">₹15,000</td><td>international flights, code YESEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td></td><td><a href="https://www.easemytrip.com/offers/yes-bank-credit-card-emi.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">HDFC credit EMI</td><td class="nw">₹300 off</td><td class="nw">₹3,000</td><td>domestic flights, code HDFCEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Lowest slab only was read (dom Rs 3,000-7,499; intl Rs 7,500-24,999); higher slabs exist, headline &#x27;up to Rs 7,500 off&#x27;; offer period 1 Jul - 31 Dec 2026; page also shows a second code HDFCEMT</td><td><a href="https://www.easemytrip.com/offers/hdfc-bank-easy-emi.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">HDFC credit EMI</td><td class="nw">₹1,000 off</td><td class="nw">₹7,500</td><td>international flights, code HDFCEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Lowest slab only was read (dom Rs 3,000-7,499; intl Rs 7,500-24,999); higher slabs exist, headline &#x27;up to Rs 7,500 off&#x27;; offer period 1 Jul - 31 Dec 2026; page also shows a second code HDFCEMT</td><td><a href="https://www.easemytrip.com/offers/hdfc-bank-easy-emi.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">AU credit EMI</td><td class="nw">12% off, up to ₹1,800</td><td class="nw">₹5,000</td><td>domestic flights, code AUEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td></td><td><a href="https://www.easemytrip.com/offers/au-bank.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">AU credit EMI</td><td class="nw">10% off, up to ₹6,000</td><td class="nw">₹15,000</td><td>international flights, code AUEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td></td><td><a href="https://www.easemytrip.com/offers/au-bank.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">HDFC net banking</td><td class="nw">₹400 off</td><td class="nw">₹3,000</td><td>domestic flights, code HDFCNB</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>One-way; round trip is Rs 700 off on min Rs 3,500</td><td><a href="https://www.easemytrip.com/offers/hdfc-net-banking.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">HDFC net banking</td><td class="nw">₹1,000 off</td><td class="nw">₹15,000</td><td>international flights, code HDFCNB</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td></td><td><a href="https://www.easemytrip.com/offers/hdfc-net-banking.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">ICICI credit EMI</td><td class="nw">12% off, up to ₹1,500</td><td class="nw">₹5,000</td><td>domestic flights, code ICICIEMI</td><td class="nw"><time datetime="2027-03-31">31 Mar 2027</time></td><td>Lowest slab only was read; higher slabs exist (headline &#x27;up to Rs 15,000 off&#x27;)</td><td><a href="https://www.easemytrip.com/offers/icici-bank-credit-card-emi.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">ICICI credit EMI</td><td class="nw">10% off, up to ₹3,500</td><td class="nw">₹10,000</td><td>international flights, code ICICIEMI</td><td class="nw"><time datetime="2027-03-31">31 Mar 2027</time></td><td>Lowest slab only was read; higher slabs exist (headline &#x27;up to Rs 15,000 off&#x27;)</td><td><a href="https://www.easemytrip.com/offers/icici-bank-credit-card-emi.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">IDFC FIRST credit EMI</td><td class="nw">12% off, up to ₹1,800</td><td class="nw">₹3,500</td><td>domestic flights, code IDFCEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Plus 3/6-month no-cost EMI</td><td><a href="https://www.easemytrip.com/offers/idfc-bank-emi.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">IDFC FIRST credit EMI</td><td class="nw">10% off, up to ₹6,000</td><td class="nw">₹10,000</td><td>international flights, code IDFCEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Plus 3/6-month no-cost EMI</td><td><a href="https://www.easemytrip.com/offers/idfc-bank-emi.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">Kotak credit EMI</td><td class="nw">10% off, up to ₹1,800</td><td class="nw">₹5,000</td><td>domestic flights, code KOTAKEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td></td><td><a href="https://www.easemytrip.com/offers/kotak-bank.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">Kotak credit EMI</td><td class="nw">10% off, up to ₹5,000</td><td class="nw">₹15,000</td><td>international flights, code KOTAKEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td></td><td><a href="https://www.easemytrip.com/offers/kotak-bank.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">RBL credit EMI</td><td class="nw">12% off, up to ₹1,600</td><td class="nw">₹3,500</td><td>domestic flights, code RBLEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td></td><td><a href="https://www.easemytrip.com/offers/rbl-bank-card.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">RBL credit EMI</td><td class="nw">10% off, up to ₹5,000</td><td class="nw">₹10,000</td><td>international flights, code RBLEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td></td><td><a href="https://www.easemytrip.com/offers/rbl-bank-card.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">HSBC credit</td><td class="nw">15% off, up to ₹3,000</td><td class="nw">none listed</td><td>domestic flights, code EMTHSBCT1</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>HSBC TravelOne Credit Card only</td><td><a href="https://www.easemytrip.com/offers/hsbc-bank-card.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">HSBC credit</td><td class="nw">15% off, up to ₹5,000</td><td class="nw">none listed</td><td>international flights, code EMTHSBCT1</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>HSBC TravelOne Credit Card only</td><td><a href="https://www.easemytrip.com/offers/hsbc-bank-card.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">ICICI credit</td><td class="nw">₹500 off</td><td class="nw">₹5,000</td><td>domestic flights, code ICICIAMZ</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Amazon Pay ICICI Credit Card only; lowest slab only was read (dom Rs 5,000-9,999; intl Rs 15,000-24,999); higher slabs exist, headline &#x27;up to Rs 7,500 off&#x27;</td><td><a href="https://www.easemytrip.com/offers/icici-credit-card.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">ICICI credit</td><td class="nw">₹1,500 off</td><td class="nw">₹15,000</td><td>international flights, code ICICIAMZ</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Amazon Pay ICICI Credit Card only; lowest slab only was read (dom Rs 5,000-9,999; intl Rs 15,000-24,999); higher slabs exist, headline &#x27;up to Rs 7,500 off&#x27;</td><td><a href="https://www.easemytrip.com/offers/icici-credit-card.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">ICICI credit EMI</td><td class="nw">12% off, up to ₹1,500</td><td class="nw">₹5,000</td><td>domestic flights, code ICICIAMZEMI</td><td class="nw"><time datetime="2027-03-31">31 Mar 2027</time></td><td>Amazon Pay ICICI Credit Card EMI only; Lowest slab only was read; higher slabs exist (headline &#x27;up to Rs 15,000 off&#x27;)</td><td><a href="https://www.easemytrip.com/offers/icici-bank.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">ICICI credit EMI</td><td class="nw">10% off, up to ₹3,500</td><td class="nw">₹10,000</td><td>international flights, code ICICIAMZEMI</td><td class="nw"><time datetime="2027-03-31">31 Mar 2027</time></td><td>Amazon Pay ICICI Credit Card EMI only; Lowest slab only was read; higher slabs exist (headline &#x27;up to Rs 15,000 off&#x27;)</td><td><a href="https://www.easemytrip.com/offers/icici-bank.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">AU credit</td><td class="nw">12% off, up to ₹1,400</td><td class="nw">₹5,000</td><td>domestic flights, Thu only, code EMTAU</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Thursdays only, 1 Oct - 31 Dec 2026</td><td><a href="https://www.easemytrip.com/offers/au-bank-credit-card.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">AU credit</td><td class="nw">10% off, up to ₹4,500</td><td class="nw">₹20,000</td><td>international flights, Thu only, code EMTAU</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Thursdays only, 1 Oct - 31 Dec 2026</td><td><a href="https://www.easemytrip.com/offers/au-bank-credit-card.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">DBS credit EMI</td><td class="nw">12% off, up to ₹1,800</td><td class="nw">₹4,000</td><td>domestic flights, Thu, Fri, Sat only, code EMTDBSEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Thu/Fri/Sat only, 1 Oct - 31 Dec 2026</td><td><a href="https://www.easemytrip.com/offers/dbs-bank-credit-card-emi.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">EaseMyTrip</th><td class="nw">DBS credit EMI</td><td class="nw">10% off, up to ₹7,500</td><td class="nw">₹7,000</td><td>international flights, Thu, Fri, Sat only, code EMTDBSEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Thu/Fri/Sat only, 1 Oct - 31 Dec 2026</td><td><a href="https://www.easemytrip.com/offers/dbs-bank-credit-card-emi.html" rel="nofollow noopener">easemytrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Yatra</th><td class="nw">ICICI credit EMI</td><td class="nw">12% off, up to ₹2,000</td><td class="nw">₹5,000</td><td>domestic flights, code YTICICIEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Plus no-cost 3/6-month EMI; 1 Sep - 31 Dec 2026</td><td><a href="https://www.yatra.com/offer/details/icici-bank-emi-offers" rel="nofollow noopener">yatra.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Yatra</th><td class="nw">ICICI credit EMI</td><td class="nw">10% off, up to ₹7,000</td><td class="nw">₹15,000</td><td>international flights, code YTICICIEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Plus no-cost 3/6-month EMI; 1 Sep - 31 Dec 2026</td><td><a href="https://www.yatra.com/offer/details/icici-bank-emi-offers" rel="nofollow noopener">yatra.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Yatra</th><td class="nw">HDFC credit EMI</td><td class="nw">₹1,500 off</td><td class="nw">₹15,000</td><td>domestic flights, code YRHDFCCCEMI3</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Top slab; Listing shows validity 31 Dec 2026; 3-month EMI slabs: dom Rs 300 @3000-7499, Rs 750 @7500-14999, Rs 1500 @15000+; intl Rs 1500 @25000-75000, Rs 5000 @75000+; 6-month EMI uses code YRHDFCCCEMI6 (dom Rs 1250 from Rs 7,500)</td><td><a href="https://www.yatra.com/offer/details/hdfc-credit-card-easy-emi-offers" rel="nofollow noopener">yatra.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Yatra</th><td class="nw">HDFC credit EMI</td><td class="nw">₹5,000 off</td><td class="nw">₹75,000</td><td>international flights, code YRHDFCCCEMI3</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Top slab; Listing shows validity 31 Dec 2026; 3-month EMI slabs: dom Rs 300 @3000-7499, Rs 750 @7500-14999, Rs 1500 @15000+; intl Rs 1500 @25000-75000, Rs 5000 @75000+; 6-month EMI uses code YRHDFCCCEMI6 (dom Rs 1250 from Rs 7,500)</td><td><a href="https://www.yatra.com/offer/details/hdfc-credit-card-easy-emi-offers" rel="nofollow noopener">yatra.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Yatra</th><td class="nw">Axis credit EMI</td><td class="nw">12% off, up to ₹2,000</td><td class="nw">₹7,000</td><td>domestic flights, code YRAXISEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Interest-free 3-month EMI; 1 Nov - 31 Dec 2026; Page inconsistent on domestic min spend: table says Rs 5,000, text says Rs 7,000</td><td><a href="https://www.yatra.com/offer/details/axis-bank-emi-offers" rel="nofollow noopener">yatra.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Yatra</th><td class="nw">Axis credit EMI</td><td class="nw">10% off, up to ₹7,000</td><td class="nw">₹15,000</td><td>international flights, code YRAXISEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Interest-free 3-month EMI; 1 Nov - 31 Dec 2026</td><td><a href="https://www.yatra.com/offer/details/axis-bank-emi-offers" rel="nofollow noopener">yatra.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Yatra</th><td class="nw">Kotak credit EMI</td><td class="nw">10% off, up to ₹1,800</td><td class="nw">₹5,000</td><td>domestic flights, code KOTAKEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>No-cost 3-month EMI; 1 Sep - 31 Dec 2026</td><td><a href="https://www.yatra.com/offer/details/kotak-bank-emi-offers" rel="nofollow noopener">yatra.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Yatra</th><td class="nw">Kotak credit EMI</td><td class="nw">10% off, up to ₹5,000</td><td class="nw">₹15,000</td><td>international flights, code KOTAKEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>No-cost 3-month EMI; 1 Sep - 31 Dec 2026</td><td><a href="https://www.yatra.com/offer/details/kotak-bank-emi-offers" rel="nofollow noopener">yatra.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Yatra</th><td class="nw">DBS debit</td><td class="nw">12% off, up to ₹2,026</td><td class="nw">₹3,000</td><td>domestic flights, code YTDBSDC</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>1-31 Dec 2026; once per card per category per month</td><td><a href="https://www.yatra.com/offer/details/dbs-bank-debit-card-offer" rel="nofollow noopener">yatra.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Yatra</th><td class="nw">DBS debit</td><td class="nw">10% off, up to ₹7,500</td><td class="nw">₹10,000</td><td>international flights, code YTDBSDC</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>1-31 Dec 2026; once per card per category per month</td><td><a href="https://www.yatra.com/offer/details/dbs-bank-debit-card-offer" rel="nofollow noopener">yatra.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Yatra</th><td class="nw">SBI credit EMI</td><td class="nw">₹1,000 off, up to ₹3,000</td><td class="nw">₹5,000</td><td>domestic flights, code YRSBICEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Per-passenger flat: Rs 1,000 (1 pax), Rs 2,000 (2 pax), Rs 3,000 (3+ pax); no-cost 3-month EMI; SBI/Tata credit card EMI; 1-31 Dec 2026</td><td><a href="https://www.yatra.com/offer/details/sbi-credit-card-emi-offers" rel="nofollow noopener">yatra.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Yatra</th><td class="nw">SBI credit EMI</td><td class="nw">8% off, up to ₹7,500</td><td class="nw">₹10,000</td><td>international flights, code YRSBICEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>No-cost 3-month EMI; SBI/Tata credit card EMI; 1-31 Dec 2026</td><td><a href="https://www.yatra.com/offer/details/sbi-credit-card-emi-offers" rel="nofollow noopener">yatra.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Yatra</th><td class="nw">RBL credit EMI</td><td class="nw">12% off, up to ₹1,800</td><td class="nw">₹5,000</td><td>domestic flights, code YTRBLEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>No-interest 3-month EMI; 1 Nov - 31 Dec 2026</td><td><a href="https://www.yatra.com/offer/details/rbl-card-emi-offers" rel="nofollow noopener">yatra.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Yatra</th><td class="nw">RBL credit EMI</td><td class="nw">10% off, up to ₹7,500</td><td class="nw">₹15,000</td><td>international flights, code YTRBLEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>No-interest 3-month EMI; 1 Nov - 31 Dec 2026</td><td><a href="https://www.yatra.com/offer/details/rbl-card-emi-offers" rel="nofollow noopener">yatra.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Yatra</th><td class="nw">IDFC FIRST credit EMI</td><td class="nw">12% off, up to ₹2,000</td><td class="nw">₹3,500</td><td>domestic flights, code IDFCEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>No-cost 3/6-month EMI; 1 Sep - 31 Dec 2026</td><td><a href="https://www.yatra.com/offer/details/idfc-first-bank-emi-offer" rel="nofollow noopener">yatra.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Yatra</th><td class="nw">IDFC FIRST credit EMI</td><td class="nw">10% off, up to ₹6,000</td><td class="nw">₹15,000</td><td>international flights, code IDFCEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>No-cost 3/6-month EMI; 1 Sep - 31 Dec 2026</td><td><a href="https://www.yatra.com/offer/details/idfc-first-bank-emi-offer" rel="nofollow noopener">yatra.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Yatra</th><td class="nw">AU credit EMI</td><td class="nw">12% off, up to ₹1,800</td><td class="nw">₹5,000</td><td>domestic flights, code YTAUEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>No-cost 3-month EMI; 1 Nov - 31 Dec 2026</td><td><a href="https://www.yatra.com/offer/details/au-bank-EMI-offers" rel="nofollow noopener">yatra.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Yatra</th><td class="nw">AU credit EMI</td><td class="nw">10% off, up to ₹7,500</td><td class="nw">₹15,000</td><td>international flights, code YTAUEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>No-cost 3-month EMI; 1 Nov - 31 Dec 2026</td><td><a href="https://www.yatra.com/offer/details/au-bank-EMI-offers" rel="nofollow noopener">yatra.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Yatra</th><td class="nw">Yes credit EMI</td><td class="nw">12% off, up to ₹2,000</td><td class="nw">₹5,000</td><td>domestic flights, code YTYESEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>No-cost 3-month EMI; 1 Nov - 31 Dec 2026</td><td><a href="https://www.yatra.com/offer/details/yes-bank-emi-offers" rel="nofollow noopener">yatra.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Yatra</th><td class="nw">Yes credit EMI</td><td class="nw">10% off, up to ₹7,000</td><td class="nw">₹15,000</td><td>international flights, code YTYESEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>No-cost 3-month EMI; 1 Nov - 31 Dec 2026</td><td><a href="https://www.yatra.com/offer/details/yes-bank-emi-offers" rel="nofollow noopener">yatra.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Yatra</th><td class="nw">Federal credit EMI</td><td class="nw">12% off, up to ₹1,800</td><td class="nw">₹5,000</td><td>domestic flights, code FEDEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>No-cost 3-month EMI; 1 Nov - 31 Dec 2026</td><td><a href="https://www.yatra.com/offer/details/federal-bank-credit-card-emi-offer" rel="nofollow noopener">yatra.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Yatra</th><td class="nw">Federal credit EMI</td><td class="nw">10% off, up to ₹7,500</td><td class="nw">₹15,000</td><td>international flights, code FEDEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>No-cost 3-month EMI; 1 Nov - 31 Dec 2026</td><td><a href="https://www.yatra.com/offer/details/federal-bank-credit-card-emi-offer" rel="nofollow noopener">yatra.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Yatra</th><td class="nw">HSBC credit</td><td class="nw">20% off, up to ₹3,000</td><td class="nw">none listed</td><td>domestic flights, code YTHSBCTAJ</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>HSBC Taj Credit Card only; no minimum transaction value; 1 Oct - 31 Dec 2026; once per card per category per month</td><td><a href="https://www.yatra.com/offer/details/hsbc-taj-credit-card-offer" rel="nofollow noopener">yatra.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Yatra</th><td class="nw">HSBC credit</td><td class="nw">20% off, up to ₹10,000</td><td class="nw">none listed</td><td>international flights, code YTHSBCTAJ</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>HSBC Taj Credit Card only; no minimum transaction value; 1 Oct - 31 Dec 2026; once per card per category per month</td><td><a href="https://www.yatra.com/offer/details/hsbc-taj-credit-card-offer" rel="nofollow noopener">yatra.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Goibibo</th><td class="nw">Kotak credit EMI</td><td class="nw">10% off, up to ₹1,800</td><td class="nw">₹5,000</td><td>domestic flights, code GOKOTAKEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>3-month no-cost EMI; 1 Oct - 31 Dec 2026; not valid on multi-city</td><td><a href="https://www.goibibo.com/gi-promos/kotak-emi.html" rel="nofollow noopener">goibibo.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Goibibo</th><td class="nw">Kotak credit EMI</td><td class="nw">10% off, up to ₹5,000</td><td class="nw">₹15,000</td><td>international flights, code GOKOTAKINTEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>3-month no-cost EMI; 1 Oct - 31 Dec 2026; not valid on multi-city</td><td><a href="https://www.goibibo.com/gi-promos/kotak-emi.html" rel="nofollow noopener">goibibo.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Goibibo</th><td class="nw">ICICI credit EMI</td><td class="nw">12% off, up to ₹2,000</td><td class="nw">₹4,000</td><td>domestic flights, code ICICIEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Page says &#x27;up to 12%&#x27;; 3-month tenure only, customer interest-bearing EMI; days of week not stated</td><td><a href="https://www.goibibo.com/gi-promos/icici-emi-offer.html" rel="nofollow noopener">goibibo.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Goibibo</th><td class="nw">ICICI credit EMI</td><td class="nw">12% off, up to ₹10,000</td><td class="nw">₹10,000</td><td>international flights, code ICICIINTEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Page says &#x27;up to 12%&#x27;; 3-month tenure only, customer interest-bearing EMI; days of week not stated</td><td><a href="https://www.goibibo.com/gi-promos/icici-emi-offer.html" rel="nofollow noopener">goibibo.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Goibibo</th><td class="nw">ICICI credit</td><td class="nw">10% off, up to ₹1,800</td><td class="nw">₹5,000</td><td>domestic flights, Mon only, code GOICICIFEST</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Every Monday 1 Oct - 31 Dec 2026; page says &#x27;up to&#x27;; not valid on Amazon Pay ICICI card</td><td><a href="https://www.goibibo.com/gi-promos/icici-bank-card.html" rel="nofollow noopener">goibibo.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Goibibo</th><td class="nw">ICICI credit</td><td class="nw">10% off, up to ₹7,500</td><td class="nw">₹15,000</td><td>international flights, Mon only, code GOICICIFESTINT</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Every Monday 1 Oct - 31 Dec 2026; page says &#x27;up to&#x27;; not valid on Amazon Pay ICICI card</td><td><a href="https://www.goibibo.com/gi-promos/icici-bank-card.html" rel="nofollow noopener">goibibo.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Goibibo</th><td class="nw">ICICI credit EMI</td><td class="nw">12% off, up to ₹2,000</td><td class="nw">₹4,000</td><td>domestic flights, Mon only, code GOICICIFESTEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Every Monday 1 Oct - 31 Dec 2026; page says &#x27;up to&#x27;; not valid on Amazon Pay ICICI card</td><td><a href="https://www.goibibo.com/gi-promos/icici-bank-card.html" rel="nofollow noopener">goibibo.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Goibibo</th><td class="nw">ICICI credit EMI</td><td class="nw">12% off, up to ₹10,000</td><td class="nw">₹10,000</td><td>international flights, Mon only, code GOICICIFESTINTEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Every Monday 1 Oct - 31 Dec 2026; page says &#x27;up to&#x27;; not valid on Amazon Pay ICICI card</td><td><a href="https://www.goibibo.com/gi-promos/icici-bank-card.html" rel="nofollow noopener">goibibo.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Goibibo</th><td class="nw">Federal credit EMI</td><td class="nw">15% off, up to ₹1,800</td><td class="nw">₹5,000</td><td>domestic flights, code GOFEDERALEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Page says &#x27;upto&#x27;; no-cost EMI on 3/6 months; 1-31 Dec 2026; bank processing fee 1% (min Rs 99)</td><td><a href="https://www.goibibo.com/gi-promos/federal.html" rel="nofollow noopener">goibibo.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Goibibo</th><td class="nw">Federal credit EMI</td><td class="nw">12% off, up to ₹7,500</td><td class="nw">₹12,000</td><td>international flights, code GOFEDERALINTEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Page says &#x27;upto&#x27;; no-cost EMI on 3/6 months; 1-31 Dec 2026; bank processing fee 1% (min Rs 99)</td><td><a href="https://www.goibibo.com/gi-promos/federal.html" rel="nofollow noopener">goibibo.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Goibibo</th><td class="nw">IDFC FIRST credit EMI</td><td class="nw">15% off, up to ₹2,000</td><td class="nw">₹5,000</td><td>domestic flights, code GOIDFCNCEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Plus 3/6-month no-cost EMI; 1-31 Dec 2026; Page says &#x27;upto 15%&#x27;</td><td><a href="https://www.goibibo.com/gi-promos/idfc-ncemi2.html" rel="nofollow noopener">goibibo.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Goibibo</th><td class="nw">IDFC FIRST credit EMI</td><td class="nw">10% off, up to ₹7,500</td><td class="nw">₹10,000</td><td>international flights, code GOIDFCINTNCEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Plus 3/6-month no-cost EMI; 1-31 Dec 2026; Cap rises to Rs 10,000 when booking is Rs 80,000+</td><td><a href="https://www.goibibo.com/gi-promos/idfc-ncemi2.html" rel="nofollow noopener">goibibo.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">ixigo</th><td class="nw">HDFC credit EMI</td><td class="nw">₹1,500 off</td><td class="nw">₹15,000</td><td>domestic flights, code HDFCEMI3</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Top slab for 3-month no-cost EMI; EMI only (no full swipe); validity 31 Dec 2026; once per card per category per month; slabs: 3-mo EMI (HDFCEMI3) Rs 300 @3000-7500, Rs 750 @7500-14999, Rs 1500 @15000+; 6-mo+ EMI (HDFCEMI6) Rs 1250 @7500-14999, Rs 2000 @15000+</td><td><a href="https://www.ixigo.com/offers/flight-hdfc-dom-emi" rel="nofollow noopener">ixigo.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">ixigo</th><td class="nw">HDFC credit EMI</td><td class="nw">₹2,000 off</td><td class="nw">₹15,000</td><td>domestic flights, code HDFCEMI6</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Top slab for 6-month+ EMI; EMI only (no full swipe); validity 31 Dec 2026; once per card per category per month; slabs: 3-mo EMI (HDFCEMI3) Rs 300 @3000-7500, Rs 750 @7500-14999, Rs 1500 @15000+; 6-mo+ EMI (HDFCEMI6) Rs 1250 @7500-14999, Rs 2000 @15000+</td><td><a href="https://www.ixigo.com/offers/flight-hdfc-dom-emi" rel="nofollow noopener">ixigo.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">ixigo</th><td class="nw">Axis credit EMI</td><td class="nw">12% off, up to ₹1,200</td><td class="nw">₹7,500</td><td>domestic and international flights, code IXAXIS</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>3-month interest-free EMI; page is inconsistent on cap: headline says Rs 1,500, offer details say Rs 1,200; once per card per month</td><td><a href="https://www.ixigo.com/offers/axis-sale-dom-flights" rel="nofollow noopener">ixigo.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">ixigo</th><td class="nw">IDFC FIRST credit EMI</td><td class="nw">12% off, up to ₹5,000</td><td class="nw">none listed</td><td>domestic flights, code IDFCEMI3</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Interest-free EMI; page shows expiry &#x27;Thu, 31 Dec&#x27; without a year (2026 assumed); min spend not stated</td><td><a href="https://www.ixigo.com/offers/campaigns/idfc-first-bank-emi-3-flights" rel="nofollow noopener">ixigo.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">ixigo</th><td class="nw">IDFC FIRST credit EMI</td><td class="nw">12% off, up to ₹5,000</td><td class="nw">none listed</td><td>international flights, code IDFCEMIN3</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Interest-free EMI; page shows expiry &#x27;Thu, 31 Dec&#x27; without a year (2026 assumed); min spend not stated</td><td><a href="https://www.ixigo.com/offers/campaigns/idfc-first-bank-emi-3-flights" rel="nofollow noopener">ixigo.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">ixigo</th><td class="nw">IDFC FIRST credit EMI</td><td class="nw">12% off, up to ₹5,000</td><td class="nw">none listed</td><td>domestic flights, code IDFCEMI6</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Interest-free EMI; page shows expiry &#x27;Thu, 31 Dec&#x27; without a year (2026 assumed); min spend not stated</td><td><a href="https://www.ixigo.com/offers/campaigns/idfc-first-bank-emi-6-flights" rel="nofollow noopener">ixigo.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">ixigo</th><td class="nw">IDFC FIRST credit EMI</td><td class="nw">12% off, up to ₹5,000</td><td class="nw">none listed</td><td>international flights, code IDFCEMIN6</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Interest-free EMI; page shows expiry &#x27;Thu, 31 Dec&#x27; without a year (2026 assumed); min spend not stated</td><td><a href="https://www.ixigo.com/offers/campaigns/idfc-first-bank-emi-6-flights" rel="nofollow noopener">ixigo.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">ixigo</th><td class="nw">ICICI credit EMI</td><td class="nw">12% off, up to ₹2,500</td><td class="nw">none listed</td><td>domestic flights, code ICICIEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Headline &#x27;Flat 12% off&#x27;; cards show &#x27;up to Rs&#x27; caps; expiry shown as &#x27;Thu, 31 Dec&#x27; without a year (2026 assumed); min spend not stated</td><td><a href="https://www.ixigo.com/offers/campaigns/iciciemi-campaign" rel="nofollow noopener">ixigo.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">ixigo</th><td class="nw">ICICI credit EMI</td><td class="nw">12% off, up to ₹7,500</td><td class="nw">none listed</td><td>international flights, code ICICIEMIN</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Headline &#x27;Flat 12% off&#x27;; cards show &#x27;up to Rs&#x27; caps; expiry shown as &#x27;Thu, 31 Dec&#x27; without a year (2026 assumed); min spend not stated</td><td><a href="https://www.ixigo.com/offers/campaigns/iciciemi-campaign" rel="nofollow noopener">ixigo.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Air India</th><td class="nw">Amex credit</td><td class="nw">8% off, up to ₹1,500</td><td class="nw">₹12,000</td><td>domestic flights, code AMEXFLY</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Booking period 3-31 Dec 2026</td><td><a href="https://www.airindia.com/in/en/book/exclusive-deals/americanexpress-discount-offer.html" rel="nofollow noopener">airindia.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Air India</th><td class="nw">Amex credit</td><td class="nw">8% off, up to ₹10,000</td><td class="nw">₹60,000</td><td>international flights, code AMEXFLY</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Booking period 3-31 Dec 2026; Medium/long-haul slab; short-haul international is 8% up to Rs 3,000 on min Rs 22,000</td><td><a href="https://www.airindia.com/in/en/book/exclusive-deals/americanexpress-discount-offer.html" rel="nofollow noopener">airindia.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Air India</th><td class="nw">ICICI credit EMI</td><td class="nw">10% off, up to ₹1,500</td><td class="nw">₹6,000</td><td>domestic flights, code ICICIEMI</td><td class="nw"><time datetime="2027-03-31">31 Mar 2027</time></td><td>EMI tenure 6 months and above; 1 Oct 2026 - 31 Mar 2027; once per card per calendar month; not on multi-city or infant bookings</td><td><a href="https://www.airindia.com/in/en/book/exclusive-deals/icici-bank-emi-offer.html" rel="nofollow noopener">airindia.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Air India</th><td class="nw">ICICI credit EMI</td><td class="nw">10% off, up to ₹8,000</td><td class="nw">₹25,000</td><td>international flights, code ICICIEMI</td><td class="nw"><time datetime="2027-03-31">31 Mar 2027</time></td><td>EMI tenure 6 months and above; 1 Oct 2026 - 31 Mar 2027; once per card per calendar month; not on multi-city or infant bookings</td><td><a href="https://www.airindia.com/in/en/book/exclusive-deals/icici-bank-emi-offer.html" rel="nofollow noopener">airindia.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Air India</th><td class="nw">HDFC credit EMI</td><td class="nw">12% off, up to ₹2,000</td><td class="nw">₹5,000</td><td>domestic flights, code HDFCEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>HDFC Easy EMI, tenure 6 months and above; all days 2-31 Dec 2026</td><td><a href="https://www.airindia.com/in/en/book/exclusive-deals/hdfc-bank-emi-offer..html" rel="nofollow noopener">airindia.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Air India</th><td class="nw">HDFC credit EMI</td><td class="nw">12% off, up to ₹10,000</td><td class="nw">₹25,000</td><td>international flights, code HDFCEMI</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>HDFC Easy EMI, tenure 6 months and above; all days 2-31 Dec 2026</td><td><a href="https://www.airindia.com/in/en/book/exclusive-deals/hdfc-bank-emi-offer..html" rel="nofollow noopener">airindia.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Air India</th><td class="nw">Axis credit EMI</td><td class="nw">10% off, up to ₹1,500</td><td class="nw">₹6,000</td><td>domestic flights, code AXISEMI</td><td class="nw">not listed</td><td>EMI tenure 6 months and above; page states no validity dates (listed on Air India&#x27;s current deals page)</td><td><a href="https://www.airindia.com/in/en/book/exclusive-deals/axis-bank-emi-offer.html.html" rel="nofollow noopener">airindia.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Air India</th><td class="nw">Axis credit EMI</td><td class="nw">10% off, up to ₹8,000</td><td class="nw">₹25,000</td><td>international flights, code AXISEMI</td><td class="nw">not listed</td><td>EMI tenure 6 months and above; page states no validity dates (listed on Air India&#x27;s current deals page)</td><td><a href="https://www.airindia.com/in/en/book/exclusive-deals/axis-bank-emi-offer.html.html" rel="nofollow noopener">airindia.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Cleartrip</th><td class="nw">PNB credit</td><td class="nw">12% off, up to ₹1,700</td><td class="nw">₹5,000</td><td>domestic flights, code PNBCC</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Valid for transactions till 31 Dec 2026; once per user per product per month</td><td><a href="https://www.cleartrip.com/all-offers/pnb-credit-cards-flights-offer" rel="nofollow noopener">cleartrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Cleartrip</th><td class="nw">PNB credit</td><td class="nw">10% off, up to ₹6,000</td><td class="nw">₹10,000</td><td>international flights, code PNBCC</td><td class="nw"><time datetime="2026-12-31">31 Dec 2026</time></td><td>Valid for transactions till 31 Dec 2026; once per user per product per month</td><td><a href="https://www.cleartrip.com/all-offers/pnb-credit-cards-flights-offer" rel="nofollow noopener">cleartrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Cleartrip</th><td class="nw">Canara credit</td><td class="nw">15% off, up to ₹2,000</td><td class="nw">₹5,000</td><td>domestic flights, Mon, Thu only, code CANARACC</td><td class="nw"><time datetime="2026-12-28">28 Dec 2026</time></td><td>Every Monday and Thursday until 28 Dec 2026; once per card per product per month</td><td><a href="https://www.cleartrip.com/all-offers/canara-bank-credit-cards-flights-offer" rel="nofollow noopener">cleartrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Cleartrip</th><td class="nw">Canara credit</td><td class="nw">15% off, up to ₹7,500</td><td class="nw">₹15,000</td><td>international flights, Mon, Thu only, code CANARACC</td><td class="nw"><time datetime="2026-12-28">28 Dec 2026</time></td><td>Every Monday and Thursday until 28 Dec 2026; once per card per product per month</td><td><a href="https://www.cleartrip.com/all-offers/canara-bank-credit-cards-flights-offer" rel="nofollow noopener">cleartrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Cleartrip</th><td class="nw">Axis credit</td><td class="nw">7% off, up to ₹1,500</td><td class="nw">none listed</td><td>domestic flights, code CTFKAXIS</td><td class="nw">not listed</td><td>Flipkart Axis Bank Credit Card only; flat 7% instant + 5% cashback from Axis; page states no validity dates, so December 2026 validity is NOT confirmed (listed on the current all-offers page)</td><td><a href="https://www.cleartrip.com/all-offers/flipkart-axis-cc-ct-special-offer" rel="nofollow noopener">cleartrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+              <tr><th scope="row">Cleartrip</th><td class="nw">Axis credit</td><td class="nw">7% off, up to ₹4,000</td><td class="nw">none listed</td><td>international flights, code CTFKAXIS</td><td class="nw">not listed</td><td>Flipkart Axis Bank Credit Card only; flat 7% instant + 5% cashback from Axis; page states no validity dates, so December 2026 validity is NOT confirmed (listed on the current all-offers page)</td><td><a href="https://www.cleartrip.com/all-offers/flipkart-axis-cc-ct-special-offer" rel="nofollow noopener">cleartrip.com</a></td><td class="nw"><time datetime="2026-12-10">10 Dec 2026</time></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+<!-- /gen:offers -->
+  </section>
+
+  <section id="what" class="prose">
+    <h2 class="lab">what sasta does, and what it does not</h2>
+    <p>Sasta is a free flight price finder that runs in your browser. You type one line, such as “dilli se mumbai 25 dec 2 log”, and it reads the cities, the dates, the number of people and the cabin from it. It is made for people who book flights from India and think in Hinglish or Hindi, and it reads English just as well. It is the quick way to compare Google Flights, Skyscanner, MakeMyTrip and ixigo in one place and find the cheapest flight for your trip: one line, every site open.</p>
+    <h3>It does</h3>
+    <ul>
+      <li>Open 10 flight sites with your trip already filled in: Google Flights, Skyscanner, Kayak, MakeMyTrip, Goibibo, ixigo, Cleartrip, EaseMyTrip, Trip.com and Wego. Yatra has no results link, so that row opens Yatra's search form.</li>
+      <li>Give Google Flights, Skyscanner, Kayak and Trip.com one link per country edition: India, USA, and the countries at both ends of your route.</li>
+      <li>Turn a price you saw in dollars or another currency into rupees at today's exchange rate, then add your card's forex fee and the 18% GST on that fee.</li>
+      <li>Check each rupee price you type against the bank card offers on file for MakeMyTrip, Goibibo, ixigo, Cleartrip, EaseMyTrip and Yatra, and rank the sites by what you would finally pay with the cards you ticked.</li>
+      <li>Read the sentence on your own device with word lists, grammar rules and a typo matcher. There is no AI model and no server behind it.</li>
+    </ul>
+    <h3>It does not</h3>
+    <ul>
+      <li>Fetch, scrape or show flight prices. Flight sites do not let other pages read their prices. You read the price on the site and type it in.</li>
+      <li>Book or sell tickets, or take any money. You book on the site you choose.</li>
+      <li>Know the convenience fee, baggage or seat charges a site adds at payment. Type the final payable amount, not the first number in the list.</li>
+      <li>Promise that every link lands on results. Each link uses that site's own search address. If a site changes its address format, that link can land on the site's home page or an error page until it is fixed here.</li>
+      <li>Guarantee a card offer. Offers are typed in by hand from each seller's page and can change or run out. Every offer has a source link, so read it before you pay.</li>
+      <li>Show ads, use affiliate links or ask you to log in.</li>
+    </ul>
+  </section>
+
+  <section id="how" class="prose">
+    <h2 class="lab">how it works</h2>
+    <ol>
+      <li><b>Type the trip in one line.</b> Hinglish, Hindi or English, in any order: “mujhe parso bangalore jana hai lucknow se”. Spelling mistakes in city names are fine. If your browser can listen, tap the mic and say it instead.</li>
+      <li><b>Check what it understood.</b> From, to, dates, people and cabin show up in boxes under the search. Fix any box by hand. If you only named where you are going, it starts from your saved home airport.</li>
+      <li><b>Open the links.</b> Start with Google Flights, Skyscanner or Kayak to find the flight and the cheapest day. Then open the same trip on the booking sites. MakeMyTrip, Goibibo, ixigo, Cleartrip and EaseMyTrip are where bank card offers apply.</li>
+      <li><b>Type the price each site shows.</b> Use the final payable amount, after the convenience fee. A price in dollars or another currency is turned into rupees with your card's forex fee added.</li>
+      <li><b>Tick the cards you own.</b> The ranking shows each site's price after the best card offer on file for your cards, cheapest first.</li>
+      <li><b>Book on the site that wins.</b> Open the offer's source link, read its terms, and pay there. Sasta does not take bookings.</li>
+    </ol>
+  </section>
+
+  <section id="example" class="prose">
+<!-- gen:example -->
+    <h2 class="lab">worked example <span>run on 12 Dec 2026</span></h2>
+    <p>Typed into the box: “dilli se mumbai 25 dec 2 log”. Below is what the page's own code returned on <time datetime="2026-12-12">12 Dec 2026</time>. <a href="?q=dilli+se+mumbai+25+dec+2+log">Open this example</a> to run it today.</p>
+    <div class="scroll">
+      <table class="tbl">
+        <caption>What it understood</caption>
+        <tbody>
+          <tr><th scope="row">read as</th><td>Hinglish</td></tr>
+          <tr><th scope="row">from</th><td>Delhi (DEL)</td></tr>
+          <tr><th scope="row">to</th><td>Mumbai (BOM)</td></tr>
+          <tr><th scope="row">going</th><td><time datetime="2026-12-25">Fri 25 Dec 2026</time></td></tr>
+          <tr><th scope="row">coming back</th><td>not said, so one way</td></tr>
+          <tr><th scope="row">people</th><td>2 adults</td></tr>
+          <tr><th scope="row">cabin</th><td>economy</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>From that it built 15 links across 11 sites: 14 with the trip filled in, and Yatra, which opens its search form. No price appears at this step. The price boxes stay empty until you type what each site showed you.</p>
+    <details>
+      <summary>the 15 links it built for this trip</summary>
+      <div class="scroll">
+        <table class="tbl">
+          <thead><tr><th scope="col">site</th><th scope="col">step</th><th scope="col">edition</th><th scope="col">prices in</th><th scope="col">address it opens</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Google Flights</th><td class="nw">find the flight</td><td>India</td><td>INR</td><td class="u">https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjVqBRIDREVMcgUSA0JPTUABQAFIAZgBAg==&amp;hl=en&amp;gl=IN&amp;curr=INR</td></tr>
+            <tr><th scope="row">Google Flights</th><td class="nw">find the flight</td><td>USA</td><td>USD</td><td class="u">https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjVqBRIDREVMcgUSA0JPTUABQAFIAZgBAg==&amp;hl=en&amp;gl=US&amp;curr=USD</td></tr>
+            <tr><th scope="row">Skyscanner</th><td class="nw">find the flight</td><td>India</td><td>INR</td><td class="u">https://www.skyscanner.net/transport/flights/del/bom/261225/?adultsv2=2&amp;cabinclass=economy&amp;rtn=0&amp;preferdirects=false&amp;market=IN&amp;currency=INR&amp;locale=en-GB</td></tr>
+            <tr><th scope="row">Skyscanner</th><td class="nw">find the flight</td><td>USA</td><td>USD</td><td class="u">https://www.skyscanner.net/transport/flights/del/bom/261225/?adultsv2=2&amp;cabinclass=economy&amp;rtn=0&amp;preferdirects=false&amp;market=US&amp;currency=USD&amp;locale=en-GB</td></tr>
+            <tr><th scope="row">Kayak</th><td class="nw">find the flight</td><td>India</td><td>INR</td><td class="u">https://www.kayak.co.in/flights/DEL-BOM/2026-12-25/2adults?sort=price_a</td></tr>
+            <tr><th scope="row">Kayak</th><td class="nw">find the flight</td><td>USA</td><td>USD</td><td class="u">https://www.kayak.com/flights/DEL-BOM/2026-12-25/2adults?sort=price_a</td></tr>
+            <tr><th scope="row">Wego</th><td class="nw">find the flight</td><td>India</td><td>INR</td><td class="u">https://www.wego.co.in/flights/searches/DEL-BOM-2026-12-25/economy/2a:0c:0i</td></tr>
+            <tr><th scope="row">MakeMyTrip</th><td class="nw">book it</td><td>India</td><td>INR</td><td class="u">https://www.makemytrip.com/flight/search?itinerary=DEL-BOM-25/12/2026&amp;tripType=O&amp;paxType=A-2_C-0_I-0&amp;intl=false&amp;cabinClass=E&amp;lang=eng</td></tr>
+            <tr><th scope="row">Goibibo</th><td class="nw">book it</td><td>India</td><td>INR</td><td class="u">https://www.goibibo.com/flights/air-DEL-BOM-20261225--2-0-0-E-D/</td></tr>
+            <tr><th scope="row">ixigo</th><td class="nw">book it</td><td>India</td><td>INR</td><td class="u">https://www.ixigo.com/search/result/flight?from=DEL&amp;to=BOM&amp;date=25122026&amp;adults=2&amp;children=0&amp;infants=0&amp;class=e&amp;source=Search+Form</td></tr>
+            <tr><th scope="row">Cleartrip</th><td class="nw">book it</td><td>India</td><td>INR</td><td class="u">https://www.cleartrip.com/flights/results?adults=2&amp;childs=0&amp;infants=0&amp;class=Economy&amp;depart_date=25/12/2026&amp;from=DEL&amp;to=BOM&amp;intl=n</td></tr>
+            <tr><th scope="row">EaseMyTrip</th><td class="nw">book it</td><td>India</td><td>INR</td><td class="u">https://flight.easemytrip.com/FlightList/Index?srch=DEL-Delhi%7CBOM-Mumbai%7C25/12/2026&amp;px=2-0-0&amp;cbn=0&amp;ar=undefined&amp;isow=true&amp;isdm=true&amp;lang=en-us</td></tr>
+            <tr><th scope="row">Yatra</th><td class="nw">book it</td><td>India</td><td>INR</td><td class="u">https://www.yatra.com/flights</td></tr>
+            <tr><th scope="row">Trip.com</th><td class="nw">book it</td><td>India</td><td>INR</td><td class="u">https://www.trip.com/flights/showfarefirst?dcity=del&amp;acity=bom&amp;ddate=2026-12-25&amp;triptype=ow&amp;class=y&amp;quantity=2&amp;nonstoponly=off&amp;locale=en-XX&amp;curr=INR</td></tr>
+            <tr><th scope="row">Trip.com</th><td class="nw">book it</td><td>USA</td><td>USD</td><td class="u">https://www.trip.com/flights/showfarefirst?dcity=del&amp;acity=bom&amp;ddate=2026-12-25&amp;triptype=ow&amp;class=y&amp;quantity=2&amp;nonstoponly=off&amp;locale=en-XX&amp;curr=USD</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+    <p>The maths after you type a price is the same every time. A price in another currency is divided by today's exchange rate to get rupees, then your card's forex fee is added, with 18% GST on the fee. At the default fee of 3.5% that adds 4.13% (3.5 × 1.18). A card offer takes off its percentage of the price up to its cap, or its flat amount, and counts for nothing when the price is under the offer's minimum spend.</p>
+    <h3>More lines it reads</h3>
+    <p>Each line is a link that opens the result. The dates are what the parser returned on <time datetime="2026-12-12">12 Dec 2026</time>. Words like kal, parso and next friday move with the day you open the link.</p>
+    <div class="scroll">
+      <table class="tbl">
+        <thead><tr><th scope="col">you type</th><th scope="col">from and to</th><th scope="col">going</th><th scope="col">coming back</th><th scope="col">people, extras</th><th scope="col">read as</th></tr></thead>
+        <tbody>
+          <tr><th scope="row" class="typed"><a href="?q=%E0%A4%A6%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%80+%E0%A4%B8%E0%A5%87+%E0%A4%97%E0%A5%8B%E0%A4%B5%E0%A4%BE+%E0%A4%95%E0%A4%B2+2+%E0%A4%B2%E0%A5%8B%E0%A4%97" lang="hi">दिल्ली से गोवा कल 2 लोग</a></th><td><span class="nw">Delhi (DEL)</span> to <span class="nw">Goa (GOI)</span></td><td class="nw"><time datetime="2026-12-13">13 Dec 2026</time></td><td class="nw">one way</td><td>2 adults</td><td>Hindi</td></tr>
+          <tr><th scope="row" class="typed"><a href="?q=mujhe+parso+bangalore+jana+hai+lucknow+se">mujhe parso bangalore jana hai lucknow se</a></th><td><span class="nw">Lucknow (LKO)</span> to <span class="nw">Bengaluru (BLR)</span></td><td class="nw"><time datetime="2026-12-14">14 Dec 2026</time></td><td class="nw">one way</td><td>1 adult</td><td>Hinglish</td></tr>
+          <tr><th scope="row" class="typed"><a href="?q=hum+3+log+agle+shukravar+goa+pune+se+5+din+ke+liye">hum 3 log agle shukravar goa pune se 5 din ke liye</a></th><td><span class="nw">Pune (PNQ)</span> to <span class="nw">Goa (GOI)</span></td><td class="nw"><time datetime="2026-12-18">18 Dec 2026</time></td><td class="nw"><time datetime="2026-12-23">23 Dec 2026</time></td><td>3 adults</td><td>Hinglish</td></tr>
+          <tr><th scope="row" class="typed"><a href="?q=delhi+to+taipei+25+jan+return+5+feb">delhi to taipei 25 jan return 5 feb</a></th><td><span class="nw">Delhi (DEL)</span> to <span class="nw">Taipei (TPE)</span></td><td class="nw"><time datetime="2027-01-25">25 Jan 2027</time></td><td class="nw"><time datetime="2027-02-05">5 Feb 2027</time></td><td>1 adult</td><td>English</td></tr>
+          <tr><th scope="row" class="typed"><a href="?q=%E0%A4%9A%E0%A5%87%E0%A4%A8%E0%A5%8D%E0%A4%A8%E0%A4%88+%E0%A4%B8%E0%A5%87+%E0%A4%95%E0%A5%8B%E0%A4%B2%E0%A4%95%E0%A4%BE%E0%A4%A4%E0%A4%BE+5+%E0%A4%9C%E0%A4%A8%E0%A4%B5%E0%A4%B0%E0%A5%80+%E0%A4%95%E0%A5%8B+%E0%A4%A4%E0%A5%80%E0%A4%A8+%E0%A4%B2%E0%A5%8B%E0%A4%97" lang="hi">चेन्नई से कोलकाता 5 जनवरी को तीन लोग</a></th><td><span class="nw">Chennai (MAA)</span> to <span class="nw">Kolkata (CCU)</span></td><td class="nw"><time datetime="2027-01-05">5 Jan 2027</time></td><td class="nw">one way</td><td>3 adults</td><td>Hindi</td></tr>
+          <tr><th scope="row" class="typed"><a href="?q=chandigarrh+se+bangalor+5+jan+2+log">chandigarrh se bangalor 5 jan 2 log</a></th><td><span class="nw">Chandigarh (IXC)</span> to <span class="nw">Bengaluru (BLR)</span></td><td class="nw"><time datetime="2027-01-05">5 Jan 2027</time></td><td class="nw">one way</td><td>2 adults</td><td>Hinglish, spelling fixed</td></tr>
+          <tr><th scope="row" class="typed"><a href="?q=kolkatta+se+guwhati+kal+subah">kolkatta se guwhati kal subah</a></th><td><span class="nw">Kolkata (CCU)</span> to <span class="nw">Guwahati (GAU)</span></td><td class="nw"><time datetime="2026-12-13">13 Dec 2026</time></td><td class="nw">one way</td><td>1 adult, morning</td><td>Hinglish</td></tr>
+          <tr><th scope="row" class="typed"><a href="?q=bangalore+to+london+next+friday+2+adults+1+child+1+infant+premium">bangalore to london next friday 2 adults 1 child 1 infant premium</a></th><td><span class="nw">Bengaluru (BLR)</span> to <span class="nw">London (LHR)</span></td><td class="nw"><time datetime="2026-12-18">18 Dec 2026</time></td><td class="nw">one way</td><td>2 adults, 1 child, 1 infant, premium economy</td><td>English</td></tr>
+          <tr><th scope="row" class="typed"><a href="?q=hyderabad+to+singapore+3+feb+nonstop">hyderabad to singapore 3 feb nonstop</a></th><td><span class="nw">Hyderabad (HYD)</span> to <span class="nw">Singapore (SIN)</span></td><td class="nw"><time datetime="2027-02-03">3 Feb 2027</time></td><td class="nw">one way</td><td>1 adult, non-stop only</td><td>English</td></tr>
+          <tr><th scope="row" class="typed"><a href="?q=pune+to+bali+agle+mahine+kabhi+bhi">pune to bali agle mahine kabhi bhi</a></th><td><span class="nw">Pune (PNQ)</span> to <span class="nw">Bali (DPS)</span></td><td>any day in Jan 2027</td><td class="nw">one way</td><td>1 adult</td><td>Hinglish</td></tr>
+        </tbody>
+      </table>
+    </div>
+<!-- /gen:example -->
+  </section>
+
+  <section id="tricks" class="prose">
+    <h2 class="lab">tricks that actually move the price</h2>
+    <h3>Check another country's edition</h3>
+    <p>Airlines and agents file fares per country. The same seat can cost one amount on the India edition and another on the USA or the local edition. That is why every comparison site above has more than one link. Paying in a foreign currency costs a forex fee, usually 2 to 3.5 percent plus GST, so the ranking adds your card's fee before it compares.</p>
+    <h3>Compare first, then book where your card works</h3>
+    <p>Google Flights and Skyscanner are good at finding the flight. They are not where the bank offers are. Once you know the flight, open it on MakeMyTrip, Goibibo, ixigo, Cleartrip and EaseMyTrip, and on the airline's own site. The fare is often the same, the card discount is not.</p>
+    <h3>Convenience fees eat the discount</h3>
+    <p>Most Indian sites add ₹300 to ₹900 per person at the payment step. Always type the final payable amount into the box, not the first number on the list.</p>
+    <h3>Things that do not work</h3>
+    <p>Clearing cookies or going incognito does not make fares fall. Prices move because seats in a fare bucket sell out. If a price jumped, it jumped for everyone.</p>
+  </section>
+
+  <section id="faq" class="prose">
+    <h2 class="lab">questions</h2>
+    <h3>Does Sasta show flight prices itself?</h3>
+    <p>No. Flight sites do not let other pages read their prices, and I would rather send you to the real page than show a stale number. You look, you type what you saw, and Sasta does the card and currency maths.</p>
+    <h3>Which flight sites does Sasta open?</h3>
+    <p>Google Flights, Skyscanner, Kayak, MakeMyTrip, Goibibo, ixigo, Cleartrip, EaseMyTrip, Trip.com and Wego, each with your trip filled in. Yatra's results page cannot be opened from a link, so that row opens Yatra's search form. Google Flights, Skyscanner, Kayak and Trip.com get one link per country edition.</p>
+    <h3>Can I search in Hindi or Hinglish?</h3>
+    <p>Yes. Write it how you would say it: “mujhe parso bangalore jana hai lucknow se”, “चेन्नई से कोलकाता 5 जनवरी को तीन लोग”, or “delhi to goa 25 dec return 30 dec 2 adults”. Spelling mistakes in city names are fine.</p>
+    <h3>Is the same flight cheaper on the US version of Google Flights?</h3>
+    <p>Sometimes. Airlines and agents publish different fares for different countries, so the same seat can show one price in rupees and another in dollars. Sasta opens the India, USA and local editions side by side. Type the prices you see and it converts them to rupees, adding the forex fee your card charges and the GST on that fee.</p>
+    <h3>Which site has the best card offer on flights?</h3>
+    <p>It changes often and depends on your bank, the day of the week and the size of the booking. Tick the cards you own, type the price each site showed you, and Sasta works out the price after the best offer on file for each site. The offers on file were read on 10 Dec 2026, and most of them end on 31 Dec 2026.</p>
+    <h3>Does Sasta store my searches or card numbers?</h3>
+    <p>It never asks for a card number, only the bank name. Your ticked cards, forex fee, home airport and last few searches are saved in your own browser and nowhere else. Sasta has no server of its own. The trip you search does become part of the page address, after ?q=, so that the result can be shared. This site uses Google Analytics, which can record page addresses, and the web host sees the address of a link you open. The page also loads its font from Google Fonts and today's exchange rates from Frankfurter. If you use the mic, your browser does the listening, and some browsers send the audio to their own speech service to turn it into text (<a href="https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition" rel="noopener">MDN</a>, checked 12 Dec 2026).</p>
+    <h3>Is Sasta free, and who made it?</h3>
+    <p>It is free. No login, no ads and no affiliate links: nothing on this page earns money from your booking. It was made by Sufal Chhabra, an Indian living in Taiwan.</p>
+    <h3>What is the difference between Sasta and Sasti Flight?</h3>
+    <p>Both are free and made by the same person. Sasta is the quick one: type the trip the way you speak, Hinglish or Hindi first, and every site opens. It has a twin for shopping and groceries, <a href="saman/">Sasta saman</a>. <a href="../flights/">Sasti Flight</a> goes deeper into card offers, forex markup and country editions.</p>
+    <h3 lang="hi-Latn">Sasti flight kaise dhundhe?</h3>
+    <p lang="hi-Latn">Pehle Google Flights ya Skyscanner par sabse sasta din aur flight dekho. Phir wahi flight MakeMyTrip, Goibibo, ixigo, Cleartrip aur EaseMyTrip par kholo, kyunki bank card ka discount wahin milta hai. Convenience fee jodne ke baad ka final amount dekho, card offer ghatao, aur jahan sabse kam pade wahan book karo. Sasta mein trip ek baar likho, jaise “dilli se mumbai 25 dec 2 log”, aur yeh saari sites us trip ke saath khol deta hai.</p>
+    <h3 lang="hi-Latn">Sasti flight ticket kaise book kare?</h3>
+    <p lang="hi-Latn">Sasta par booking nahi hoti, yahan se sirf sahi site tak pahunchte ho. Upar trip likho, links kholo, aur har site par payment se pehle ka final amount box mein daalo. Apne cards tick karo. Jo site card offer ke baad sabse sasti nikle, usi site par jaakar ticket book karo. Pay karne se pehle offer ki terms uske source link par zaroor padh lo.</p>
+    <h3 lang="hi-Latn">Kya Hinglish ya Hindi mein flight search kar sakte hain?</h3>
+    <p lang="hi-Latn">Haan. Jaise bolte ho waise likho: “kal delhi se mumbai 2 log”, “hum 3 log agle shukravar goa pune se 5 din ke liye”, ya “दिल्ली से गोवा कल 2 लोग”. Shehar ki spelling thodi galat ho to bhi chalega. Agar aapka browser sun sakta hai to mic dabakar bol bhi sakte ho.</p>
+    <h3 lang="hi">सस्ती फ्लाइट कैसे ढूंढें?</h3>
+    <p lang="hi">पहले Google Flights या Skyscanner पर सबसे सस्ता दिन और फ्लाइट देखिए। फिर वही फ्लाइट MakeMyTrip, Goibibo, ixigo, Cleartrip और EaseMyTrip पर खोलिए, क्योंकि बैंक कार्ड की छूट वहीं मिलती है। Sasta में यात्रा एक बार लिखिए, जैसे “दिल्ली से मुंबई 25 दिसंबर 2 लोग”, और ये सारी साइटें उसी यात्रा के साथ खुल जाती हैं।</p>
+    <h3 lang="hi">क्या मैं हिंदी में लिखकर फ्लाइट खोज सकता हूँ?</h3>
+    <p lang="hi">हाँ। जैसे बोलते हैं वैसे ही लिखिए: “चेन्नई से कोलकाता 5 जनवरी को तीन लोग” या “दिल्ली से गोवा कल 2 लोग”। Sasta शहर, तारीख और लोगों की गिनती समझ लेता है। हिंदी, हिंग्लिश और अंग्रेज़ी तीनों चलती हैं।</p>
+    <h3 lang="hi">क्या Sasta खुद टिकट के दाम दिखाता है या टिकट बुक करता है?</h3>
+    <p lang="hi">नहीं। Sasta दाम नहीं लाता और टिकट नहीं बेचता। यह हर साइट को आपकी यात्रा के साथ खोल देता है। दाम आप उस साइट पर देखते हैं और यहाँ लिखते हैं। फिर Sasta कार्ड ऑफ़र और फ़ॉरेक्स फ़ीस का हिसाब लगाकर बताता है कि कहाँ सबसे सस्ता पड़ेगा।</p>
+  </section>
+
+  <section id="link" class="prose">
+    <h2 class="lab">link straight to a result</h2>
+    <p>Put the trip in the address and the page opens with the box filled in and the links built. Use it to bookmark a search, send it to someone, or point to it from another page.</p>
+    <p class="url"><a href="?q=dilli+se+mumbai+25+dec+2+log">https://capacitator.github.io/sasta/?q=dilli+se+mumbai+25+dec+2+log</a></p>
+    <div class="scroll">
+      <table class="tbl">
+        <thead><tr><th scope="col">part</th><th scope="col">what it takes</th><th scope="col">example</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>q</code></th><td>the trip as one line, in Hinglish, Hindi or English</td><td><code>q=delhi+to+goa+25+dec+2+adults</code></td></tr>
+          <tr><th scope="row"><code>from</code>, <code>to</code></th><td>an airport code or a city name</td><td><code>from=DEL&amp;to=BOM</code></td></tr>
+          <tr><th scope="row"><code>depart</code>, <code>return</code></th><td>dates as year-month-day</td><td><code>depart=2027-02-14&amp;return=2027-02-21</code></td></tr>
+          <tr><th scope="row"><code>adults</code>, <code>children</code>, <code>infants</code></th><td>whole numbers</td><td><code>adults=2&amp;children=1</code></td></tr>
+          <tr><th scope="row"><code>cabin</code></th><td>economy, premium, business or first</td><td><code>cabin=business</code></td></tr>
+          <tr><th scope="row"><code>nonstop</code></th><td>1 for non-stop only, where the site allows it</td><td><code>nonstop=1</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Only <code>q</code> is needed. The other parts are exact values that win over the sentence, and they also work with no sentence at all: <a href="?from=DEL&amp;to=BOM&amp;depart=2027-02-14&amp;return=2027-02-21&amp;adults=2">?from=DEL&amp;to=BOM&amp;depart=2027-02-14&amp;return=2027-02-21&amp;adults=2</a>. A date that has already passed is ignored.</p>
+    <p>The “copy link to this search” button under the links writes this address for you. When your sentence uses a moving word such as kal or next friday, the copied link also carries the exact date, so it opens the same trip tomorrow.</p>
+    <p>For assistants and other tools: send people here with their trip in <code>q</code>. There are no prices on this page to quote. The person sees the live price on each site the page opens.</p>
+    <p>In a browser that supports WebMCP, this page also registers one read-only tool, <code>sasta_flight_links</code>. Given a trip sentence, it returns what was understood and the same links as data, with no prices. WebMCP was an experimental Chrome feature, in origin trial, when checked on 12 Dec 2026 (<a href="https://developer.chrome.com/docs/ai/webmcp" rel="noopener">Chrome for Developers</a>).</p>
+  </section>
+
+  <section id="more" class="prose">
+    <h2 class="lab">more on this site</h2>
+    <ul>
+      <li><a href="saman/">Sasta saman</a>: the same one-line idea for shopping and groceries. It opens Amazon, Flipkart, Blinkit, Instamart, Zepto, BigBasket and more, then ranks by price per unit.</li>
+      <li><a href="../flights/">Sasti Flight</a>: the deeper flight tool, with country editions, the forex fee and card-offer ranking in one answer.</li>
+      <li><a href="../flights/card-offers/">Flight card offers</a>: the full offer tables.</li>
+      <li><a href="../flights/forex-markup/">Forex markup</a>: what a price in another currency really costs on an Indian card.</li>
+      <li><a href="../taiwan-tools/">Taiwan Tools</a>: calculators for foreigners living in Taiwan.</li>
+      <li><a href="../">Sufal OS</a>, the <a href="../pro/">CV</a> and <a href="../links.html">all links</a>.</li>
+      <li><a href="https://wa.me/?text=Sasta%3A%20ek%20line%20mein%20trip%20likho%2C%20saari%20flight%20sites%20us%20trip%20ke%20saath%20khul%20jaati%20hain.%20https%3A%2F%2Fcapacitator.github.io%2Fsasta%2F" rel="noopener">Send this page on WhatsApp</a>. A plain wa.me link with this page's address and one line about it.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <span>© 2026 Sufal Chhabra. All rights reserved.</span>
+    <span>Not affiliated with any site listed. Names belong to their owners. Exchange rates from <a href="https://frankfurter.dev" rel="noopener">Frankfurter</a>.</span>
+    <span>Page updated <time datetime="2026-12-12">12 Dec 2026</time>. Card offers last read <time datetime="2026-12-10">10 Dec 2026</time>.</span>
+  </footer>
+</main>
+<script src="js/places.js"></script>
+<script src="js/parse.js"></script>
+<script src="js/links.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

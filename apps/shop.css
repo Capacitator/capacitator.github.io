@@ -1,0 +1,17 @@
+/* shop.gumroad. Everything scoped under .app-shop */
+.app-shop p { margin: 0; }
+.app-shop .sh-grid {
+  list-style: none; margin: 0; padding: 0 4px 4px 0;
+  display: grid; gap: 12px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr));
+}
+.app-shop .sh-card { display: flex; flex-direction: column; gap: 6px; }
+.app-shop .sh-card:nth-child(3n+2) { background: #fff4c9; }
+.app-shop .sh-card:nth-child(3n+3) { background: #e6f6ff; }
+.app-shop .sh-no { font: 500 .68rem var(--font-mono); letter-spacing: .08em; text-transform: uppercase; opacity: .65; }
+.app-shop .sh-name { font: 700 1.1rem/1.2 var(--font-pixel); }
+.app-shop .sh-blurb { font-size: .9rem; line-height: 1.4; flex: 1; }
+.app-shop .sh-foot { display: flex; gap: 8px; align-items: center; justify-content: space-between; flex-wrap: wrap; margin-top: 4px; }
+.app-shop .sh-buy { font-size: .8rem; padding: 6px 10px; }
+.app-shop .sh-end { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.app-shop .sh-peek { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; padding: 8px; }

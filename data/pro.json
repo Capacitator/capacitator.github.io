@@ -1,0 +1,87 @@
+{
+  "_readme": "Text for the formal page at /pro. Jobs, study and videos are NOT typed here: they come from data/life.json (entries with type job, the masters track, and highlight true). Email and booking link come from data/config.json, social links from data/links.json, the photo from data/about.json. Every text field can have a _zh twin. PLACEHOLDER values are hidden or shown as 'to be added'. showTodo: true shows unfinished life.json entries in a dashed style so Sufal can see what is missing; set it to false before sending the page to anyone.",
+  "showTodo": false,
+  "name": "Sufal",
+  "name_zh": "Sufal",
+  "tagline": "Speaker, writer and video maker. Available for freelance work.",
+  "tagline_zh": "演講、寫作、拍影片。歡迎洽談自由接案。",
+  "location": "Taichung, Taiwan, UTC+8",
+  "location_zh": "台灣台中，UTC+8",
+  "about": "I am from India and live in Taichung, Taiwan, where I am finishing a master's at National Chin-Yi University of Technology. Before Taiwan I worked in several fields in India. I speak English and Hindi, I am learning Mandarin, and I make short videos about life in Taiwan.",
+  "about_zh": "我來自印度，目前住在台灣台中，正在國立勤益科技大學念碩士。來台灣之前，我在印度做過好幾個領域的工作。我會說英文和印地語，正在學中文，也拍關於台灣生活的短影片。",
+  "availableFor": [
+    {
+      "title": "Speaking and hosting",
+      "title_zh": "演講與主持",
+      "text": "Talks, panels and MC work, in English or Hindi.",
+      "text_zh": "演講、座談、活動主持，英文或印地語。"
+    },
+    {
+      "title": "Writing",
+      "title_zh": "寫作",
+      "text": "Articles, essays and video scripts.",
+      "text_zh": "文章、隨筆、影片腳本。"
+    },
+    {
+      "title": "English coaching",
+      "title_zh": "英文教學",
+      "text": "Spoken English and presentation practice.",
+      "text_zh": "英語口說與簡報練習。"
+    }
+  ],
+  "languages": [
+    {
+      "name": "English",
+      "name_zh": "英文",
+      "level": "Fluent",
+      "level_zh": "流利"
+    },
+    {
+      "name": "Hindi",
+      "name_zh": "印地語",
+      "level": "Native",
+      "level_zh": "母語"
+    },
+    {
+      "name": "Mandarin (Taiwan)",
+      "name_zh": "中文（台灣華語）",
+      "level": "Learning, around A2",
+      "level_zh": "學習中，約 A2"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Sufal OS",
+      "url": "../",
+      "text": "My personal site built as a fake desktop, in English and Chinese.",
+      "text_zh": "把個人網站做成一個假桌面，有中英文版。",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "title": "NAI ATE on YouTube",
+      "title_zh": "YouTube 頻道 NAI ATE",
+      "url": "https://www.youtube.com/@workingaway12",
+      "text": "Short videos about daily life, food and language in Taiwan. 90+ uploads.",
+      "text_zh": "關於台灣日常、美食和語言的短影片，已上傳 90 多支。",
+      "tags": [
+        "Video",
+        "Taiwan"
+      ]
+    },
+    {
+      "title": "100-day Mandarin speaking challenge",
+      "title_zh": "中文口說 100 天挑戰",
+      "url": "https://www.youtube.com/shorts/HzMu4mwLPQQ",
+      "text": "Speaking Mandarin on camera every day, mistakes included.",
+      "text_zh": "每天對著鏡頭說中文，錯的也照播。",
+      "tags": [
+        "Mandarin",
+        "Video"
+      ]
+    }
+  ]
+}

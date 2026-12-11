@@ -1,0 +1,8 @@
+{
+  "about": "One dated reference rate per currency. Used only for the worked sums printed on /flights/ and /flights/forex-markup/ by tools/build_flights_pages.py. The tool itself fetches the day's rate when a visitor uses it. To refresh: open source_url for a newer date, copy the number, set date and checked.",
+  "date": "2026-12-11",
+  "source": "European Central Bank reference rate, as served by frankfurter.dev",
+  "source_url": "https://api.frankfurter.dev/v1/2026-12-11?base=USD&symbols=INR",
+  "checked": "2026-12-12",
+  "inr_per_unit": { "USD": 92.42 }
+}

@@ -1,0 +1,13 @@
+[
+  {"name": "Instagram", "url": "https://www.instagram.com/nai_ate/", "note": "photos of Taiwan, and occasionally my face", "note_zh": "台灣的照片，偶爾有我的臉", "group": "social"},
+  {"name": "Instagram (外朋友)", "url": "https://www.instagram.com/waipengyou/", "note": "the other Instagram. yes, there are two", "note_zh": "另一個 Instagram。對，我有兩個", "group": "social"},
+  {"name": "YouTube", "url": "https://www.youtube.com/@workingaway12", "note": "vlogs. long ones. you were warned", "note_zh": "vlog，很長的那種。我警告過你了", "group": "social"},
+  {"name": "YouTube (@workingaway12)", "url": "https://www.youtube.com/@workingaway12", "note": "the new channel: Taiwan life, short and regular", "note_zh": "新頻道：台灣生活，短而規律", "group": "social"},
+  {"name": "TikTok", "url": "https://www.tiktok.com/@workingaway12", "note": "the same videos, but shorter and louder", "note_zh": "一樣的影片，只是更短、更吵", "group": "social"},
+  {"name": "Substack", "url": "https://uglywriter.substack.com/", "note": "poems, diary pages and loose thoughts", "note_zh": "詩、日記和隨想", "group": "social"},
+  {"name": "GitHub", "url": "https://github.com/Capacitator", "note": "where these websites live", "note_zh": "這些網站住的地方", "group": "social"},
+  {"name": "LinkedIn", "url": "PLACEHOLDER", "note": "me, pretending to be serious", "note_zh": "我，假裝很正經", "group": "social"},
+  {"name": "Sufal OS", "url": "https://capacitator.github.io/", "note": "my website, disguised as a computer", "note_zh": "我的網站，假裝成一台電腦", "group": "sites"},
+  {"name": "Taiwan Tools", "url": "https://capacitator.github.io/taiwan-tools/", "note": "free calculators for foreigners living in Taiwan", "note_zh": "給在台外國人的免費計算工具", "group": "sites"},
+  {"name": "The serious CV", "url": "https://capacitator.github.io/pro/", "note": "boring mode, for employers", "note_zh": "正經模式，給雇主看的", "group": "sites"}
+]

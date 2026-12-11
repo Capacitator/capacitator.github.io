@@ -1,0 +1,76 @@
+/* Sasta saman: extra styles for the shopping page only. Copyright (c) 2026 Sufal Chhabra. All rights reserved.
+   Loaded after ../sasta.css and built from its tokens (Flexoki colours, Geist Mono). Nothing here changes the flight page. */
+
+/* Section labels are real headings now. They keep the look of .lab, and h3 keeps the look .prose h2 had. */
+h2.lab{margin:0}
+.prose h2.lab{font-size:12px;font-weight:600;line-height:1.5}
+.prose h3{font:500 14px/20px var(--mono),var(--cjk);margin:.5rem 0 0}
+section[id]{scroll-margin-top:1rem}
+@media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} }
+
+/* breadcrumb above the title */
+.crumb{display:flex;flex-wrap:wrap;gap:.4rem;font-size:11px;color:var(--faint);margin-bottom:.6rem}
+.crumb a{color:var(--muted)}
+
+/* search row: the mic button sits between the box and "find". (.mic in ../sasta.css is the flight page's icon button.) */
+.bolo{flex:none;padding:0 .7rem;border:1px solid var(--line);border-radius:.5rem;background:none;font-size:12px;color:var(--muted);cursor:pointer}
+.bolo:hover,.bolo[aria-pressed="true"]{border-color:var(--accent);color:var(--ink)}
+.chips a{font-size:12px;line-height:16px;padding:.3rem .6rem;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
+.chips a:hover{border-color:var(--accent);color:var(--ink)}
+
+/* small text buttons inside a hint or a history row */
+.lk{border:0;background:none;padding:0;font-size:inherit;color:var(--accent);cursor:pointer}
+.offer .lk{color:var(--faint);font-size:11px}
+.offer .lk:hover{color:var(--accent)}
+a.btn{display:inline-block}
+a.btn:hover{color:inherit}
+
+/* store rows: unit picker, and the row for your own shop */
+.site .price select{font-size:14px;padding:.35rem .15rem;border:1px solid var(--ui-2);border-radius:.375rem;background:var(--ui);color:var(--ink)}
+.site .nm input{width:100%;max-width:16rem;font-size:14px;padding:.35rem .45rem;border:1px solid var(--ui-2);border-radius:.375rem;background:var(--ui);color:var(--ink)}
+@media (max-width:560px){ .site.shop .price select{flex:none} }
+
+/* meri list */
+.it .site{grid-template-columns:minmax(0,1fr) auto}
+.it .nm a::after{content:none}
+.it details{border-top:0;padding:0 0 .6rem}
+.it details .bar{margin-top:.6rem}
+#clearask{max-width:40rem}
+
+/* long-form content under the tool: lists, tables, code */
+.prose ol,.prose ul{margin:0;max-width:40rem;font-size:13px;line-height:20px;color:var(--body)}
+.prose li b{font-weight:500;color:var(--ink)}
+.prose p a,.prose li a,.tbl a,footer a:hover{color:var(--accent)}
+.prose code{font:inherit;background:var(--ui);border-radius:.25rem;padding:0 .25rem;overflow-wrap:anywhere}
+.tbl{width:100%;max-width:40rem;border-collapse:collapse;font-size:12px;line-height:18px;color:var(--body)}
+.tbl th,.tbl td{text-align:left;vertical-align:top;border-top:1px solid var(--ui-2)}
+.tbl th:last-child,.tbl td:last-child{padding-right:0}
+.tbl thead th{border-top:0;font-size:11px;font-weight:400;color:var(--faint)}
+.tbl tbody td:first-child{color:var(--ink);font-weight:500}
+.tbl tbody td.u{overflow-wrap:anywhere;font-weight:400}
+/* the four-column stores table fits a 360px phone without sliding sideways */
+@media (max-width:400px){
+  #stores .tbl{font-size:11px}
+  #stores .tbl th,#stores .tbl td{padding-right:.6rem}
+  #stores .tbl th:last-child,#stores .tbl td:last-child{padding-right:0}
+}
+.prose .got{max-width:40rem}
+.say{margin:0;max-width:40rem;font:inherit;font-size:12px;line-height:18px;color:var(--body);white-space:pre-wrap;overflow-wrap:anywhere;border-left:2px solid var(--ui-2);padding-left:.6rem}
+
+/* jump back to the search box, phones only */
+.totop{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:2;background:var(--paper)}
+@media (min-width:768px){ .totop{display:none} }
+
+/* fingers: 16px inputs (smaller text makes iPhone zoom the page on focus) and 44px boxes. Tap areas for links,
+   chips and buttons already grow in ../sasta.css. */
+@media (pointer:coarse){
+  #q{padding:.85rem .9rem}
+  .bolo,.go{min-height:48px}
+  .lk{padding:.7rem 0}
+  .offer .lk{padding:.7rem 0 .7rem .5rem}
+  .site .price input,.site .price select,.site .nm input{font-size:16px;min-height:44px}
+  .site.shop .price input{width:5.2rem}
+  .tbl a{display:inline-block;padding:.3rem 0}
+  .crumb a,footer a{padding:.8rem 0}
+}
+@media (pointer:coarse) and (max-width:560px){ .site.shop .price input{width:auto} }

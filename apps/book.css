@@ -1,0 +1,10 @@
+/* book-me.cal. Everything scoped under .app-book */
+.app-book p { margin: 0; }
+.app-book .bk-item { display: flex; flex-direction: column; gap: 4px; padding: 10px 12px; font: inherit; border-radius: 0; }
+.app-book .bk-head { display: flex; gap: 8px; align-items: baseline; justify-content: space-between; flex-wrap: wrap; }
+.app-book .bk-item[aria-pressed="true"] { background: var(--wall); box-shadow: 5px 5px 0 var(--ink); }
+.app-book .bk-item[aria-pressed="true"] .os-muted { color: var(--ink); }
+.app-book .bk-item:focus-visible { outline: 3px solid var(--bar); outline-offset: 2px; }
+.app-book .bk-picked { font: 500 .8rem/1.4 var(--font-mono); }
+.app-book .bk-cta { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.app-book .bk-go { width: 100%; padding: 12px; font-size: 1rem; }

@@ -1,0 +1,9 @@
+[
+  {"name": "A meeting with me", "blurb": "30 minutes. I will talk. A lot.", "name_zh": "跟我開個會", "blurb_zh": "30 分鐘。我會講話，而且講很多。", "price": "PLACEHOLDER", "gumroad": "PLACEHOLDER"},
+  {"name": "A signed cup", "blurb": "A normal cup. Now with my signature. Value unchanged.", "name_zh": "簽名杯", "blurb_zh": "一個普通的杯子，現在多了我的簽名。價值不變。", "price": "PLACEHOLDER", "gumroad": "PLACEHOLDER"},
+  {"name": "A photograph", "blurb": "Of me, or by me. Your risk.", "name_zh": "一張照片", "blurb_zh": "拍我的，或是我拍的。風險自負。", "price": "PLACEHOLDER", "gumroad": "PLACEHOLDER"},
+  {"name": "I bring you something", "blurb": "From Taiwan or India. You don't get to choose.", "name_zh": "我帶東西給你", "blurb_zh": "來自台灣或印度。你不能選。", "price": "PLACEHOLDER", "gumroad": "PLACEHOLDER"},
+  {"draft": true, "name": "A wrong answer, certified", "blurb": "Send me a sum. I get it wrong, by hand, and sign it. The calculator does this for free, but this one is artisanal.", "name_zh": "官方認證的錯誤答案", "blurb_zh": "給我一道算式，我親手算錯，再簽名。亂算機免費就能做到，但這份是純手工的。", "price": "PLACEHOLDER", "gumroad": "PLACEHOLDER"},
+  {"draft": true, "name": "A voice note in three languages", "blurb": "English, Hindi, and Mandarin at roughly A2. One of the three will be a disaster. Guess which.", "name_zh": "三種語言的語音訊息", "blurb_zh": "英文、印地語，還有大約 A2 的中文。三個裡面有一個會是災難，猜猜是哪個。", "price": "PLACEHOLDER", "gumroad": "PLACEHOLDER"},
+  {"draft": true, "name": "Absolutely nothing", "blurb": "You pay. Nothing arrives. Honestly my most reliable product.", "name_zh": "什麼都沒有", "blurb_zh": "你付錢，什麼都不會寄來。老實說，這是我最可靠的商品。", "price": "PLACEHOLDER", "gumroad": "PLACEHOLDER"}
+]

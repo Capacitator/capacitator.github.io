@@ -1,0 +1,78 @@
+/* extras: now.txt, trash, guestbook (scoped under .app-<id>), plus the desktop touches from apps/extras.js.
+   Things that live outside a window cannot sit under an .app-<id> scope, so they use the "xtra-" prefix. */
+
+/* ---------- now.txt ---------- */
+.app-now .nw-head { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; }
+.app-now .nw-updated { font-family: var(--font-mono); }
+.app-now .nw-item { display: flex; gap: 12px; align-items: flex-start; }
+.app-now .nw-glyph {
+  flex: none; width: 40px; height: 40px; display: grid; place-items: center;
+  font-size: 1.35rem; font-weight: 700;
+  background: #ffe27a; border: 2px solid var(--ink); border-radius: 10px;
+}
+.app-now .nw-text { display: flex; flex-direction: column; gap: 5px; min-width: 0; font-size: .92rem; line-height: 1.45; }
+.app-now .nw-text .os-tag { white-space: normal; }
+.app-now .nw-foot { margin: 0; }
+.app-now .nw-peek { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 2px; }
+
+/* ---------- trash ---------- */
+.app-trash .tr-head { justify-content: space-between; }
+.app-trash .tr-note { margin: 0; }
+.app-trash .tr-item { display: flex; gap: 10px; align-items: center; justify-content: space-between; padding: 9px 10px; }
+.app-trash .tr-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.app-trash .tr-name {
+  font: 600 .84rem/1.35 var(--font-mono); overflow-wrap: anywhere;
+  text-decoration: line-through; text-decoration-color: rgba(20, 24, 58, .45);
+}
+.app-trash .tr-item .os-btn { flex: none; }
+
+/* ---------- guestbook (hidden placeholder) ---------- */
+.app-guestbook .os-row { justify-content: space-between; }
+.app-guestbook .gb-text { margin: 0; line-height: 1.5; }
+.app-guestbook .gb-dev { margin: 0; padding-top: 8px; border-top: 2px dashed rgba(20, 24, 58, .3); font-family: var(--font-mono); font-size: .74rem; }
+
+/* ---------- second sticky note (desktop item) ---------- */
+.os-sticky.xtra-note { background: var(--blue); transform: rotate(2deg); width: 176px; }
+.os-sticky.xtra-note:hover, .os-sticky.xtra-note:focus-visible { transform: rotate(-1deg) translate(-2px, -3px); }
+.os-sticky.xtra-note:active { transform: rotate(0) translate(2px, 2px); }
+.xtra-note__zh { display: block; font: 700 1.3rem/1 var(--font-cjk); margin-bottom: 4px; }
+
+/* ---------- easter egg: chai rain (only ever created when motion is allowed) ---------- */
+.xtra-rain { position: fixed; inset: 0; z-index: 9700; pointer-events: none; overflow: hidden; }
+.xtra-rain span {
+  position: absolute; top: -3rem; opacity: 0;
+  font-family: var(--font-cjk); font-weight: 700; color: var(--ink);
+  text-shadow: 2px 2px 0 var(--win);
+}
+
+/* ---------- first-visit boot splash (only ever created when motion is allowed) ---------- */
+.xtra-boot {
+  position: fixed; inset: 0; z-index: 9990;
+  display: grid; place-items: center; padding: 16px;
+  background: var(--ink); color: var(--screen); cursor: pointer;
+}
+.xtra-boot__box { width: 100%; max-width: 340px; font: 500 .85rem/1.7 var(--font-mono); }
+.xtra-boot__logo { font: 700 2rem/1.1 var(--font-pixel); color: var(--wall); margin-bottom: 10px; }
+.xtra-boot__line { overflow-wrap: anywhere; }
+.xtra-boot__bar { height: 14px; margin-top: 12px; border: 2px solid var(--screen); padding: 2px; }
+.xtra-boot__bar span { display: block; height: 100%; width: 100%; background: var(--wall); transform-origin: left center; }
+.xtra-boot__skip { margin-top: 10px; font-size: .7rem; opacity: .65; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .xtra-rain span { animation: xtra-fall 2.2s linear forwards; }
+  @keyframes xtra-fall {
+    0% { transform: translateY(0) rotate(-12deg); opacity: 1; }
+    100% { transform: translateY(calc(100vh + 6rem)) rotate(24deg); opacity: 1; }
+  }
+
+  .xtra-boot { transition: opacity .2s ease; }
+  .xtra-boot.is-leaving { opacity: 0; pointer-events: none; }
+  .xtra-boot__line { opacity: 0; animation: xtra-line .01s linear forwards; }
+  .xtra-boot__line:nth-child(2) { animation-delay: .1s; }
+  .xtra-boot__line:nth-child(3) { animation-delay: .4s; }
+  .xtra-boot__line:nth-child(4) { animation-delay: .7s; }
+  .xtra-boot__line:nth-child(5) { animation-delay: 1s; }
+  .xtra-boot__bar span { animation: xtra-load 1.4s steps(12, end) both; }
+  @keyframes xtra-line { to { opacity: 1; } }
+  @keyframes xtra-load { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+}

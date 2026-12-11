@@ -1,0 +1,11 @@
+/* poems.txt. Everything scoped under .app-poems */
+.app-poems .po-intro { margin: 0; }
+.app-poems .po-list { display: flex; flex-direction: column; gap: 14px; }
+.app-poems .po-poem { display: flex; flex-direction: column; gap: 8px; background: #fff; }
+.app-poems .po-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.app-poems .po-title { margin: 0; font: 700 1.15rem var(--font-pixel), var(--font-cjk); }
+.app-poems .po-date { font: 500 .75rem var(--font-mono); }
+.app-poems .po-text { margin: 0; white-space: pre-wrap; font: 400 1rem/1.7 var(--font-body), var(--font-cjk); border-left: 3px solid var(--ink); padding-left: 12px; overflow-wrap: anywhere; }
+.app-poems .po-missing { border-left-style: dashed; font-style: italic; }
+.app-poems .po-note { margin: 0; font-size: .85rem; }
+.app-poems--peek .po-text { font-size: .85rem; line-height: 1.5; }

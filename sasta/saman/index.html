@@ -1,0 +1,355 @@
+<!doctype html>
+<!--
+  Sasta saman: shopping and grocery price finder, with a price tracker that stays on the phone.
+  Copyright (c) 2026 Sufal Chhabra. All rights reserved.
+  Layout after Bartosz Jarocki's CV (MIT licence), colours are Flexoki by Steph Ango (MIT licence).
+  Files: ../sasta.css (shared look), saman.css (this page), ../js/shop.js (sentence reader, store list),
+  track.js (maths, price log, links; tests in saman.test.js), ../js/shopapp.js (page logic), sw.js (offline copy).
+-->
+<html lang="en">
+<head>
+<!-- Google tag (Analytics, property "capacitator.github.io") -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PSPFVVN2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grocery price compare India: per kg calculator | Sasta saman</title>
+<meta name="description" content="Compare a grocery price on Blinkit, Zepto, Instamart, BigBasket, Amazon and Flipkart. Type the prices you see and get the cheapest per kg, litre or piece.">
+<!-- SEO + AI -->
+<link rel="canonical" href="https://capacitator.github.io/sasta/saman/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sufal">
+<meta property="og:title" content="Sasta saman: which app is cheapest per kg?">
+<meta property="og:description" content="Type an item once, open it on Blinkit, Zepto, Instamart, BigBasket, Amazon and Flipkart, and type the prices you see. Ranked per kg, litre or piece, and saved on your phone.">
+<meta property="og:url" content="https://capacitator.github.io/sasta/saman/">
+<meta property="og:image" content="https://capacitator.github.io/sasta/saman/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sasta saman: two packs ranked by price per kg.">
+<meta property="og:locale" content="en_IN">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sasta saman: which app is cheapest per kg?">
+<meta name="twitter:description" content="Type an item once, open it on every grocery app, type the prices you see. Ranked per kg, litre or piece, saved on your phone.">
+<meta name="twitter:image" content="https://capacitator.github.io/sasta/saman/og.png">
+<meta name="author" content="Sufal Chhabra">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">
+<link rel="icon" href="/img/sufal-face.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[
+{"@type":"WebPage","@id":"https://capacitator.github.io/sasta/saman/#webpage","url":"https://capacitator.github.io/sasta/saman/","name":"Grocery price compare India: per kg calculator | Sasta saman","description":"Compare a grocery price on Blinkit, Zepto, Instamart, BigBasket, Amazon and Flipkart. Type the prices you see and get the cheapest per kg, litre or piece.","inLanguage":["en","hi"],"dateModified":"2026-12-12","isPartOf":{"@type":"WebSite","@id":"https://capacitator.github.io/#website","url":"https://capacitator.github.io/","name":"Sufal"},"breadcrumb":{"@id":"https://capacitator.github.io/sasta/saman/#breadcrumb"},"mainEntity":{"@id":"https://capacitator.github.io/sasta/saman/#app"},"author":{"@id":"https://capacitator.github.io/#sufal"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://capacitator.github.io/sasta/saman/og.png","width":1200,"height":630}},
+{"@type":"WebApplication","@id":"https://capacitator.github.io/sasta/saman/#app","name":"Sasta saman","alternateName":"सस्ता सामान","url":"https://capacitator.github.io/sasta/saman/","applicationCategory":"ShoppingApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","inLanguage":["en","hi"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"description":"Type a grocery or shopping item in Hindi, Hinglish or English and open the search on every major Indian shopping and grocery app. You type the prices you see. It ranks them per kg, litre or piece and keeps a price history on your phone. It does not fetch prices itself.","featureList":["Reads an item typed in English, Hindi or Hinglish","Opens the search on Amazon, Flipkart, Google Shopping, Blinkit, Swiggy Instamart, Zepto, BigBasket, JioMart, DMart Ready and 13 more stores with the item filled in","Ranks the prices you type per kg, litre or piece, fees included","Price log kept in the browser: last price, lowest price seen and where","Meri list of saved items, with export and import as JSON","Shares a ranked result on WhatsApp, as text or as a link","Result links: ?q=item plus store=price_packsize_fees","A row for your own kirana or local shop","Installable, and works offline after the first visit","Voice input where the browser supports it"],"dateModified":"2026-12-12","author":{"@type":"Person","@id":"https://capacitator.github.io/#sufal","name":"Sufal Chhabra","url":"https://capacitator.github.io/"},"copyrightHolder":{"@id":"https://capacitator.github.io/#sufal"},"copyrightYear":2026,"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://capacitator.github.io/sasta/saman/?q={item}"},"query-input":"required name=item"}},
+{"@type":"BreadcrumbList","@id":"https://capacitator.github.io/sasta/saman/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Sufal","item":"https://capacitator.github.io/"},{"@type":"ListItem","position":2,"name":"Sasta","item":"https://capacitator.github.io/sasta/"},{"@type":"ListItem","position":3,"name":"Sasta saman","item":"https://capacitator.github.io/sasta/saman/"}]},
+{"@type":"HowTo","@id":"https://capacitator.github.io/sasta/saman/#howto","name":"How to compare a grocery price per kg across apps with Sasta saman","inLanguage":"en","step":[
+{"@type":"HowToStep","position":1,"name":"Type the item the way you would say it","text":"Type the item the way you would say it. mujhe 5 kg atta chahiye, दूध 1 लीटर and boat earbuds 1500 tak all work. Where the browser can listen, there is a mic button too.","url":"https://capacitator.github.io/sasta/saman/#how"},
+{"@type":"HowToStep","position":2,"name":"Open each store","text":"Open each store. Every link opens that store's own search with your item already typed in. On Android the app button opens the store's app.","url":"https://capacitator.github.io/sasta/saman/#how"},
+{"@type":"HowToStep","position":3,"name":"Type what you saw","text":"Type what you saw. Come back and fill in the price, the pack size and any delivery or handling fees for each store you checked.","url":"https://capacitator.github.io/sasta/saman/#how"},
+{"@type":"HowToStep","position":4,"name":"Read the ranking","text":"Read the ranking. The page adds the fees, divides by the pack size and puts the cheapest per kg, litre or piece on top.","url":"https://capacitator.github.io/sasta/saman/#how"},
+{"@type":"HowToStep","position":5,"name":"Check again later","text":"Check again later. Each price is saved on this phone. Meri list shows the last price and the lowest price you have seen for every item, and where you saw it.","url":"https://capacitator.github.io/sasta/saman/#how"}
+]},
+{"@type":"FAQPage","@id":"https://capacitator.github.io/sasta/saman/#faq","mainEntity":[
+{"@type":"Question","name":"Which is cheaper: Blinkit, Zepto or Swiggy Instamart?","inLanguage":"en","acceptedAnswer":{"@type":"Answer","text":"There is no fixed winner. The same item can cost a different amount on each app, in each pin code and on each day, and the fees differ too. This page does not hold their prices. Search your item here, open the three apps, type what each one shows including fees, and the ranking tells you which is cheapest per kg, litre or piece for you today.","inLanguage":"en"}},
+{"@type":"Question","name":"Sabse sasta atta kahan milega?","inLanguage":"hi-Latn","acceptedAnswer":{"@type":"Answer","text":"Iska ek jawab nahi hai, kyunki daam har app, har pin code aur har din alag hota hai. Upar \"atta 5 kg\" likho, har store kholo, aur jo daam dikhe woh likh do. Page fees jodkar per kg ka hisaab lagata hai aur sabse sasta upar dikha deta hai. Agli baar ke liye daam is phone mein save bhi rehta hai.","inLanguage":"hi-Latn"}},
+{"@type":"Question","name":"How do I calculate price per kg?","inLanguage":"en","acceptedAnswer":{"@type":"Answer","text":"Divide what you pay by the weight in kilos. ₹99 for 450 g is 99 ÷ 0.45 = ₹220 per kg. On this page you only type the price and the pack size. It does the division, adds any fees first, and works the same way per litre and per piece.","inLanguage":"en"}},
+{"@type":"Question","name":"Does Sasta saman show prices itself?","inLanguage":"en","acceptedAnswer":{"@type":"Answer","text":"No. Grocery prices change by pin code and these apps do not let other pages read them. You look, you type the number, Sasta sorts it out. Each link opens the store's own search, so the price you see there is the store's current one.","inLanguage":"en"}},
+{"@type":"Question","name":"Where are my prices and meri list saved?","inLanguage":"en","acceptedAnswer":{"@type":"Answer","text":"In this browser, on this phone. They are not uploaded and there is no account. Clearing the browser's site data deletes them, so use export to keep a backup file and import to move the list to another phone or browser. One thing does travel: the words you search for become part of the page address (?q=...), so that a search can be shared. Like any page address, the host (GitHub Pages) and this site's visit counter (Google Analytics) can see it. Prices go into a link only when you choose to copy or share one.","inLanguage":"en"}},
+{"@type":"Question","name":"Can I install it and use it offline?","inLanguage":"en","acceptedAnswer":{"@type":"Answer","text":"Yes. In Chrome on Android tap More, then \"Install and create shortcut\", then Install. When Chrome allows it, this page also shows its own install button. In Safari on iPhone tap Share, then \"Add to Home Screen\", turn on \"Open as Web App\" and tap Add. After one visit with internet, the calculator, meri list and your saved prices open without a connection. The store links still need the internet. Install steps as given in Google Chrome Help and Apple's iPhone User Guide, checked 12 Dec 2026.","inLanguage":"en"}},
+{"@type":"Question","name":"Kya apni kirana dukaan ka rate bhi likh sakte hain?","inLanguage":"hi-Latn","acceptedAnswer":{"@type":"Answer","text":"Haan. Store list ke neeche \"your own shop\" wali line hai. Dukaan ka naam likho, daam aur pack ka size daalo. Woh bhi ranking mein aata hai aur usi history mein save hota hai, to yeh kirana price tracker ki tarah bhi kaam karta hai.","inLanguage":"hi-Latn"}},
+{"@type":"Question","name":"Is it free? Is it connected to these stores?","inLanguage":"en","acceptedAnswer":{"@type":"Answer","text":"It is free, with no login and no ads. It is not affiliated with any store and the links carry no affiliate codes. Stores always appear in the same order, and the ranking uses only the numbers you type.","inLanguage":"en"}},
+{"@type":"Question","name":"क्या सस्ता सामान अपने आप दाम दिखाता है?","inLanguage":"hi","acceptedAnswer":{"@type":"Answer","text":"नहीं। यह हर स्टोर की सर्च आपके सामान के नाम के साथ खोल देता है। वहाँ जो दाम दिखे, वह आप यहाँ लिखते हैं। फिर यह पेज फ़ीस जोड़कर प्रति किलो, प्रति लीटर या प्रति पीस के हिसाब से सबसे सस्ता ऊपर दिखा देता है।","inLanguage":"hi"}},
+{"@type":"Question","name":"प्रति किलो दाम कैसे निकालें?","inLanguage":"hi","acceptedAnswer":{"@type":"Answer","text":"दाम को वज़न (किलो में) से भाग दीजिए। जैसे 450 ग्राम का पैकेट ₹99 का हो, तो 99 ÷ 0.45 = ₹220 प्रति किलो। यहाँ आपको सिर्फ़ दाम और पैकेट का साइज़ लिखना है, भाग यह पेज खुद कर देता है।","inLanguage":"hi"}},
+{"@type":"Question","name":"मेरी लिस्ट कहाँ सेव होती है?","inLanguage":"hi","acceptedAnswer":{"@type":"Answer","text":"सिर्फ़ आपके फ़ोन के इसी ब्राउज़र में। कोई अकाउंट नहीं है और आपकी लिस्ट कहीं अपलोड नहीं होती। ब्राउज़र का डेटा साफ़ करने पर यह मिट जाएगी, इसलिए export से एक कॉपी रख लीजिए।","inLanguage":"hi"}}
+]}
+]}</script>
+<!-- /SEO -->
+<!-- Add to home screen -->
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#FFFCF0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#100F0F" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Sasta saman">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../sasta.css">
+<link rel="stylesheet" href="saman.css">
+</head>
+<body>
+<main>
+  <header class="head">
+    <div>
+      <nav class="crumb" aria-label="Breadcrumb"><a href="/">sufal</a><span aria-hidden="true">/</span><a href="../">sasta</a><span aria-hidden="true">/</span><span aria-current="page">saman</span></nav>
+      <h1>sasta saman <span class="hi" lang="hi">सस्ता सामान</span></h1>
+      <p class="tagline">A free grocery and shopping price compare for India. Type what you want once, open it on Blinkit, Zepto, Instamart, BigBasket, Amazon, Flipkart and more, and type the price you see on each. You get the cheapest per kg, litre or piece, and your prices stay saved on this phone. It cannot read a store's prices by itself.</p>
+    </div>
+    <nav class="top" aria-label="On this page"><a href="../">flights</a><a href="#list">meri list</a><a href="#how">how</a><a href="#tricks">tricks</a><a href="/">sufal</a></nav>
+  </header>
+
+  <section aria-label="Search">
+    <form id="f" role="search" action="./" method="get" autocomplete="off">
+      <label class="lab" for="q">what do you want <span>English, <span lang="hi">हिंदी</span> or Hinglish</span></label>
+      <div class="ask">
+        <input id="q" name="q" type="text" enterkeyhint="search" spellcheck="false" autocapitalize="off" placeholder="mujhe 1 kg atta chahiye" aria-describedby="got">
+        <button type="button" class="bolo" id="mic" aria-pressed="false" title="Speak instead of typing" hidden>mic</button>
+        <button type="submit" class="go">find</button>
+      </div>
+      <div class="chips" id="examples" role="group" aria-label="Examples">
+        <a href="?q=mujhe+1+kg+atta+chahiye" data-q="mujhe 1 kg atta chahiye">mujhe 1 kg atta chahiye</a>
+        <a href="?q=%E0%A4%A6%E0%A5%82%E0%A4%A7+1+%E0%A4%B2%E0%A5%80%E0%A4%9F%E0%A4%B0" data-q="दूध 1 लीटर" lang="hi">दूध 1 लीटर</a>
+        <a href="?q=atta+5+kg+blinkit+vs+zepto+vs+instamart" data-q="atta 5 kg blinkit vs zepto vs instamart">atta 5 kg blinkit vs zepto vs instamart</a>
+        <a href="?q=boat+earbuds+1500+tak" data-q="boat earbuds 1500 tak">boat earbuds 1500 tak</a>
+        <a href="?q=iphone+16+128gb+ka+price" data-q="iphone 16 128gb ka price">iphone 16 128gb ka price</a>
+        <a href="?q=nike+running+shoes+under+3000" data-q="nike running shoes under 3000">nike running shoes under 3000</a>
+        <a href="?q=sunscreen+500+ke+andar" data-q="sunscreen 500 ke andar">sunscreen 500 ke andar</a>
+      </div>
+    </form>
+    <noscript><p class="hint">Sasta needs JavaScript to read your sentence and build the links. How it works, the maths and the store list are further down and need no JavaScript.</p></noscript>
+    <p class="hint" id="got" aria-live="polite"></p>
+    <p class="hint" id="micmsg" role="status" hidden><span id="mictext"></span> <button type="button" class="lk" id="miclang" hidden></button></p>
+    <p class="hint" id="only" hidden><span id="onlytext"></span> <button type="button" class="lk" id="allstores">show all stores</button></p>
+  </section>
+
+  <section id="results" aria-labelledby="results-h" hidden>
+    <h2 class="lab" id="results-h">open these <span id="line"></span></h2>
+    <p class="hint">On an Android phone the <b>app</b> button opens the app itself. On iPhone the normal link opens the app if it is installed. Type the price and the pack size you see, and the list below ranks by price per kg, litre or piece. Each price is saved on this phone as you type.</p>
+    <p class="hint" id="linknote" hidden>These prices came with the link. They are not in your list yet. <button type="button" class="lk" id="savelink">save them on this phone</button></p>
+    <div id="sites"></div>
+    <div class="bar">
+      <button type="button" class="btn" id="openall">open all in tabs</button>
+      <button type="button" class="btn" id="keep">+ meri list</button>
+      <button type="button" class="btn" id="copyq">copy link to this search</button>
+      <span class="hint" id="barmsg" role="status"></span>
+    </div>
+  </section>
+
+  <section id="rank" aria-labelledby="rank-h" hidden>
+    <h2 class="lab" id="rank-h">cheapest first</h2>
+    <div id="ranking" aria-live="polite"></div>
+    <div class="bar">
+      <a class="btn" id="wa" href="https://wa.me/" target="_blank" rel="noopener">share on WhatsApp</a>
+      <button type="button" class="btn" id="copylink">copy link to this result</button>
+      <button type="button" class="btn" id="copytext">copy as text</button>
+      <span class="hint" id="sharemsg" role="status"></span>
+    </div>
+  </section>
+
+  <section id="track" aria-labelledby="track-h" hidden>
+    <h2 class="lab" id="track-h">price history <span id="trackitem"></span></h2>
+    <p class="hint" id="tracksum"></p>
+    <div id="history"></div>
+  </section>
+
+  <section id="list" aria-labelledby="list-h">
+    <h2 class="lab" id="list-h">meri list <span lang="hi">मेरी लिस्ट</span> <span>saved on this phone only</span></h2>
+    <p class="hint">Every price you type is saved in this browser, on this phone: item, store, pack size, price, price per kg, litre or piece, and the date. For each item you get the last price, the lowest price you have seen and where, and one tap to check it again. Nothing is uploaded and there is no account.</p>
+    <p class="hint" id="listempty" hidden>Nothing saved yet. Search above, type one price, and the item lands here.</p>
+    <div id="items"></div>
+    <div class="bar" id="listbar" hidden>
+      <a class="btn" id="walist" href="https://wa.me/" target="_blank" rel="noopener" hidden>share list on WhatsApp</a>
+      <button type="button" class="btn" id="export" title="Save the list as a file" hidden>export</button>
+      <button type="button" class="btn" id="import" title="Load a list file saved with export">import</button>
+      <button type="button" class="btn" id="clear" hidden>clear all</button>
+      <input type="file" id="importfile" accept="application/json,.json" aria-label="List file to import" hidden>
+    </div>
+    <div class="got" id="clearask" hidden>
+      <p class="hint" id="clearwhat"></p>
+      <div class="bar">
+        <button type="button" class="btn" id="clearyes">yes, delete everything</button>
+        <button type="button" class="btn" id="clearno">keep it</button>
+      </div>
+    </div>
+    <p class="hint" id="listmsg" role="status"></p>
+  </section>
+
+  <section id="how" class="prose" aria-labelledby="how-h">
+    <h2 class="lab" id="how-h">how it works</h2>
+    <ol id="steps">
+      <li><b>Type the item the way you would say it.</b> <code>mujhe 5 kg atta chahiye</code>, <code lang="hi">दूध 1 लीटर</code> and <code>boat earbuds 1500 tak</code> all work. Where the browser can listen, there is a mic button too.</li>
+      <li><b>Open each store.</b> Every link opens that store's own search with your item already typed in. On Android the app button opens the store's app.</li>
+      <li><b>Type what you saw.</b> Come back and fill in the price, the pack size and any delivery or handling fees for each store you checked.</li>
+      <li><b>Read the ranking.</b> The page adds the fees, divides by the pack size and puts the cheapest per kg, litre or piece on top.</li>
+      <li><b>Check again later.</b> Each price is saved on this phone. Meri list shows the last price and the lowest price you have seen for every item, and where you saw it.</li>
+    </ol>
+    <p>No language model and no server. The sentence is read by word lists and rules that run in your browser.</p>
+    <p>The mic button is the one exception. It uses your browser's own speech recognition, and the browser decides where that runs: on the phone, or on a server the browser maker runs. The page asks for on-device recognition where the browser offers it. Source: <a href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API/Using_the_Web_Speech_API" rel="noopener">MDN, Using the Web Speech API</a>, checked 12 Dec 2026.</p>
+  </section>
+
+  <section id="example" class="prose" aria-labelledby="example-h">
+    <h2 class="lab" id="example-h">a worked example</h2>
+    <p>Type <code>mujhe 5 kg atta chahiye</code>. The page drops the filler words, searches for <code>5 kg atta</code>, files it under grocery, remembers the item as <code>atta</code> and sets the pack size to 5 kg. Then it builds one search link per store:</p>
+    <div class="scroll"><table class="tbl">
+      <thead><tr><th scope="col">Store</th><th scope="col">Link it opens</th></tr></thead>
+      <tbody>
+        <tr><td>Amazon</td><td class="u"><a href="https://www.amazon.in/s?k=5%20kg%20atta" rel="nofollow noopener">https://www.amazon.in/s?k=5%20kg%20atta</a></td></tr>
+        <tr><td>Flipkart</td><td class="u"><a href="https://www.flipkart.com/search?q=5%20kg%20atta" rel="nofollow noopener">https://www.flipkart.com/search?q=5%20kg%20atta</a></td></tr>
+        <tr><td>Google Shopping</td><td class="u"><a href="https://www.google.com/search?tbm=shop&amp;gl=in&amp;hl=en&amp;q=5%20kg%20atta" rel="nofollow noopener">https://www.google.com/search?tbm=shop&amp;gl=in&amp;hl=en&amp;q=5%20kg%20atta</a></td></tr>
+        <tr><td>Blinkit</td><td class="u"><a href="https://blinkit.com/s/?q=5%20kg%20atta" rel="nofollow noopener">https://blinkit.com/s/?q=5%20kg%20atta</a></td></tr>
+        <tr><td>Swiggy Instamart</td><td class="u"><a href="https://www.swiggy.com/instamart/search?query=5%20kg%20atta" rel="nofollow noopener">https://www.swiggy.com/instamart/search?query=5%20kg%20atta</a></td></tr>
+        <tr><td>Zepto</td><td class="u"><a href="https://www.zeptonow.com/search?query=5%20kg%20atta" rel="nofollow noopener">https://www.zeptonow.com/search?query=5%20kg%20atta</a></td></tr>
+        <tr><td>BigBasket</td><td class="u"><a href="https://www.bigbasket.com/ps/?q=5%20kg%20atta" rel="nofollow noopener">https://www.bigbasket.com/ps/?q=5%20kg%20atta</a></td></tr>
+        <tr><td>JioMart</td><td class="u"><a href="https://www.jiomart.com/search/5%20kg%20atta" rel="nofollow noopener">https://www.jiomart.com/search/5%20kg%20atta</a></td></tr>
+        <tr><td>DMart Ready</td><td class="u"><a href="https://www.dmart.in/search?searchTerm=5%20kg%20atta" rel="nofollow noopener">https://www.dmart.in/search?searchTerm=5%20kg%20atta</a></td></tr>
+      </tbody>
+    </table></div>
+    <p>Say you look at two packs. These numbers are made up to show the maths. They are not prices from any store.</p>
+    <div class="scroll"><table class="tbl">
+      <thead><tr><th scope="col">Pack</th><th scope="col">Price</th><th scope="col">Size</th><th scope="col">Sum</th><th scope="col">Per kg</th></tr></thead>
+      <tbody>
+        <tr><td>Pack A</td><td>₹99</td><td>450 g</td><td>99 ÷ 0.45</td><td>₹220</td></tr>
+        <tr><td>Pack B</td><td>₹189</td><td>1 kg</td><td>189 ÷ 1</td><td>₹189</td></tr>
+      </tbody>
+    </table></div>
+    <p>Type those in and the page shows this:</p>
+    <div class="got">
+      <div>
+        <div class="r best"><div class="n">1.</div><div class="w"><b>Pack B</b><small>₹189 for 1 kg.</small></div><div class="p">₹189<small>per kg</small></div></div>
+        <div class="r"><div class="n">2.</div><div class="w"><b>Pack A</b><small>₹99 for 450 g. ₹14 more than Pack B for the same amount.</small></div><div class="p">₹220<small>per kg</small></div></div>
+      </div>
+    </div>
+    <p>Pack A looked cheaper on the shelf and costs ₹31 more per kg. The WhatsApp button sends the same result as plain text. In real use the pack names are store names, and the link at the end carries the prices too:</p>
+    <pre class="say">5 kg atta, cheapest first (per kg)
+1. Pack B: ₹189/kg (₹189 for 1 kg)
+2. Pack A: ₹220/kg (₹99 for 450 g)
+Prices I saw on 12 Dec 2026. Check yours: https://capacitator.github.io/sasta/saman/?q=mujhe+5+kg+atta+chahiye</pre>
+  </section>
+
+  <section id="maths" class="prose" aria-labelledby="maths-h">
+    <h2 class="lab" id="maths-h">the maths: price per kg, litre or piece</h2>
+    <p>Price per unit = (price + fees) ÷ pack size. That is the whole calculator.</p>
+    <ul>
+      <li>Grams are turned into kilos and millilitres into litres, so 450 g counts as 0.45 kg and 500 ml as 0.5 l.</li>
+      <li>Things sold by count are compared per piece. A dozen is 12 pieces.</li>
+      <li>Fees are added before dividing. With a ₹30 fee, the ₹99 pack of 450 g above becomes (99 + 30) ÷ 0.45 = ₹286.67 per kg.</li>
+      <li>Fees are charged per order, not per item. For a full basket, type only this item's share of the fee, or leave the fee out.</li>
+      <li>If one store has no pack size, or one pack is in kg and another in litres, the page ranks by the total you pay and says so.</li>
+    </ul>
+    <p>To use it only as a price per kg calculator, search any item, skip the links and fill in the price and size on two rows.</p>
+  </section>
+
+  <section id="stores" class="prose" aria-labelledby="stores-h">
+    <h2 class="lab" id="stores-h">stores it opens</h2>
+    <p>The page picks the stores that fit what you typed: grocery apps for atta, electronics shops for a phone. The last column is the store's name in <a href="#link">result links</a>.</p>
+    <div class="scroll"><table class="tbl">
+      <thead><tr><th scope="col">Store</th><th scope="col">Kind</th><th scope="col">Shown for</th><th scope="col">Name in links</th></tr></thead>
+      <tbody>
+        <tr><td>Amazon</td><td>online store</td><td>everything except food orders</td><td><code>amazon</code></td></tr>
+        <tr><td>Flipkart</td><td>online store</td><td>everything except food orders</td><td><code>flipkart</code></td></tr>
+        <tr><td>Google Shopping</td><td>price comparison</td><td>everything except food orders</td><td><code>gshop</code></td></tr>
+        <tr><td>Blinkit</td><td>quick commerce</td><td>grocery, beauty, general, electronics, medicine</td><td><code>blinkit</code></td></tr>
+        <tr><td>Swiggy Instamart</td><td>quick commerce</td><td>grocery, beauty, general</td><td><code>instamart</code></td></tr>
+        <tr><td>Zepto</td><td>quick commerce</td><td>grocery, beauty, general</td><td><code>zepto</code></td></tr>
+        <tr><td>BigBasket</td><td>quick commerce</td><td>grocery, beauty, general</td><td><code>bigbasket</code></td></tr>
+        <tr><td>JioMart</td><td>online store</td><td>grocery, general, electronics, fashion</td><td><code>jiomart</code></td></tr>
+        <tr><td>DMart Ready</td><td>online store</td><td>grocery</td><td><code>dmart</code></td></tr>
+        <tr><td>Croma</td><td>online store</td><td>electronics</td><td><code>croma</code></td></tr>
+        <tr><td>Reliance Digital</td><td>online store</td><td>electronics</td><td><code>reliance</code></td></tr>
+        <tr><td>Vijay Sales</td><td>online store</td><td>electronics</td><td><code>vijay</code></td></tr>
+        <tr><td>Tata CLiQ</td><td>online store</td><td>electronics, fashion, beauty</td><td><code>tatacliq</code></td></tr>
+        <tr><td>Myntra</td><td>online store</td><td>fashion, beauty</td><td><code>myntra</code></td></tr>
+        <tr><td>AJIO</td><td>online store</td><td>fashion</td><td><code>ajio</code></td></tr>
+        <tr><td>Meesho</td><td>online store</td><td>fashion, general, beauty</td><td><code>meesho</code></td></tr>
+        <tr><td>Nykaa</td><td>online store</td><td>beauty</td><td><code>nykaa</code></td></tr>
+        <tr><td>Tata 1mg</td><td>online store</td><td>medicine</td><td><code>onemg</code></td></tr>
+        <tr><td>PharmEasy</td><td>online store</td><td>medicine</td><td><code>pharmeasy</code></td></tr>
+        <tr><td>Swiggy</td><td>food delivery</td><td>food</td><td><code>swiggy</code></td></tr>
+        <tr><td>Zomato</td><td>food delivery</td><td>food</td><td><code>zomato</code></td></tr>
+        <tr><td>CRED Store</td><td>online store</td><td>electronics, fashion, beauty, general</td><td><code>cred</code></td></tr>
+      </tbody>
+    </table></div>
+    <p>"General" is anything the page could not place in a category. Zomato and CRED Store have no search link, so their link opens the store and you look the item up inside. On Android, every store except Google Shopping, Croma, Reliance Digital, Vijay Sales and Tata CLiQ also gets an app button.</p>
+    <p>Stores change their websites. If a link stops filling in your item, search inside the store. The calculator and the price log do not depend on the links.</p>
+  </section>
+
+  <section id="tricks" class="prose" aria-labelledby="tricks-h">
+    <h2 class="lab" id="tricks-h">tricks that actually move the price</h2>
+    <h3>Compare per kilo, not per pack</h3>
+    <p>Quick-delivery apps love odd pack sizes. A 450 g pack at ₹99 looks cheaper than a 1 kg pack at ₹189 and is not. Fill in the pack size and the ranking does the division.</p>
+    <h3>Add the fees before you decide</h3>
+    <p>Delivery, handling, small-cart and rain fees can add ₹30 to ₹80 to a quick-delivery order. Put them in the fee box. For one item, Amazon or Flipkart with free delivery often wins even when the shelf price is higher.</p>
+    <h3>The app and the website can show different prices</h3>
+    <p>Some stores run app-only prices and first-order coupons. If a price here looks high, open the same search in the app before you give up on that store.</p>
+  </section>
+
+  <section id="faq" class="prose" aria-labelledby="faq-h">
+    <h2 class="lab" id="faq-h">questions</h2>
+    <h3>Which is cheaper: Blinkit, Zepto or Swiggy Instamart?</h3>
+    <p>There is no fixed winner. The same item can cost a different amount on each app, in each pin code and on each day, and the fees differ too. This page does not hold their prices. Search your item here, open the three apps, type what each one shows including fees, and the ranking tells you which is cheapest per kg, litre or piece for you today.</p>
+    <h3 lang="hi-Latn">Sabse sasta atta kahan milega?</h3>
+    <p lang="hi-Latn">Iska ek jawab nahi hai, kyunki daam har app, har pin code aur har din alag hota hai. Upar "atta 5 kg" likho, har store kholo, aur jo daam dikhe woh likh do. Page fees jodkar per kg ka hisaab lagata hai aur sabse sasta upar dikha deta hai. Agli baar ke liye daam is phone mein save bhi rehta hai.</p>
+    <h3>How do I calculate price per kg?</h3>
+    <p>Divide what you pay by the weight in kilos. ₹99 for 450 g is 99 ÷ 0.45 = ₹220 per kg. On this page you only type the price and the pack size. It does the division, adds any fees first, and works the same way per litre and per piece.</p>
+    <h3>Does Sasta saman show prices itself?</h3>
+    <p>No. Grocery prices change by pin code and these apps do not let other pages read them. You look, you type the number, Sasta sorts it out. Each link opens the store's own search, so the price you see there is the store's current one.</p>
+    <h3>Where are my prices and meri list saved?</h3>
+    <p>In this browser, on this phone. They are not uploaded and there is no account. Clearing the browser's site data deletes them, so use export to keep a backup file and import to move the list to another phone or browser. One thing does travel: the words you search for become part of the page address (?q=...), so that a search can be shared. Like any page address, the host (GitHub Pages) and this site's visit counter (Google Analytics) can see it. Prices go into a link only when you choose to copy or share one.</p>
+    <h3>Can I install it and use it offline?</h3>
+    <p>Yes. In Chrome on Android tap More, then "Install and create shortcut", then Install. When Chrome allows it, this page also shows its own install button. In Safari on iPhone tap Share, then "Add to Home Screen", turn on "Open as Web App" and tap Add. After one visit with internet, the calculator, meri list and your saved prices open without a connection. The store links still need the internet. Install steps as given in <a href="https://support.google.com/chrome/answer/9658361?co=GENIE.Platform%3DAndroid" rel="noopener">Google Chrome Help</a> and Apple's <a href="https://support.apple.com/guide/iphone/open-as-web-app-iphea86e5236/ios" rel="noopener">iPhone User Guide</a>, checked 12 Dec 2026.</p>
+    <div class="bar" id="installbar" hidden><button type="button" class="btn" id="install">install on this phone</button></div>
+    <h3 lang="hi-Latn">Kya apni kirana dukaan ka rate bhi likh sakte hain?</h3>
+    <p lang="hi-Latn">Haan. Store list ke neeche "your own shop" wali line hai. Dukaan ka naam likho, daam aur pack ka size daalo. Woh bhi ranking mein aata hai aur usi history mein save hota hai, to yeh kirana price tracker ki tarah bhi kaam karta hai.</p>
+    <h3>Is it free? Is it connected to these stores?</h3>
+    <p>It is free, with no login and no ads. It is not affiliated with any store and the links carry no affiliate codes. Stores always appear in the same order, and the ranking uses only the numbers you type.</p>
+    <h3 lang="hi">क्या सस्ता सामान अपने आप दाम दिखाता है?</h3>
+    <p lang="hi">नहीं। यह हर स्टोर की सर्च आपके सामान के नाम के साथ खोल देता है। वहाँ जो दाम दिखे, वह आप यहाँ लिखते हैं। फिर यह पेज फ़ीस जोड़कर प्रति किलो, प्रति लीटर या प्रति पीस के हिसाब से सबसे सस्ता ऊपर दिखा देता है।</p>
+    <h3 lang="hi">प्रति किलो दाम कैसे निकालें?</h3>
+    <p lang="hi">दाम को वज़न (किलो में) से भाग दीजिए। जैसे 450 ग्राम का पैकेट ₹99 का हो, तो 99 ÷ 0.45 = ₹220 प्रति किलो। यहाँ आपको सिर्फ़ दाम और पैकेट का साइज़ लिखना है, भाग यह पेज खुद कर देता है।</p>
+    <h3 lang="hi">मेरी लिस्ट कहाँ सेव होती है?</h3>
+    <p lang="hi">सिर्फ़ आपके फ़ोन के इसी ब्राउज़र में। कोई अकाउंट नहीं है और आपकी लिस्ट कहीं अपलोड नहीं होती। ब्राउज़र का डेटा साफ़ करने पर यह मिट जाएगी, इसलिए export से एक कॉपी रख लीजिए।</p>
+  </section>
+
+  <section id="link" class="prose" aria-labelledby="link-h">
+    <h2 class="lab" id="link-h">link straight to a result</h2>
+    <p>Whatever follows <code>?q=</code> is searched as soon as the page opens. Use it for a bookmark, for sharing, or from a chat assistant that wants to send someone to a ready comparison.</p>
+    <div class="scroll"><table class="tbl">
+      <thead><tr><th scope="col">Link</th><th scope="col">What it opens</th></tr></thead>
+      <tbody>
+        <tr><td class="u"><a href="?q=atta+5+kg" data-q="atta 5 kg">https://capacitator.github.io/sasta/saman/?q=atta+5+kg</a></td><td>"atta 5 kg" on every grocery store.</td></tr>
+        <tr><td class="u"><a href="?q=atta+5+kg+blinkit+vs+zepto+vs+instamart" data-q="atta 5 kg blinkit vs zepto vs instamart">https://capacitator.github.io/sasta/saman/?q=atta+5+kg+blinkit+vs+zepto+vs+instamart</a></td><td>Only the stores named in the line.</td></tr>
+        <tr><td class="u"><a href="?q=atta+5+kg&amp;blinkit=250_5kg_25&amp;zepto=260_5kg">https://capacitator.github.io/sasta/saman/?q=atta+5+kg&amp;blinkit=250_5kg_25&amp;zepto=260_5kg</a></td><td>The same search with two prices filled in and ranked. The prices in this link are made up.</td></tr>
+      </tbody>
+    </table></div>
+    <p>A store's price is written <code>store=price_packsize_fees</code>. <code>blinkit=250_5kg_25</code> means ₹250 for a 5 kg pack plus ₹25 fees. Pack size and fees can be left out, as in <code>zepto=260</code>, and then the quantity in the sentence is used as the pack size. Sizes take <code>kg</code>, <code>g</code>, <code>l</code>, <code>ml</code> or <code>pc</code>. Store names are in the last column of the <a href="#stores">stores table</a>, plus <code>local</code> for your own shop.</p>
+    <p>Spaces can be written as <code>+</code> or <code>%20</code>. Prices that arrive in a link are shown and ranked, but they are saved to your list only if you tap save.</p>
+  </section>
+
+  <section id="try" aria-labelledby="try-h">
+    <h2 class="lab" id="try-h">more to try</h2>
+    <div class="chips">
+      <a href="?q=sabse+sasta+atta+kahan+milega" data-q="sabse sasta atta kahan milega">sabse sasta atta kahan milega</a>
+      <a href="?q=amul+butter+500g" data-q="amul butter 500g">amul butter 500g</a>
+      <a href="?q=toor+dal+1+kg+under+200" data-q="toor dal 1 kg under 200">toor dal 1 kg under 200</a>
+      <a href="?q=1+dozen+eggs" data-q="1 dozen eggs">1 dozen eggs</a>
+      <a href="?q=%E0%A4%9A%E0%A4%BE%E0%A4%B5%E0%A4%B2+5+%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8B" data-q="चावल 5 किलो" lang="hi">चावल 5 किलो</a>
+      <a href="?q=doodh+1+litre+zepto+par" data-q="doodh 1 litre zepto par">doodh 1 litre zepto par</a>
+      <a href="?q=tata+salt+1+kg+bigbasket+vs+jiomart+vs+dmart" data-q="tata salt 1 kg bigbasket vs jiomart vs dmart">tata salt 1 kg bigbasket vs jiomart vs dmart</a>
+      <a href="?q=iphone+16+128gb+amazon+vs+flipkart" data-q="iphone 16 128gb amazon vs flipkart">iphone 16 128gb amazon vs flipkart</a>
+    </div>
+  </section>
+
+  <section id="more" class="prose" aria-labelledby="more-h">
+    <h2 class="lab" id="more-h">also on this site</h2>
+    <ul>
+      <li><a href="../">Sasta</a>: flight price finder. Type a trip in Hinglish, Hindi or English.</li>
+      <li><a href="/flights/">Sasti Flight</a>: flight search with country editions, the forex fee and <a href="/flights/card-offers/">card offers</a> ranked. It also explains the <a href="/flights/forex-markup/">forex markup</a>.</li>
+      <li><a href="/taiwan-tools/">Taiwan Tools</a>: calculators for foreigners living in Taiwan.</li>
+      <li><a href="/">Sufal OS</a> is the home page. There is also a <a href="/pro/">CV</a> and a page with <a href="/links.html">all links</a>.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <span>© 2026 Sufal Chhabra. All rights reserved.</span>
+    <span>Not affiliated with any store listed. Names belong to their owners.</span>
+    <span>Updated <time datetime="2026-12-12">12 Dec 2026</time>. Made by <a href="/">Sufal</a>. Plain-text summary for AI readers: <a href="/llms.txt">llms.txt</a>.</span>
+  </footer>
+  <a class="btn totop" id="totop" href="#f" hidden>search ↑</a>
+</main>
+<script src="../js/shop.js"></script>
+<script src="track.js"></script>
+<script src="../js/shopapp.js"></script>
+</body>
+</html>

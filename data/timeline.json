@@ -1,0 +1,10 @@
+{
+  "_readme": "One entry per moment, oldest first. when = what is shown (a year, YYYY-MM, or free text). Unknown values stay as the string PLACEHOLDER and show up as 'to be filled in'. status 'planned' = has not happened yet. date + approximate + counter (optional) = the window shows a 'roughly N <counter>' day counter from that date; only use it with approximate true unless the date is exact. Chinese twins (when_zh, title_zh, note_zh, counter_zh, dateNote_zh) are shown when the site is in Chinese; a PLACEHOLDER gets no twin. counter_zh is written before the number: '來台灣' gives '來台灣 512 天左右'.",
+  "items": [
+    { "when": "PLACEHOLDER: birth year (ask Sufal, and whether he wants it public)", "title": "Born in India", "title_zh": "在印度出生", "note": "PLACEHOLDER: city, anything worth saying" },
+    { "when": "PLACEHOLDER: 20XX–20XX", "title": "Work in India", "title_zh": "在印度工作", "note": "PLACEHOLDER: which fields, which roles" },
+    { "when": "2025", "title": "Moved to Taiwan", "title_zh": "搬到台灣", "note": "Master's at NCUT (勤益科技大學), Taichung", "note_zh": "到台中的勤益科技大學（NCUT）念碩士", "date": "2025-07-01", "approximate": true, "counter": "days in Taiwan", "counter_zh": "來台灣", "dateNote": "arrived mid-2025, exact day to be filled in", "dateNote_zh": "2025 年中抵達，確切日期待補" },
+    { "when": "2026-11", "title": "First Taiwanese temple visit", "title_zh": "第一次參拜台灣的廟", "note": "立成宮, Taichung. Made a vlog about it.", "note_zh": "台中立成宮。還拍了一支 vlog。" },
+    { "when": "2027 (planned)", "when_zh": "2027（預計）", "title": "Graduate", "title_zh": "畢業", "note": "Master's at NCUT. Expected around Jan–Feb 2027.", "note_zh": "勤益科技大學（NCUT）碩士。預計 2027 年 1 到 2 月左右。", "status": "planned" }
+  ]
+}

@@ -1,0 +1,426 @@
+/* Sufal OS shell styles. Contract (tokens + shared classes) is documented in docs/ARCHITECTURE.md.
+   App styles do NOT live here: each app ships apps/<id>.css scoped under .app-<id>. */
+
+:root {
+  --wall: #ffc83d;   /* mango wallpaper */
+  --ink: #14183a;    /* navy: text, borders, hard shadows */
+  --win: #fffdf5;    /* off-white window paper */
+  --bar: #2a37b8;    /* cobalt title bars */
+  --note: #ff8fa3;   /* pink sticky note */
+  --blue: #8fd6ff;   /* light blue tile */
+  --screen: #b8ffd0; /* mint text on dark "screens" */
+  --font-pixel: "Pixelify Sans", "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --font-body: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  --font-cjk: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Heiti TC", sans-serif;
+  --shadow: 6px 6px 0 var(--ink);
+  --shadow-sm: 3px 3px 0 var(--ink);
+  --menu-h: 34px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  background-color: var(--wall);
+  background-image: radial-gradient(rgba(20, 24, 58, .13) 1.5px, transparent 1.5px);
+  background-size: 18px 18px;
+  color: var(--ink);
+  font: 400 16px/1.5 var(--font-body);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  -webkit-text-size-adjust: 100%;
+}
+button, input, select, textarea { font: inherit; color: inherit; }
+[hidden] { display: none !important; }
+/* visually hidden, still read by screen readers (the page h1) */
+.os-sr { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+:focus-visible { outline: 3px solid var(--bar); outline-offset: 2px; }
+.os-menubar :focus-visible, .os-win__bar :focus-visible, .os-taskbar :focus-visible { outline-color: var(--wall); }
+
+/* ---------- menu bar ---------- */
+.os-menubar {
+  flex: none;
+  position: relative;
+  z-index: 9500;
+  min-height: var(--menu-h);
+  background: var(--ink);
+  color: var(--win);
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 0 10px;
+  font: 500 .8rem var(--font-mono);
+}
+.os-logo { font: 700 1rem var(--font-pixel); margin-right: 8px; white-space: nowrap; }
+.os-menu { position: relative; }
+.os-menu__btn {
+  background: none; border: 0; color: inherit; cursor: pointer;
+  padding: 7px 8px; white-space: nowrap;
+}
+.os-menu__btn:hover, .os-menu__btn[aria-expanded="true"] { background: var(--wall); color: var(--ink); }
+.os-menu__list {
+  position: absolute; top: 100%; left: 0;
+  min-width: 220px; width: max-content; max-width: calc(100vw - 16px);   /* as wide as its longest item */
+  margin: 0; padding: 4px;
+  background: var(--win); color: var(--ink);
+  border: 2px solid var(--ink); box-shadow: var(--shadow-sm);
+  display: flex; flex-direction: column;
+}
+.os-menu__item {
+  background: none; border: 0; text-align: left; cursor: pointer;
+  padding: 7px 10px; font: 500 .8rem var(--font-mono);
+}
+.os-menu__item:hover, .os-menu__item:focus-visible { background: var(--bar); color: #fff; outline: none; }
+/* a menu item that is a real page is a real link; the arrow says it leaves the desktop */
+a.os-menu__item { display: block; color: inherit; text-decoration: none; }
+a.os-menu__item::after { content: " \2197\FE0E"; }
+.os-clock { margin-left: auto; white-space: nowrap; padding-left: 8px; }
+.os-clock span { font-family: var(--font-cjk); }
+/* language switch: shows the language you would switch TO (中文 in English mode, EN in Chinese mode) */
+.os-lang {
+  flex: none; margin-left: 8px; cursor: pointer; white-space: nowrap;
+  background: var(--wall); color: var(--ink);
+  border: 2px solid var(--wall); padding: 2px 8px; min-width: 44px;
+  font: 700 .78rem/1.3 var(--font-mono);
+}
+.os-lang[lang="zh-Hant"] { font-family: var(--font-cjk); }
+.os-lang:hover { background: var(--win); border-color: var(--win); }
+
+/* ---------- desktop ---------- */
+.os-desktop { flex: 1; position: relative; overflow: hidden; min-height: 0; }
+.os-icons {
+  position: absolute; top: 18px; left: 14px; z-index: 1;
+  height: calc(100% - 36px);
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(auto-fill, 86px);
+  grid-auto-columns: 96px;
+  gap: 4px 2px;
+  margin: 0; padding: 0;
+}
+.os-icon {
+  background: none; border: 0; padding: 4px 2px; cursor: pointer;
+  display: flex; flex-direction: column; align-items: center; gap: 6px;
+  text-align: center; color: var(--ink);
+  font: 500 .72rem/1.2 var(--font-mono);
+  min-width: 0; border-radius: 8px;
+}
+.os-icon__tile {
+  width: 50px; height: 50px; flex: none;
+  display: grid; place-items: center;
+  font: 700 1.55rem/1 var(--font-cjk);
+  background: var(--win);
+  border: 2px solid var(--ink); border-radius: 10px;
+  box-shadow: var(--shadow-sm);
+}
+.os-icon__tile--pink { background: var(--note); }
+.os-icon__tile--blue { background: var(--blue); }
+.os-icon__tile--yellow { background: #ffe27a; }
+.os-icon__label { max-width: 100%; overflow-wrap: break-word; padding: 0 3px; border-radius: 3px; }
+.os-icon:hover .os-icon__tile, .os-icon:focus-visible .os-icon__tile { transform: translate(-2px, -3px); box-shadow: 5px 6px 0 var(--ink); }
+.os-icon:hover .os-icon__label, .os-icon:focus-visible .os-icon__label { background: var(--ink); color: var(--win); }
+.os-icon:active .os-icon__tile { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+.os-icon.is-open .os-icon__label { box-shadow: 0 2px 0 var(--ink); }
+/* An icon can be a real link: an app that also has a plain page (app.page), or a shortcut to a page that is
+   not an app (the CV, the price tools). Shortcuts leave the desktop, so their tile carries a small arrow. */
+a.os-icon { text-decoration: none; -webkit-tap-highlight-color: transparent; }
+.os-icon--link .os-icon__tile { position: relative; }
+.os-icon--link .os-icon__tile::after {
+  content: "\2197\FE0E";
+  position: absolute; left: -7px; bottom: -7px;
+  width: 20px; height: 20px;
+  display: grid; place-items: center;
+  background: var(--win); color: var(--ink);
+  border: 2px solid var(--ink); border-radius: 5px;
+  font: 700 .72rem/1 var(--font-mono);
+}
+
+.os-extras {
+  position: absolute; right: 26px; bottom: 26px; z-index: 1;
+  display: flex; flex-direction: column-reverse; align-items: flex-end; gap: 16px;
+  max-width: 220px;
+}
+.os-sticky {
+  display: block; width: 190px; text-align: left; cursor: pointer;
+  background: var(--note); color: var(--ink);
+  border: 2px solid var(--ink); box-shadow: 4px 4px 0 var(--ink);
+  padding: 12px; transform: rotate(-2deg);
+  font: 500 .85rem/1.45 var(--font-mono);
+}
+.os-sticky:hover, .os-sticky:focus-visible { transform: rotate(1deg) translate(-2px, -3px); box-shadow: 7px 8px 0 var(--ink); }
+.os-sticky:active { transform: rotate(0) translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+
+/* ---------- windows ---------- */
+.os-windows { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+.os-win {
+  position: absolute; pointer-events: auto;
+  display: flex; flex-direction: column;
+  max-width: 100%; max-height: 100%;
+  background: var(--win); color: var(--ink);
+  border: 2px solid var(--ink); box-shadow: var(--shadow);
+  outline: none;
+}
+.os-win.is-active { box-shadow: 8px 8px 0 var(--ink); }
+.os-win:not(.is-active) .os-win__bar { background: #5a63b8; }
+.os-win--max { left: 0 !important; top: 0 !important; width: 100% !important; height: 100% !important; max-height: 100% !important; box-shadow: none; }
+.os-win__bar {
+  flex: none;
+  display: flex; align-items: center; gap: 8px;
+  background: var(--bar); color: #fff;
+  padding: 4px 6px 4px 10px;
+  cursor: grab; user-select: none; -webkit-user-select: none; touch-action: none;
+}
+.os-win.is-dragging .os-win__bar { cursor: grabbing; }
+.os-win__glyph { font: 700 .95rem/1 var(--font-cjk); }
+.os-win__title {
+  flex: 1; min-width: 0; margin: 0;
+  font: 700 .95rem/1.4 var(--font-pixel);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.os-win__ctl {
+  flex: none; width: 24px; height: 24px; padding: 0;
+  display: grid; place-items: center;
+  background: var(--win); color: var(--ink);
+  border: 2px solid var(--ink); cursor: pointer;
+  font: 700 .85rem/1 var(--font-mono);
+}
+.os-win__ctl:hover { background: var(--wall); transform: translate(-1px, -1px); box-shadow: 2px 2px 0 var(--ink); }
+.os-win__close:hover { background: var(--note); }
+.os-win__ctl:active { transform: translate(1px, 1px); box-shadow: none; }
+.os-win__body {
+  flex: 1; min-height: 0; overflow: auto;
+  padding: 14px;
+  display: flex; flex-direction: column; gap: 10px;
+  font-size: .92rem;
+  overflow-wrap: anywhere;
+}
+.os-win__body > * { flex: none; }
+
+/* ---------- taskbar ---------- */
+.os-taskbar {
+  flex: none; z-index: 9400;
+  display: flex; gap: 6px; align-items: center;
+  padding: 5px 10px;
+  background: var(--ink); color: var(--win);
+  overflow-x: auto;
+  font: 500 .75rem var(--font-mono);
+}
+.os-task {
+  flex: none; cursor: pointer; white-space: nowrap;
+  background: var(--win); color: var(--ink);
+  border: 2px solid var(--win); padding: 3px 9px;
+  font: 500 .75rem var(--font-mono);
+}
+.os-task span { font-family: var(--font-cjk); }
+.os-task .os-task__glyph { font-weight: 700; margin-right: 5px; }
+.os-task:hover { background: var(--wall); transform: translateY(-2px); }
+.os-task.is-active { background: var(--wall); border-color: var(--wall); font-weight: 600; }
+
+/* ---------- hover peek ---------- */
+.os-peek {
+  position: fixed; z-index: 9000; left: 0; top: 0;
+  width: 240px; max-width: calc(100vw - 16px);
+  pointer-events: none;
+  background: var(--win); color: var(--ink);
+  border: 2px solid var(--ink); box-shadow: 5px 5px 0 var(--ink);
+  opacity: 0; visibility: hidden;
+}
+.os-peek.is-on { opacity: 1; visibility: visible; }
+.os-peek__bar {
+  background: var(--ink); color: var(--win);
+  padding: 3px 8px;
+  font: 700 .8rem var(--font-pixel);
+  display: flex; gap: 6px; align-items: center;
+}
+.os-peek__bar span { font-family: var(--font-cjk); }
+.os-peek__bar b { font-weight: inherit; min-width: 0; }
+.os-win__title span { font-family: var(--font-cjk); }
+.os-peek__body {
+  padding: 10px; font-size: .82rem; line-height: 1.4;
+  max-height: 220px; overflow: hidden; overflow-wrap: anywhere;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.os-peek__hint { padding: 0 10px 8px; font: 500 .66rem var(--font-mono); opacity: .65; }
+
+/* ---------- toast ---------- */
+.os-toasts {
+  position: fixed; z-index: 9800; left: 50%; bottom: 52px;
+  transform: translateX(-50%);
+  width: max-content; max-width: calc(100vw - 24px);
+  display: flex; flex-direction: column; gap: 8px; align-items: center;
+  pointer-events: none;
+}
+.os-toast {
+  background: var(--ink); color: var(--win);
+  border: 2px solid var(--win); box-shadow: 4px 4px 0 rgba(20, 24, 58, .35);
+  padding: 8px 14px; max-width: 100%;
+  font: 500 .82rem/1.4 var(--font-mono);
+}
+
+/* ---------- the plain-text page (.os-static) ----------
+   index.html carries the whole page as ordinary HTML: who Sufal is, every page, every app. That is what a
+   visitor (or a crawler) gets when JavaScript is off or the desktop fails to start. A one-line script in the
+   <head> puts the class "os-js" on <html> before first paint; with it the block is put away and only its
+   <h1> stays, for screen readers. The same text is what readme.txt shows (apps/readme.js). */
+.os-static {
+  position: relative; z-index: 3;
+  margin: 22px auto; width: calc(100% - 32px); max-width: 660px;
+  background: var(--win); border: 2px solid var(--ink); box-shadow: var(--shadow);
+}
+.os-static__bar {
+  display: flex; align-items: center; gap: 8px;
+  background: var(--bar); color: #fff; padding: 4px 10px;
+  font: 700 .95rem/1.4 var(--font-pixel);
+}
+.os-static__bar span { font-family: var(--font-cjk); }
+.os-static__body { padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 14px; }
+.os-static h1 { font: 700 1.5rem/1.2 var(--font-pixel); margin: 0; }
+.os-static__off { margin: 0; padding: 8px 10px; border: 2px dashed var(--ink); background: #fff; font: 500 .82rem/1.45 var(--font-mono); }
+.os-static__off a { color: var(--bar); font-weight: 700; text-underline-offset: 2px; }
+html:not(.os-js) .os-icons, html:not(.os-js) .os-extras, html:not(.os-js) .os-windows, html:not(.os-js) .os-clock { display: none; }
+@media (min-width: 761px) { html:not(.os-js) .os-desktop { overflow: auto; } }
+.os-js .os-static { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; box-shadow: none; }
+.os-js .os-static__bar, .os-js .os-static__body > :not(h1) { display: none; }
+
+/* readme text: used by the plain-text page above and by the readme.txt window */
+.os-readme { display: flex; flex-direction: column; gap: 10px; font-size: .95rem; line-height: 1.5; min-width: 0; }
+.os-readme[lang="zh-Hant"] { font-family: "DM Sans", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Heiti TC", system-ui, sans-serif; }
+.os-readme p, .os-readme ul, .os-readme dl { margin: 0; }
+.os-readme__h { font: 700 1.1rem/1.25 var(--font-pixel); margin: 6px 0 0; padding-top: 12px; border-top: 2px dashed rgba(20, 24, 58, .3); }
+.os-readme__q { font: 700 .95rem/1.35 var(--font-body); margin: 4px 0 -6px; }
+.os-readme ul { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 7px; }
+.os-readme li { min-width: 0; }
+.os-readme a { color: var(--bar); font-weight: 700; text-underline-offset: 2px; }
+.os-readme a:hover { background: var(--bar); color: #fff; text-decoration: none; }
+.os-readme code { font: 500 .82em var(--font-mono); background: #fff; border: 1px solid rgba(20, 24, 58, .35); padding: 0 4px; overflow-wrap: anywhere; }
+.os-readme__name { font: 600 .82rem var(--font-mono); margin-right: 4px; }
+button.os-readme__name { vertical-align: baseline; }
+.os-readme__facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 3px 10px; align-items: baseline; font-size: .9rem; line-height: 1.35; }
+.os-readme__facts dt { white-space: nowrap; font: 600 .66rem var(--font-mono); text-transform: uppercase; letter-spacing: .06em; opacity: .7; }
+.os-readme__facts dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.os-readme__end { border-top: 2px dashed rgba(20, 24, 58, .3); padding-top: 10px; }
+/* the plain-text page shows English, then the same in Chinese: a solid line between the two */
+.os-static .os-readme + .os-readme { border-top: 2px solid var(--ink); padding-top: 16px; margin-top: 6px; }
+
+/* one item inside a window that a link, find.exe or the terminal pointed at (os.reveal) */
+[data-key] { scroll-margin-top: calc(var(--menu-h) + 12px); }
+[data-key].is-found { outline: 3px solid var(--bar); outline-offset: 3px; box-shadow: 6px 6px 0 var(--bar); }
+
+/* ====================================================================
+   Shared classes for apps (documented in docs/ARCHITECTURE.md)
+   ==================================================================== */
+.os-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  font: 700 .88rem/1.2 var(--font-mono);
+  color: var(--ink); background: #fff;
+  border: 2px solid var(--ink); box-shadow: 2px 2px 0 var(--ink);
+  padding: 8px 12px; cursor: pointer; text-decoration: none; text-align: center;
+  border-radius: 0;
+}
+.os-btn:hover { transform: translate(-1px, -2px); box-shadow: 4px 5px 0 var(--ink); }
+.os-btn:active { transform: translate(2px, 2px); box-shadow: 0 0 0 var(--ink); }
+.os-btn--primary { background: var(--wall); }
+.os-btn--small { font-weight: 500; font-size: .78rem; padding: 4px 8px; }
+.os-btn[disabled], .os-btn[aria-disabled="true"], .os-btn.is-disabled {
+  cursor: not-allowed; color: rgba(20, 24, 58, .75);
+  background: repeating-linear-gradient(135deg, #f1eedf 0 6px, #e6e2cf 6px 12px);
+  border-style: dashed; box-shadow: none; transform: none;
+}
+.os-input {
+  width: 100%; min-width: 0;
+  font: 500 1rem var(--font-mono);
+  padding: 8px; background: #fff; color: var(--ink);
+  border: 2px solid var(--ink); border-radius: 0;
+}
+.os-input:focus-visible { outline: 3px solid var(--bar); outline-offset: 1px; box-shadow: 3px 3px 0 var(--ink); }
+.os-card {
+  background: #fff; border: 2px solid var(--ink); box-shadow: var(--shadow-sm);
+  padding: 12px; min-width: 0;
+}
+a.os-card, button.os-card { display: block; color: inherit; text-decoration: none; text-align: left; cursor: pointer; width: 100%; }
+a.os-card:hover, button.os-card:hover { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--ink); }
+.os-tag {
+  display: inline-block; white-space: nowrap;
+  font: 500 .68rem/1.4 var(--font-mono); letter-spacing: .06em; text-transform: uppercase;
+  padding: 1px 7px; border: 2px solid var(--ink); border-radius: 999px; background: var(--wall);
+}
+.os-tag--pink { background: var(--note); }
+.os-tag--blue { background: var(--blue); }
+.os-tag--soon { background: transparent; border-style: dashed; }
+.os-muted { color: rgba(20, 24, 58, .68); font-size: .85em; }
+.os-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.os-list > li { min-width: 0; }
+.os-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.os-row > .os-input { flex: 1; width: auto; }
+.os-screen {
+  background: var(--ink); color: var(--screen);
+  font: 600 1.1rem/1.4 var(--font-mono);
+  padding: 12px; min-height: 3.4em; overflow-wrap: anywhere;
+}
+.os-title { font: 700 1.25rem/1.2 var(--font-pixel); margin: 0; }
+.os-cjk { font-family: var(--font-cjk); }
+
+/* ---------- Chinese mode (<html lang="zh-Hant">, set by os.setLang) ----------
+   Same fonts for Latin letters and digits, then the system Traditional Chinese fonts for everything else. */
+html:lang(zh-Hant) {
+  --font-pixel: "Pixelify Sans", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Heiti TC", ui-monospace, monospace;
+  --font-body: "DM Sans", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Heiti TC", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Heiti TC", ui-monospace, monospace;
+}
+html:lang(zh-Hant) .os-tag { letter-spacing: .02em; }
+
+/* ---------- motion (only when the visitor is fine with it) ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .os-icon__tile, .os-sticky, .os-btn, .os-card, .os-win__ctl, .os-task { transition: transform .12s ease, box-shadow .12s ease, background-color .12s ease; }
+  .os-win { transition: box-shadow .12s ease; }
+  .os-win.is-new { animation: os-pop .16s ease-out; }
+  .os-peek { transition: opacity .12s ease, transform .12s ease; transform: translateY(4px); }
+  .os-peek.is-on { transform: none; }
+  .os-toast { animation: os-pop .16s ease-out; }
+  @keyframes os-pop { from { transform: scale(.94) translateY(6px); opacity: 0; } to { transform: none; opacity: 1; } }
+}
+
+/* ---------- phones: sheets, no dragging, 4-column icons ---------- */
+@media (max-width: 760px) {
+  html, body { height: auto; }
+  body { overflow: visible; overflow-x: hidden; min-height: 100vh; display: block; }
+  .os-menubar { position: sticky; top: 0; padding: 0 6px; font-size: .75rem; }
+  .os-logo { margin-right: 2px; font-size: .92rem; }
+  .os-menu__btn { padding: 8px 5px; }
+  .os-clock { padding-left: 4px; }
+  .os-lang { margin-left: 6px; padding: 5px 8px; }
+  .os-desktop { overflow: visible; padding: 14px 12px 28px; display: flex; flex-direction: column; gap: 16px; }
+  .os-icons {
+    position: static; height: auto;
+    grid-auto-flow: row; grid-template-rows: none; grid-auto-columns: auto;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px 4px;
+  }
+  .os-icon { font-size: .66rem; padding: 4px 0; }
+  .os-icon__label { padding: 0 1px; }
+  .os-extras { position: static; max-width: none; flex-direction: column; align-items: flex-start; padding-left: 4px; }
+  .os-windows { position: static; pointer-events: auto; display: flex; flex-direction: column; gap: 16px; }
+  .os-win, .os-win--max {
+    position: static !important; width: 100% !important; height: auto !important;
+    max-height: none !important; box-shadow: 4px 4px 0 var(--ink);
+    scroll-margin-top: calc(var(--menu-h) + 10px);
+  }
+  .os-win.is-active { box-shadow: 4px 4px 0 var(--ink); }
+  .os-win__bar { cursor: default; touch-action: auto; padding: 6px 6px 6px 10px; }
+  .os-win__max { display: none; }
+  .os-win__ctl { width: 40px; height: 40px; }
+  /* bigger tap targets */
+  .os-btn--small { padding: 9px 12px; }
+  .os-menu__item { padding: 11px 10px; }
+  .os-win__body { overflow: visible; }
+  .os-taskbar { display: none; }
+  .os-toasts { bottom: 16px; }
+  .os-icon--link .os-icon__tile::after { left: -6px; bottom: -6px; width: 18px; height: 18px; }
+  .os-static { margin: 0; width: 100%; max-width: none; box-shadow: 4px 4px 0 var(--ink); }
+  .os-static__body { padding: 14px 14px 18px; }
+}
+/* narrow phones: the menu bar has to fit the logo, four menus, the time and the language switch on one line */
+@media (max-width: 430px) { .os-clock__place { display: none; } }
+@media (max-width: 350px) { .os-clock { display: none; } .os-lang { margin-left: auto; } }

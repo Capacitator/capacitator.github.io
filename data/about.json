@@ -1,0 +1,33 @@
+{
+  "_readme": "Edit me. Everything the about.txt window says comes from here. Unknown things stay as the string PLACEHOLDER and the window shows a polite 'coming soon' instead. photo: a path inside site/ (for example img/sufal.jpg) or an https URL. Every text field can have a Chinese twin with _zh on the end (oneLiner_zh, bio_zh, label_zh, value_zh ...): it is shown when the site is in Chinese, and the English one is used when the twin is missing. Change both when you change one.",
+  "name": "Sufal",
+  "oneLiner": "Indian, 28, in Taichung. Organising freak with an unorganised life.",
+  "oneLiner_zh": "印度人，28 歲，住台中。整理控，人生卻亂七八糟。",
+  "photo": "img/sufal.jpg",
+  "photoFace": "img/sufal-face.jpg",
+  "photoAlt": "Sufal at Deck of Brews, smiling, in a striped shirt",
+  "facts": [
+    { "label": "from", "value": "India", "label_zh": "來自", "value_zh": "印度" },
+    { "label": "age", "value": "28", "label_zh": "年齡", "value_zh": "28 歲" },
+    { "label": "base", "value": "Taichung, Taiwan (since mid-2025)", "label_zh": "據點", "value_zh": "台灣台中（2025 年中至今）" },
+    { "label": "studying", "value": "Master's at NCUT 勤益科技大學", "label_zh": "就讀", "value_zh": "勤益科技大學（NCUT）碩士班" },
+    { "label": "speaks", "value": "English, Hindi", "label_zh": "會說", "value_zh": "英文、印地語" },
+    { "label": "learning", "value": "Taiwan Mandarin, around A2", "label_zh": "正在學", "value_zh": "中文（台灣用法），大約 A2" }
+  ],
+  "bio": [
+    "Hi, I'm Sufal. Indian, 28, and since mid-2025 I live in Taichung, Taiwan, where I'm finishing a master's at NCUT (勤益科技大學).",
+    "I speak English and Hindi. I'm also learning Taiwan Mandarin and I'm at about A2, which is enough to start a conversation and not enough to survive the reply.",
+    "I'm a good talker. Genuinely. What I want now is to talk less into the air and more into things that stay: writing, videos, and eventually a passport with no empty pages.",
+    "Full disclosure: I'm an organising freak with an unorganised life. I start too many things. This website is the trap I built for myself so that I actually finish them, in public, where you can watch."
+  ],
+  "bio_zh": [
+    "嗨，我是 Sufal。印度人，28 歲，2025 年中開始住在台灣台中，目前在勤益科技大學（NCUT）把碩士念完。",
+    "我會說英文和印地語，也在學中文，目前大約 A2：夠我開口搭話，但不夠我聽懂對方回什麼。",
+    "我很會講話，真的。現在我想少對著空氣講，多留下一些東西：寫文章、拍影片，最後把護照蓋到一頁都不剩。",
+    "老實說：我是個整理控，人生卻亂七八糟，什麼都想開始做。這個網站是我替自己設的陷阱，逼我把事情做完，而且是公開地做，你可以在旁邊看。"
+  ],
+  "wants": ["write more", "make videos", "travel the world", "finish what I start"],
+  "wants_zh": ["多寫一點", "拍影片", "環遊世界", "有始有終"],
+  "signoff": "If something here is missing, it is not a bug. It is on the list.",
+  "signoff_zh": "如果這裡少了什麼，那不是 bug，是待辦事項。"
+}

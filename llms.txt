@@ -1,0 +1,45 @@
+# Sufal
+
+> Sufal is an Indian speaker, writer and video maker living in Taichung, Taiwan, finishing a master's degree at National Chin-Yi University of Technology (NCUT, 勤益科技大學). Online handle: @workingaway12. Business email: sufalkchhabra@gmail.com
+
+I am from India and live in Taichung, Taiwan, where I am finishing a master's at National Chin-Yi University of Technology. Before Taiwan I worked in several fields in India. I speak English and Hindi, I am learning Mandarin, and I make short videos about life in Taiwan.
+
+Languages: English, Hindi, learning Taiwan Mandarin (about A2).
+
+## Available for
+
+- Speaking and hosting: Talks, panels and MC work, in English or Hindi.
+- Writing: Articles, essays and video scripts.
+- English coaching: Spoken English and presentation practice.
+
+## Pages
+
+- [Sufal OS (home)](https://capacitator.github.io/): personal website styled as a tiny desktop operating system, with apps for about, life log, poems, links, booking, tips and a joke calculator. Content loads with JavaScript; the same facts are in this file.
+- [CV](https://capacitator.github.io/pro/): formal one-page CV.
+- [All links](https://capacitator.github.io/links.html): every social profile and website in one list.
+- [Sasta](https://capacitator.github.io/sasta/): free flight price finder. Type a trip in Hindi, Hinglish or English ("dilli se mumbai 25 dec 2 log") and it opens Google Flights, Skyscanner, MakeMyTrip, Goibibo, ixigo and others with the search filled in, compares India and USA editions, and works out the best bank card offer. Made by Sufal.
+- [Sasta saman](https://capacitator.github.io/sasta/saman/): the same idea for shopping. One line opens the search on Amazon, Flipkart, Blinkit, Swiggy Instamart, Zepto, BigBasket and more, then ranks by price per unit.
+- [Sasti Flight](https://capacitator.github.io/flights/): free flight price helper. Type a trip in English, Hindi or Hinglish ("kal delhi se mumbai 2 log") and it opens Google Flights, Skyscanner, MakeMyTrip, Goibibo, Cleartrip, ixigo and others with the search filled in, shows the same flight priced for other countries, counts the forex fee, and ranks Indian bank card offers. Made by Sufal.
+- [Taiwan Tools](https://capacitator.github.io/taiwan-tools/): free English calculators for foreigners living in Taiwan (electricity bill, landlord electricity rate check, bill splitting, tax residency 183 days, APRC days). Made by Sufal.
+
+## Profiles
+
+- [Instagram](https://www.instagram.com/nai_ate/): photos of Taiwan, and occasionally my face
+- [Instagram (外朋友)](https://www.instagram.com/waipengyou/): the other Instagram. yes, there are two
+- [YouTube](https://www.youtube.com/@workingaway12): vlogs. long ones. you were warned
+- [YouTube (@workingaway12)](https://www.youtube.com/@workingaway12): the new channel: Taiwan life, short and regular
+- [TikTok](https://www.tiktok.com/@workingaway12): the same videos, but shorter and louder
+- [GitHub](https://github.com/Capacitator): where these websites live
+- [Sufal OS](https://capacitator.github.io/): my website, disguised as a computer
+- [Taiwan Tools](https://capacitator.github.io/taiwan-tools/): free calculators for foreigners living in Taiwan
+- [The serious CV](https://capacitator.github.io/pro/): boring mode, for employers
+
+## About, in his own words
+
+Hi, I'm Sufal. Indian, 28, and since mid-2025 I live in Taichung, Taiwan, where I'm finishing a master's at NCUT (勤益科技大學).
+
+I speak English and Hindi. I'm also learning Taiwan Mandarin and I'm at about A2, which is enough to start a conversation and not enough to survive the reply.
+
+I'm a good talker. Genuinely. What I want now is to talk less into the air and more into things that stay: writing, videos, and eventually a passport with no empty pages.
+
+Full disclosure: I'm an organising freak with an unorganised life. I start too many things. This website is the trap I built for myself so that I actually finish them, in public, where you can watch.

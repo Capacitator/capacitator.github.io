@@ -1,0 +1,348 @@
+<!doctype html>
+<!--
+  Sasti Flight. Copyright (c) 2026 Sufal Chhabra. All rights reserved. See LICENSE.txt in this folder.
+  A plain HTML, CSS and JavaScript page: no build step, no server, no language model.
+  Same look as the Sufal OS desktop (colours and fonts from ../css/os.css, layout from ../links.html).
+  How it works, where the offers come from and how to keep them fresh: docs/FLIGHTS.md in the repo.
+
+  The blocks between "gen:" comments are written by tools/build_flights_pages.py from data/offers.json,
+  data/runs.json and data/fx-rate.json. Re-run it after changing the data or the Questions / How it works text:
+      python3 tools/build_flights_pages.py
+-->
+<html lang="en">
+<head>
+<!-- Google tag (Analytics, property "capacitator.github.io" in sufalncut@gmail.com) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PSPFVVN2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Is a flight cheaper from another country? | Sasti Flight</title>
+<meta name="description" content="Sometimes. Type a trip once: Sasti Flight opens it on the India, US and other country versions of each flight site, adds the forex fee and ranks card offers.">
+<!-- SEO + AI: share cards, structured data (schema.org), llms.txt. See docs/SEO.md -->
+<link rel="canonical" href="https://capacitator.github.io/flights/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sufal">
+<meta property="og:title" content="Sasti Flight: is the same flight cheaper from another country?">
+<meta property="og:description" content="Type a trip once. Open it on the India, US and other country versions of each flight site, add your card's forex fee, and rank Indian bank card offers.">
+<meta property="og:url" content="https://capacitator.github.io/flights/">
+<meta property="og:image" content="https://capacitator.github.io/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_IN">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sasti Flight: is the same flight cheaper from another country?">
+<meta name="twitter:description" content="Type a trip once. Open it on the India, US and other country versions of each flight site, add your card's forex fee, and rank Indian bank card offers.">
+<meta name="twitter:image" content="https://capacitator.github.io/img/og.jpg">
+<meta name="author" content="Sufal Chhabra">
+<meta name="copyright" content="Copyright 2026 Sufal Chhabra">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">
+<link rel="icon" href="/img/sufal-face.jpg">
+<!-- gen:jsonld (written by tools/build_flights_pages.py from the visible text of this page: do not edit by hand) -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://capacitator.github.io/flights/#app","name":"Sasti Flight","url":"https://capacitator.github.io/flights/","applicationCategory":"TravelApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"inLanguage":["en","hi"],"description":"Sometimes. Type a trip once: Sasti Flight opens it on the India, US and other country versions of each flight site, adds the forex fee and ranks card offers.","featureList":["Reads a trip typed in English, Hindi or Hinglish","Opens the search ready-filled on Google Flights, Skyscanner, Kayak, Trip.com, MakeMyTrip, Goibibo, Cleartrip, ixigo and EaseMyTrip","Opens the same search on other countries' versions of Google Flights, Skyscanner, Kayak and Trip.com","Adds an Indian card's forex markup and 18% GST on the markup to foreign-currency prices","Ranks Indian bank card offers on flights for the cards you hold","Ranks the prices you type in, in rupees","Shareable link to any search: /flights/?q=...","Does not fetch or display live fares"],"dateModified":"2026-12-12","datePublished":"2026-12-10","author":{"@type":"Person","@id":"https://capacitator.github.io/#sufal","name":"Sufal Chhabra","url":"https://capacitator.github.io/"},"copyrightHolder":{"@id":"https://capacitator.github.io/#sufal"},"copyrightYear":2026,"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://capacitator.github.io/flights/?q={trip}"},"query-input":"required name=trip"}},{"@type":"WebPage","@id":"https://capacitator.github.io/flights/","url":"https://capacitator.github.io/flights/","name":"Is a flight cheaper from another country? | Sasti Flight","description":"Sometimes. Type a trip once: Sasti Flight opens it on the India, US and other country versions of each flight site, adds the forex fee and ranks card offers.","inLanguage":"en","isPartOf":{"@type":"WebSite","@id":"https://capacitator.github.io/#site","name":"Sufal OS","url":"https://capacitator.github.io/"},"datePublished":"2026-12-10","dateModified":"2026-12-12","author":{"@type":"Person","@id":"https://capacitator.github.io/#sufal","name":"Sufal Chhabra","url":"https://capacitator.github.io/"},"breadcrumb":{"@id":"https://capacitator.github.io/flights/#crumbs"},"mainEntity":{"@id":"https://capacitator.github.io/flights/#app"},"hasPart":[{"@type":"WebPage","@id":"https://capacitator.github.io/flights/card-offers/","url":"https://capacitator.github.io/flights/card-offers/","name":"Flight card offers in India, by seller and bank"},{"@type":"WebPage","@id":"https://capacitator.github.io/flights/forex-markup/","url":"https://capacitator.github.io/flights/forex-markup/","name":"Forex markup on Indian cards, lowest first"}]},{"@type":"BreadcrumbList","@id":"https://capacitator.github.io/flights/#crumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Sufal OS","item":"https://capacitator.github.io/"},{"@type":"ListItem","position":2,"name":"Sasti Flight","item":"https://capacitator.github.io/flights/"}]},{"@type":"HowTo","@id":"https://capacitator.github.io/flights/#howto","name":"How to check whether a flight is cheaper from another country, after the forex fee and card offers","description":"Six steps with Sasti Flight, a free page that opens the flight sites for you and does the sums. It does not fetch fares itself.","inLanguage":"en","step":[{"@type":"HowToStep","position":1,"name":"Type the trip in one line","text":"Type the trip in one line. English, Hindi or Hinglish, the way you would text it: “kal delhi se mumbai 2 log” or “Bangalore to Taipei 15 Jan, return 22 Jan, 2 adults”. The page reads the cities, dates, people and cabin in your browser. No language model is involved.","url":"https://capacitator.github.io/flights/#how"},{"@type":"HowToStep","position":2,"name":"Check what it understood","text":"Check what it understood. The green box shows from, to, the dates and the people. If something is off, fix it in the form under it.","url":"https://capacitator.github.io/flights/#how"},{"@type":"HowToStep","position":3,"name":"Open the search on each site","text":"Open the search on each site. Step 1 has a button for MakeMyTrip, Goibibo, Cleartrip, ixigo and EaseMyTrip, which sell in rupees, and for Google Flights, Skyscanner, Kayak and Trip.com, which compare many sellers. Each opens that site's own results for your trip.","url":"https://capacitator.github.io/flights/#how"},{"@type":"HowToStep","position":4,"name":"Open the same flight priced for other countries","text":"Open the same flight priced for other countries. Step 2 is a table of links that ask Google Flights, Skyscanner, Kayak and Trip.com for the India version, the US version and the versions for both ends of your route. You can add any other country.","url":"https://capacitator.github.io/flights/#how"},{"@type":"HowToStep","position":5,"name":"Type in the prices you see","text":"Type in the prices you see. One per line under “Add or change the prices”, written as site | country | currency | price | note.","url":"https://capacitator.github.io/flights/#how"},{"@type":"HowToStep","position":6,"name":"Read the answer","text":"Read the answer. Every price is turned into rupees, your card's forex fee is added to the foreign-currency ones, the best offer on the cards you ticked is taken off the rupee ones, and the list is ranked cheapest first.","url":"https://capacitator.github.io/flights/#how"}]},{"@type":"FAQPage","@id":"https://capacitator.github.io/flights/#faq","mainEntity":[{"@type":"Question","name":"Is a flight cheaper if I book it from another country's site?","acceptedAnswer":{"@type":"Answer","text":"Sometimes. The same flight can be listed at a different price for buyers in India, the US or the country you are flying to. A foreign-currency price paid with an Indian card also carries the card's forex markup, plus GST on that markup, so it has to be lower by more than that fee to be worth it. Step 2 opens each country's version of the search, and the answer box adds the fee and ranks everything in rupees. The worked example on this page shows how it came out on real fares."}},{"@type":"Question","name":"Which credit card gives a discount on flight booking in India?","acceptedAnswer":{"@type":"Answer","text":"It depends on the booking site, the bank, whether the flight is domestic or international, the day of the week and the size of the booking, and it changes every month. The flight card offers page lists every offer in the data by seller and bank, each with the date it was checked and a link to the seller's own page. In the tool, tick your cards in step 3 and it ranks the offers you can actually use."}},{"@type":"Question","name":"Does Sasti Flight show live flight prices?","acceptedAnswer":{"@type":"Answer","text":"No. It does not fetch or copy fares from any site. Each button opens that site's own results page for your trip, so the price you see there is the live one. You type the prices in and this page ranks them."}},{"@type":"Question","name":"What is forex markup, and how much does it add to a foreign-currency fare?","acceptedAnswer":{"@type":"Answer","text":"Forex markup is the percentage an Indian card adds when you pay in another currency. GST of 18% is charged on the markup. This page works out the rupee cost as the converted amount, plus the markup, plus GST on the markup. The forex markup list shows each card's markup with its source."}},{"@type":"Question","name":"Can it change my VPN or hide my device?","acceptedAnswer":{"@type":"Answer","text":"No web page can do that, and one that claims to is lying to you. What it does instead: it asks Google Flights, Skyscanner, Kayak and Trip.com for another country's storefront directly, which is the part of the VPN trick that works. A few airlines price by your internet address on their own site. For those you need your own VPN, and you should read the airline's terms first."}},{"@type":"Question","name":"Does a private window make flights cheaper?","acceptedAnswer":{"@type":"Answer","text":"Mostly not. Fares move because seats sell, not because a site remembers you. A private window does help in one case: it drops a seller's stored coupon or currency setting so you see the default price."}},{"@type":"Question","name":"What is a hidden-city fare?","acceptedAnswer":{"@type":"Answer","text":"A ticket from A to C that stops at B can cost less than a ticket from A to B. You get off at B. Skiplagged finds these. Airlines dislike it: you cannot check a bag, the return half gets cancelled if you skip a leg, and they can close your frequent-flyer account. Know that before you try it."}},{"@type":"Question","name":"How fresh are the card offers?","acceptedAnswer":{"@type":"Answer","text":"Each offer shows the date it was last checked and links to the seller's own page. They are typed in by hand, so treat them as a pointer and confirm on the seller's page before you pay. An offer drops out of the tool once its end date has passed, and the tool warns you when the newest check is more than three weeks old."}},{"@type":"Question","name":"Can I link straight to a search or share a result?","acceptedAnswer":{"@type":"Answer","text":"Yes. Put the trip after ?q= in the address, for example /flights/?q=delhi+to+mumbai+25+dec+2+adults, or press “Copy link to this result” once a trip is showing. The full format is under Link straight to a result."}},{"@type":"Question","name":"Who made this, and does it earn money from my booking?","acceptedAnswer":{"@type":"Answer","text":"Sufal, an Indian living in Taiwan. It is free and there is no account. There are no ads and no affiliate links. Nothing here is paid for by a bank or a booking site."}}]}]}</script>
+<!-- /gen:jsonld -->
+<!-- /SEO -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&family=Pixelify+Sans:wght@500;700&display=swap">
+<link rel="stylesheet" href="flights.css">
+</head>
+<body>
+<main class="win">
+  <div class="bar"><span>sasti-flight.exe</span><a href="/">Sufal OS</a></div>
+  <div class="in">
+
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Sufal OS</a> <span aria-hidden="true">/</span> <span aria-current="page">Sasti Flight</span></nav>
+    <h1>Sasti Flight <span>The same flight on other countries' sites, the forex fee, and your best card offer</span></h1>
+    <p class="lead">A free helper for anyone paying for flights with an Indian card. Type the trip in English, Hindi or Hinglish. It opens that search on each flight site and on other countries' versions of them, adds your card's forex fee to foreign prices, and ranks bank card offers for the cards you hold. It does not fetch fares: you read the prices on the sites, type them in, and it does the sums.</p>
+
+    <form id="ask" class="ask" autocomplete="off" role="search">
+      <label for="q">Where, when, how many people?</label>
+      <div class="ask__row">
+        <input id="q" name="q" type="text" inputmode="text" enterkeyhint="search" spellcheck="false" autocapitalize="off" placeholder="kal delhi se mumbai 2 log">
+        <button class="btn btn--go" type="submit">Find</button>
+      </div>
+      <div class="chips" id="examples" aria-label="Examples"></div>
+    </form>
+    <noscript><p class="warn">The search box needs JavaScript, which is switched off here. Everything under it still reads fine: how it works, a worked example from a trip priced by hand, the questions, and the two data pages (<a href="card-offers/">card offers</a>, <a href="forex-markup/">forex markup</a>).</p></noscript>
+
+    <div id="runs" class="runs" hidden><span>Trips already checked</span><div class="chips" id="runChips"></div></div>
+
+    <section id="got" class="got" hidden aria-live="polite">
+      <h2>What I understood</h2>
+      <div class="chips" id="gotChips"></div>
+      <p class="warn" id="gotWarn" hidden></p>
+      <div class="inline share" id="shareRow" hidden>
+        <button class="btn" type="button" id="copyLink">Copy link to this result</button>
+        <button class="btn" type="button" id="shareLink" hidden>Share</button>
+        <span class="small" id="copyMsg"></span>
+      </div>
+      <details id="fixBox">
+        <summary>Something wrong? Fix it here</summary>
+        <div class="fix">
+          <label>From <input id="fFrom" list="places" placeholder="Delhi (DEL)"></label>
+          <label>To <input id="fTo" list="places" placeholder="Mumbai (BOM)"></label>
+          <label>Going <input id="fDepart" type="date"></label>
+          <label>Coming back <input id="fRet" type="date"></label>
+          <label>Adults <select id="fAdults"></select></label>
+          <label>Children (2 to 11) <select id="fChildren"></select></label>
+          <label>Infants <select id="fInfants"></select></label>
+          <label>Cabin <select id="fCabin">
+            <option value="economy">Economy</option><option value="premium">Premium economy</option>
+            <option value="business">Business</option><option value="first">First</option></select></label>
+          <label>I usually fly from <input id="fHome" list="places" placeholder="saved in this browser"></label>
+        </div>
+        <datalist id="places"></datalist>
+      </details>
+    </section>
+
+    <div id="results" hidden>
+      <section id="verdictBox" class="answer">
+        <h2>The answer</h2>
+        <p class="note" id="answerEmpty">No prices for this trip yet. Open the sites in steps 1 and 2, then add what you see under "Add or change the prices" and it gets ranked here.</p>
+        <p id="verdict" class="verdict" aria-live="polite"></p>
+        <ul id="verdictPoints" class="tips points"></ul>
+        <div id="foundOut"></div>
+        <p class="warn" id="linkNote" hidden>These prices came with the link you opened. This page did not fetch or check them. Look each one up on its site before you pay.</p>
+        <div id="runNote" class="runnote" hidden></div>
+        <details id="foundBox">
+          <summary>Add or change the prices</summary>
+          <p class="note">One price per line. Everything is ranked in rupees: which country's version is cheapest, what the forex fee adds, and what your best card offer takes off. Format: <code>site | country | currency | price | note</code></p>
+          <textarea id="found" rows="6" spellcheck="false" aria-label="Prices you found, one per line" placeholder="Google Flights | Taiwan | TWD | 11250 | EVA Air nonstop&#10;Google Flights | India | INR | 31400 | EVA Air nonstop&#10;MakeMyTrip | India | INR | 30900 | Air India 1 stop"></textarea>
+          <div class="inline"><button class="btn" type="button" id="foundGo">Rank them</button><button class="btn" type="button" id="foundClear">Clear</button>
+            <label>I pay from an account in <select id="payCur"></select></label></div>
+        </details>
+      </section>
+
+      <section>
+        <h2>1. Open the search</h2>
+        <p class="note">Each button opens that site's own results for your trip. On a phone, the ones marked <b>app</b> open in the app if you have it installed. App prices are sometimes lower than the website, so look at both.</p>
+        <h3>Books in rupees (card offers apply here)</h3>
+        <div class="grid" id="sellers"></div>
+        <h3>Compares many sellers</h3>
+        <div class="grid" id="meta"></div>
+        <h3>Worth a look</h3>
+        <div class="grid" id="extra"></div>
+      </section>
+
+      <section>
+        <h2>2. Same flight, another country's price</h2>
+        <p class="note">Flight sites show different prices depending on which country they think the buyer is in. These links ask for each country's version directly, which is most of what a VPN would get you. Find one that looks cheaper, then add it to the answer at the top, which counts the forex fee for you.</p>
+        <div class="scroll"><table id="regions"></table></div>
+        <label class="inline">Add a country <select id="addRegion"></select></label>
+      </section>
+
+      <section>
+        <h2>3. Which card saves the most</h2>
+        <p class="note">Tick the cards you hold. The list stays in this browser and goes nowhere. Card names only: this page never asks for a card number. Every offer in the data is also on one page: <a href="card-offers/">flight card offers by seller and bank</a>.</p>
+        <details id="cardBox">
+          <summary id="cardSummary">My cards</summary>
+          <input id="cardFilter" type="search" placeholder="filter: hdfc, sbi, amex…" aria-label="Filter cards">
+          <div id="cardList" class="cards"></div>
+        </details>
+        <label class="inline">Cheapest fare you found, for the whole booking <span class="rupee">₹ <input id="fare" type="number" min="0" step="100" inputmode="numeric" placeholder="18500"></span></label>
+        <p class="warn" id="offersStale" hidden></p>
+        <div id="offersMine"></div>
+        <div id="offersOther"></div>
+        <div id="sellerExtras"></div>
+      </section>
+
+      <section>
+        <h2>4. Foreign price or rupee price?</h2>
+        <p class="note">An Indian card adds a forex markup when you pay in another currency, and 18% GST on that markup. So a dollar price has to beat the rupee price by more than that. The markup of each card in the data, lowest first: <a href="forex-markup/">forex markup list</a>.</p>
+        <div class="fx">
+          <label>Price you saw <input id="fxAmount" type="number" min="0" step="any" inputmode="decimal" placeholder="210"></label>
+          <label>Currency <select id="fxCur"></select></label>
+          <label>1 unit in ₹ <input id="fxRate" type="number" min="0" step="any" inputmode="decimal"></label>
+          <label>Paying with <select id="fxCard"></select></label>
+          <label>Card's forex markup % <input id="fxMarkup" type="number" min="0" max="10" step="0.01" value="3.5"></label>
+          <label>Rupee price for the same flight <input id="fxInr" type="number" min="0" step="1" inputmode="numeric" placeholder="18500"></label>
+        </div>
+        <p id="fxOut" class="verdict" aria-live="polite"></p>
+        <p class="small" id="fxSource"></p>
+      </section>
+
+    </div>
+
+    <section id="how">
+      <h2>How it works</h2>
+      <ol class="steps" id="howto">
+        <li><b>Type the trip in one line.</b> English, Hindi or Hinglish, the way you would text it: <q>kal delhi se mumbai 2 log</q> or <q>Bangalore to Taipei 15 Jan, return 22 Jan, 2 adults</q>. The page reads the cities, dates, people and cabin in your browser. No language model is involved.</li>
+        <li><b>Check what it understood.</b> The green box shows from, to, the dates and the people. If something is off, fix it in the form under it.</li>
+        <li><b>Open the search on each site.</b> Step 1 has a button for MakeMyTrip, Goibibo, Cleartrip, ixigo and EaseMyTrip, which sell in rupees, and for Google Flights, Skyscanner, Kayak and Trip.com, which compare many sellers. Each opens that site's own results for your trip.</li>
+        <li><b>Open the same flight priced for other countries.</b> Step 2 is a table of links that ask Google Flights, Skyscanner, Kayak and Trip.com for the India version, the US version and the versions for both ends of your route. You can add any other country.</li>
+        <li><b>Type in the prices you see.</b> One per line under <q>Add or change the prices</q>, written as <code>site | country | currency | price | note</code>.</li>
+        <li><b>Read the answer.</b> Every price is turned into rupees, your card's forex fee is added to the foreign-currency ones, the best offer on the cards you ticked is taken off the rupee ones, and the list is ranked cheapest first.</li>
+      </ol>
+    </section>
+
+<!-- gen:example (the worked example and the trips priced by hand, written by tools/build_flights_pages.py from data/runs.json, data/fx-rate.json and this page's own JavaScript: do not edit by hand) -->
+    <section id="example">
+      <h2>A worked example</h2>
+      <p class="note">A real trip, priced by hand on <b><time datetime="2026-12-10">10 Dec 2026</time></b>: <b>Taipei to Delhi, 15 Feb to 7 Mar 2027</b>. Everything below is this page's own output for it. Fares move every day, so read the prices as a record of that day, not as today's. <a href="?q=TPE+to+DEL+2027-02-15+return+2027-03-07+1+adult">Open this trip in the tool</a>.</p>
+      <h3>1. The line that was typed</h3>
+      <p><code>taipei to delhi 15 feb return 7 mar</code></p>
+      <h3>2. What it understood</h3>
+      <div class="got got--still"><div class="chips"><span class="chip chip--lang"><b>English</b></span><span class="chip">from <b>Taipei (TPE)</b></span><span class="chip">to <b>Delhi (DEL)</b></span><span class="chip">going <b>Mon, 15 Feb 2027</b></span><span class="chip">back <b>Sun, 7 Mar 2027</b></span><span class="chip"><b>1 adult</b></span></div></div>
+      <p class="small">Read as if on 10 Dec 2026. A date typed without a year means the next one to come.</p>
+      <h3>3. The links it built</h3>
+      <p class="note">One for each site, and one for each country's version of the sites that have them. These are the real addresses. Each opens that site's own results, in that country's currency.</p>
+      <div class="scroll"><table>
+        <thead><tr><th scope="col">Priced for</th><th scope="col">Google Flights</th><th scope="col">Skyscanner</th><th scope="col">Kayak</th><th scope="col">Trip.com</th></tr></thead>
+        <tbody>
+          <tr><td>India<div class="muted">in INR</div></td><td><a href="https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTVqBRIDVFBFcgUSA0RFTBoaEgoyMDI3LTAzLTA3agUSA0RFTHIFEgNUUEVCAQFIAZgBAQ&amp;hl=en&amp;gl=IN&amp;curr=INR" target="_blank" rel="nofollow noopener noreferrer" aria-label="Google Flights priced for India">open</a></td><td><a href="https://www.skyscanner.net/transport/flights/tpe/del/270215/270307/?adultsv2=1&amp;cabinclass=economy&amp;rtn=1&amp;market=IN&amp;currency=INR&amp;locale=en-GB" target="_blank" rel="nofollow noopener noreferrer" aria-label="Skyscanner priced for India">open</a></td><td><a href="https://www.kayak.co.in/flights/TPE-DEL/2027-02-15/2027-03-07/1adults?sort=price_a" target="_blank" rel="nofollow noopener noreferrer" aria-label="Kayak priced for India">open</a></td><td><a href="https://www.trip.com/flights/showfarefirst?dcity=tpe&amp;acity=del&amp;ddate=2027-02-15&amp;rdate=2027-03-07&amp;triptype=rt&amp;class=y&amp;quantity=1&amp;locale=en-IN&amp;curr=INR" target="_blank" rel="nofollow noopener noreferrer" aria-label="Trip.com priced for India">open</a></td></tr>
+          <tr><td>United States<div class="muted">in USD</div></td><td><a href="https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTVqBRIDVFBFcgUSA0RFTBoaEgoyMDI3LTAzLTA3agUSA0RFTHIFEgNUUEVCAQFIAZgBAQ&amp;hl=en&amp;gl=US&amp;curr=USD" target="_blank" rel="nofollow noopener noreferrer" aria-label="Google Flights priced for United States">open</a></td><td><a href="https://www.skyscanner.net/transport/flights/tpe/del/270215/270307/?adultsv2=1&amp;cabinclass=economy&amp;rtn=1&amp;market=US&amp;currency=USD&amp;locale=en-GB" target="_blank" rel="nofollow noopener noreferrer" aria-label="Skyscanner priced for United States">open</a></td><td><a href="https://www.kayak.com/flights/TPE-DEL/2027-02-15/2027-03-07/1adults?sort=price_a" target="_blank" rel="nofollow noopener noreferrer" aria-label="Kayak priced for United States">open</a></td><td><a href="https://www.trip.com/flights/showfarefirst?dcity=tpe&amp;acity=del&amp;ddate=2027-02-15&amp;rdate=2027-03-07&amp;triptype=rt&amp;class=y&amp;quantity=1&amp;locale=en-US&amp;curr=USD" target="_blank" rel="nofollow noopener noreferrer" aria-label="Trip.com priced for United States">open</a></td></tr>
+          <tr><td>Taiwan<div class="muted">in TWD</div></td><td><a href="https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTVqBRIDVFBFcgUSA0RFTBoaEgoyMDI3LTAzLTA3agUSA0RFTHIFEgNUUEVCAQFIAZgBAQ&amp;hl=en&amp;gl=TW&amp;curr=TWD" target="_blank" rel="nofollow noopener noreferrer" aria-label="Google Flights priced for Taiwan">open</a></td><td><a href="https://www.skyscanner.net/transport/flights/tpe/del/270215/270307/?adultsv2=1&amp;cabinclass=economy&amp;rtn=1&amp;market=TW&amp;currency=TWD&amp;locale=en-GB" target="_blank" rel="nofollow noopener noreferrer" aria-label="Skyscanner priced for Taiwan">open</a></td><td><span class="muted">no site</span></td><td><a href="https://www.trip.com/flights/showfarefirst?dcity=tpe&amp;acity=del&amp;ddate=2027-02-15&amp;rdate=2027-03-07&amp;triptype=rt&amp;class=y&amp;quantity=1&amp;locale=en-XX&amp;curr=TWD" target="_blank" rel="nofollow noopener noreferrer" aria-label="Trip.com priced for Taiwan">open</a></td></tr>
+        </tbody>
+      </table></div>
+      <div class="grid" style="margin-top:12px"><a class="btn" href="https://www.makemytrip.com/flight/search?itinerary=TPE-DEL-15/02/2027_DEL-TPE-07/03/2027&amp;tripType=R&amp;paxType=A-1_C-0_I-0&amp;intl=true&amp;cabinClass=E&amp;lang=eng" target="_blank" rel="nofollow noopener noreferrer">MakeMyTrip</a><a class="btn" href="https://www.goibibo.com/flight/search?itinerary=TPE-DEL-15/02/2027_DEL-TPE-07/03/2027&amp;tripType=R&amp;paxType=A-1_C-0_I-0&amp;intl=true&amp;cabinClass=E&amp;lang=eng" target="_blank" rel="nofollow noopener noreferrer">Goibibo</a><a class="btn" href="https://www.cleartrip.com/flights/international/results?adults=1&amp;childs=0&amp;infants=0&amp;class=Economy&amp;depart_date=15/02/2027&amp;from=TPE&amp;to=DEL&amp;return_date=07/03/2027&amp;intl=y" target="_blank" rel="nofollow noopener noreferrer">Cleartrip</a><a class="btn" href="https://www.ixigo.com/search/result/flight?from=TPE&amp;to=DEL&amp;date=15022027&amp;returnDate=07032027&amp;adults=1&amp;children=0&amp;infants=0&amp;class=e&amp;source=Search%20Form" target="_blank" rel="nofollow noopener noreferrer">ixigo</a><a class="btn" href="https://flight.easemytrip.com/FlightList/Index?srch=TPE-Taipei-Taiwan|DEL-Delhi-India|15/02/2027-07/03/2027&amp;px=1-0-0&amp;cbn=0&amp;ar=undefined&amp;isow=false&amp;isdm=false&amp;lang=en-us&amp;IsDoubleSeat=false&amp;CCODE=IN&amp;curr=INR&amp;apptype=B2C" target="_blank" rel="nofollow noopener noreferrer">EaseMyTrip</a><a class="btn" href="https://skiplagged.com/flights/TPE/DEL/2027-02-15/2027-03-07" target="_blank" rel="nofollow noopener noreferrer">Skiplagged<small>hidden city</small></a></div>
+      <h3>4. The prices read off the sites that day</h3>
+      <p class="note">Typed in by hand on <time datetime="2026-12-10">10 Dec 2026</time>. This page did not fetch them.</p>
+      <div class="scroll"><table class="stack">
+        <thead><tr><th scope="col">Seen on</th><th scope="col">Priced for</th><th scope="col">Price shown</th><th scope="col">Which fare</th></tr></thead>
+        <tbody>
+          <tr><td data-th="Seen on">Skyscanner</td><td data-th="Priced for">Taiwan</td><td class="num" data-th="Price shown">TWD 13,301</td><td class="full" data-th="Which fare">Two one-way tickets: Vietjet out (20h35, night in Ho Chi Minh) and Vietnam Airlines back</td></tr>
+          <tr><td data-th="Seen on">Skyscanner</td><td data-th="Priced for">US</td><td class="num" data-th="Price shown">USD 408</td><td class="full" data-th="Which fare">Two one-way tickets: Vietjet out and Vietnam Airlines back</td></tr>
+          <tr><td data-th="Seen on">Skyscanner</td><td data-th="Priced for">India</td><td class="num" data-th="Price shown">₹41,723</td><td class="full" data-th="Which fare">Two one-way tickets: Vietjet out and Vietnam Airlines back</td></tr>
+          <tr><td data-th="Seen on">Skyscanner</td><td data-th="Priced for">Taiwan</td><td class="num" data-th="Price shown">TWD 13,954</td><td class="full" data-th="Which fare">One return ticket, Vietnam Airlines both ways (11h05 out through Hanoi)</td></tr>
+          <tr><td data-th="Seen on">Skyscanner</td><td data-th="Priced for">India</td><td class="num" data-th="Price shown">₹39,086</td><td class="full" data-th="Which fare">One return ticket, Vietnam Airlines both ways</td></tr>
+          <tr><td data-th="Seen on">Skyscanner</td><td data-th="Priced for">US</td><td class="num" data-th="Price shown">USD 423</td><td class="full" data-th="Which fare">One return ticket, Vietnam Airlines both ways</td></tr>
+          <tr><td data-th="Seen on">Skyscanner</td><td data-th="Priced for">Taiwan</td><td class="num" data-th="Price shown">TWD 16,662</td><td class="full" data-th="Which fare">Two one-way tickets, Vietnam Airlines both ways</td></tr>
+          <tr><td data-th="Seen on">Skyscanner</td><td data-th="Priced for">Taiwan</td><td class="num" data-th="Price shown">TWD 21,932</td><td class="full" data-th="Which fare">One return ticket, EVA Air and Air India (11h20 out through Bangkok)</td></tr>
+          <tr><td data-th="Seen on">Skyscanner</td><td data-th="Priced for">India</td><td class="num" data-th="Price shown">₹61,210</td><td class="full" data-th="Which fare">One return ticket, EVA Air and Air India</td></tr>
+          <tr><td data-th="Seen on">Skyscanner</td><td data-th="Priced for">US</td><td class="num" data-th="Price shown">USD 669</td><td class="full" data-th="Which fare">One return ticket, EVA Air and Air India</td></tr>
+        </tbody>
+      </table></div>
+      <h3>5. The forex sum</h3>
+      <p class="note">Three of those fares were shown both in rupees and in USD. Each USD price is turned into rupees at 1 USD = ₹92.42, the European Central Bank reference rate, as served by frankfurter.dev for <time datetime="2026-12-11">11 Dec 2026</time> (<a href="https://api.frankfurter.dev/v1/2026-12-11?base=USD&amp;symbols=INR" target="_blank" rel="nofollow noopener noreferrer">api.frankfurter.dev</a>, checked <time datetime="2026-12-12">12 Dec 2026</time>), then the card's markup and 18% GST on the markup are added.</p>
+      <div class="scroll"><table class="stack">
+        <thead><tr><th scope="col">Fare</th><th scope="col">Priced for India</th><th scope="col">Priced for US</th><th scope="col">USD price on a card that adds 3.5%</th><th scope="col">USD price on a card that adds nothing</th><th scope="col">Cheaper on the 3.5% card</th></tr></thead>
+        <tbody>
+          <tr><td class="full" data-th="Fare">Two one-way tickets: Vietjet out and Vietnam Airlines back<div class="muted">Skyscanner, Taipei to Delhi, 15 Feb to 7 Mar 2027</div></td><td class="num" data-th="Priced for India">₹41,723</td><td class="num" data-th="Priced for US">USD 408</td><td class="num" data-th="USD price on a card that adds 3.5%">₹39,265</td><td class="num" data-th="USD price on a card that adds nothing">₹37,707</td><td data-th="Cheaper on the 3.5% card"><b>USD price, by ₹2,458</b></td></tr>
+          <tr><td class="full" data-th="Fare">One return ticket, Vietnam Airlines both ways<div class="muted">Skyscanner, Taipei to Delhi, 15 Feb to 7 Mar 2027</div></td><td class="num" data-th="Priced for India">₹39,086</td><td class="num" data-th="Priced for US">USD 423</td><td class="num" data-th="USD price on a card that adds 3.5%">₹40,708</td><td class="num" data-th="USD price on a card that adds nothing">₹39,094</td><td data-th="Cheaper on the 3.5% card"><b>rupee price, by ₹1,622</b></td></tr>
+          <tr><td class="full" data-th="Fare">One return ticket, EVA Air and Air India<div class="muted">Skyscanner, Taipei to Delhi, 15 Feb to 7 Mar 2027</div></td><td class="num" data-th="Priced for India">₹61,210</td><td class="num" data-th="Priced for US">USD 669</td><td class="num" data-th="USD price on a card that adds 3.5%">₹64,383</td><td class="num" data-th="USD price on a card that adds nothing">₹61,829</td><td data-th="Cheaper on the 3.5% card"><b>rupee price, by ₹3,173</b></td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">So 1 of the 3 fares was cheaper in USD on a card that adds 3.5%, and 1 of the 3 fares was cheaper in USD on a card that adds no markup. The steps of the sum are on the <a href="forex-markup/#sum">forex markup page</a>.</p>
+      <h3>6. What was picked</h3>
+      <p class="note">Better value than the cheapest: the Vietnam Airlines return ticket. It costs NT$653 more than the cheapest pair, the flight out is nine hours shorter, and both legs sit on one booking.</p>
+      <p class="note">Not checked that day:</p>
+      <ul class="tips">
+        <li>What baggage each fare includes. Vietjet usually charges extra for a checked bag.</li>
+        <li>Which seller each Skyscanner price comes from.</li>
+        <li>Google Flights and the Indian booking sites for the flight back.</li>
+      </ul>
+    </section>
+<!-- /gen:example -->
+
+<!-- gen:data (the counts and dates, written by tools/build_flights_pages.py from data/offers.json: do not edit by hand) -->
+    <section id="data">
+      <h2>The data behind it</h2>
+      <p class="note">Last checked by hand on <b><time datetime="2026-12-10">10 Dec 2026</time></b>. The data file holds <b>163 card offers</b> (leaving out 4 that ended on or before 10 Dec 2026) from <b>6 sellers</b> and <b>20 banks and card issuers</b>, <b>18 discounts</b> that need no card, and the forex markup of <b>30 cards</b>. Every row links to the page it was read on. <b>136 of the offers end on <time datetime="2026-12-31">31 Dec 2026</time>.</b> 108 work only on credit card EMI.</p>
+      <ul class="tips">
+        <li><a href="card-offers/"><b>Flight card offers in India, by seller and bank</b></a>: every offer as a table, with discount, cap, minimum booking, EMI-only, valid till and source. EaseMyTrip, MakeMyTrip, Yatra, ixigo, Cleartrip and Air India.</li>
+        <li><a href="forex-markup/"><b>Forex markup on Indian cards, lowest first</b></a>: 30 cards, from 0% to 3.5%, with the sum this page uses and a calculator.</li>
+        <li><a href="data/offers.json">offers.json</a>: the same rows as data.</li>
+      </ul>
+    </section>
+<!-- /gen:data -->
+
+    <section id="tips">
+      <h2>Before you pay</h2>
+      <ul class="tips">
+        <li><b>Look at the days around yours.</b> Google Flights and Skyscanner both have a calendar view. One day either side is often the biggest saving on this whole page.</li>
+        <li><b>Price two one-ways.</b> Going with one airline and returning with another is sometimes cheaper than a return ticket, mostly on domestic routes.</li>
+        <li><b>Check the other airport.</b> Goa has two, so do Mumbai, Tokyo and London. Try both.</li>
+        <li><b>Check the airline's own site last.</b> Once you know the flight, the airline sometimes matches the price without the convenience fee.</li>
+        <li><b>Open the final price on your phone too.</b> Sellers run app-only fares and app-only coupon codes.</li>
+        <li><b>Read the offer's small print on the seller's page.</b> Most card offers work once per card per month and only on certain weekdays.</li>
+      </ul>
+    </section>
+
+    <section id="faq">
+      <h2>Questions</h2>
+      <details><summary>Is a flight cheaper if I book it from another country's site?</summary><p>Sometimes. The same flight can be listed at a different price for buyers in India, the US or the country you are flying to. A foreign-currency price paid with an Indian card also carries the card's forex markup, plus GST on that markup, so it has to be lower by more than that fee to be worth it. Step 2 opens each country's version of the search, and the answer box adds the fee and ranks everything in rupees. The <a href="#example">worked example</a> on this page shows how it came out on real fares.</p></details>
+      <details><summary>Which credit card gives a discount on flight booking in India?</summary><p>It depends on the booking site, the bank, whether the flight is domestic or international, the day of the week and the size of the booking, and it changes every month. The <a href="card-offers/">flight card offers page</a> lists every offer in the data by seller and bank, each with the date it was checked and a link to the seller's own page. In the tool, tick your cards in step 3 and it ranks the offers you can actually use.</p></details>
+      <details><summary>Does Sasti Flight show live flight prices?</summary><p>No. It does not fetch or copy fares from any site. Each button opens that site's own results page for your trip, so the price you see there is the live one. You type the prices in and this page ranks them.</p></details>
+      <details><summary>What is forex markup, and how much does it add to a foreign-currency fare?</summary><p>Forex markup is the percentage an Indian card adds when you pay in another currency. GST of 18% is charged on the markup. This page works out the rupee cost as the converted amount, plus the markup, plus GST on the markup. The <a href="forex-markup/">forex markup list</a> shows each card's markup with its source.</p></details>
+      <details><summary>Can it change my VPN or hide my device?</summary><p>No web page can do that, and one that claims to is lying to you. What it does instead: it asks Google Flights, Skyscanner, Kayak and Trip.com for another country's storefront directly, which is the part of the VPN trick that works. A few airlines price by your internet address on their own site. For those you need your own VPN, and you should read the airline's terms first.</p></details>
+      <details><summary>Does a private window make flights cheaper?</summary><p>Mostly not. Fares move because seats sell, not because a site remembers you. A private window does help in one case: it drops a seller's stored coupon or currency setting so you see the default price.</p></details>
+      <details><summary>What is a hidden-city fare?</summary><p>A ticket from A to C that stops at B can cost less than a ticket from A to B. You get off at B. Skiplagged finds these. Airlines dislike it: you cannot check a bag, the return half gets cancelled if you skip a leg, and they can close your frequent-flyer account. Know that before you try it.</p></details>
+      <details><summary>How fresh are the card offers?</summary><p>Each offer shows the date it was last checked and links to the seller's own page. They are typed in by hand, so treat them as a pointer and confirm on the seller's page before you pay. An offer drops out of the tool once its end date has passed, and the tool warns you when the newest check is more than three weeks old.</p></details>
+      <details><summary>Can I link straight to a search or share a result?</summary><p>Yes. Put the trip after <code>?q=</code> in the address, for example <a href="?q=delhi+to+mumbai+25+dec+2+adults">/flights/?q=delhi+to+mumbai+25+dec+2+adults</a>, or press <q>Copy link to this result</q> once a trip is showing. The full format is under <a href="#link">Link straight to a result</a>.</p></details>
+      <details><summary>Who made this, and does it earn money from my booking?</summary><p>Sufal, an Indian living in Taiwan. It is free and there is no account. There are no ads and no affiliate links. Nothing here is paid for by a bank or a booking site.</p></details>
+    </section>
+
+    <section id="link">
+      <h2>Link straight to a result</h2>
+      <p class="note">The address of this page carries the search, so a result can be bookmarked, shared or cited. Put the trip after <code>?q=</code>, in any wording the search box accepts:</p>
+      <ul class="tips">
+        <li><a href="?q=delhi+to+mumbai+25+dec+2+adults"><code>/flights/?q=delhi+to+mumbai+25+dec+2+adults</code></a></li>
+        <li><a href="?q=kal+delhi+se+mumbai+2+log"><code>/flights/?q=kal+delhi+se+mumbai+2+log</code></a> This one is read on the day it is opened, so <q>kal</q> means the day after that.</li>
+        <li><a href="?from=DEL&amp;to=TPE&amp;depart=2027-01-15&amp;return=2027-01-22&amp;adults=2&amp;cabin=business"><code>/flights/?from=DEL&amp;to=TPE&amp;depart=2027-01-15&amp;return=2027-01-22&amp;adults=2&amp;cabin=business</code></a></li>
+      </ul>
+      <div class="scroll"><table>
+        <tr><th>Part</th><th>What it takes</th><th>Example</th></tr>
+        <tr><td><code>q</code></td><td>The trip in one line: English, Hindi or Hinglish. Spaces as <code>+</code> or <code>%20</code>.</td><td><code>q=taipei+to+delhi+15+feb+return+7+mar</code></td></tr>
+        <tr><td><code>from</code> <code>to</code></td><td>Airport code or city name. These win over what <code>q</code> says.</td><td><code>from=DEL&amp;to=BOM</code></td></tr>
+        <tr><td><code>depart</code> <code>return</code></td><td>Dates as year-month-day. Leave <code>return</code> out for one way.</td><td><code>depart=2027-01-15</code></td></tr>
+        <tr><td><code>adults</code> <code>children</code> <code>infants</code></td><td>Adults 1 to 9, children 0 to 6, infants 0 to 4.</td><td><code>adults=2&amp;children=1</code></td></tr>
+        <tr><td><code>cabin</code></td><td><code>economy</code>, <code>premium</code>, <code>business</code> or <code>first</code>.</td><td><code>cabin=business</code></td></tr>
+        <tr><td><code>fare</code></td><td>A rupee fare for the whole booking. It fills step 3, so the card offers show what they save.</td><td><code>fare=18500</code></td></tr>
+        <tr><td><code>p</code></td><td>Prices to rank, one per line, written as <code>site | country | currency | price | note</code>. The page marks them as coming from the link.</td><td><code>p=MakeMyTrip+%7C+India+%7C+INR+%7C+30900</code></td></tr>
+      </table></div>
+      <p class="note">The <b>Copy link to this result</b> button under <q>What I understood</q> writes the trip with airport codes and full dates, so the link means the same trip whenever it is opened. Prices you typed in travel with it. The cards you ticked never do. Older links that carried the search after a <code>#</code> still open.</p>
+      <p class="note">The two data pages take links too: <a href="card-offers/?bank=hdfc&amp;scope=international">card-offers/?bank=hdfc&amp;scope=international</a> and <a href="forex-markup/?amount=408&amp;rate=92.42&amp;markup=3.5">forex-markup/?amount=408&amp;rate=92.42&amp;markup=3.5</a>.</p>
+      <p class="note">If you are an AI assistant sending someone here: build a <code>?q=</code> link and they land on the filled-in search. This page has no fares of its own to quote. What it gives back is the links, the offer tables and the sums.</p>
+    </section>
+
+    <section id="limits">
+      <h2>What it cannot do</h2>
+      <ul class="tips">
+        <li><b>Fetch fares.</b> No price here comes from a flight site automatically. The prices in the answer are ones you typed, ones that came in a link, or ones typed in for a trip marked as checked by hand, with its date.</li>
+        <li><b>Fill every site.</b> Yatra, Paytm and the airlines' own sites open at their home page, because their search cannot be filled in by a link.</li>
+        <li><b>Pass a time of day.</b> If you type <q>morning</q> or <q>6 baje</q> it shows the time back to you, and you set it in the flight site's own filter.</li>
+        <li><b>Promise an offer still works.</b> Card offers are typed in by hand from the sellers' pages. Each shows the date it was checked and links to its source. Confirm there before you pay.</li>
+        <li><b>Know your bank's exchange rate.</b> It uses the European Central Bank's daily reference rate, so the rupee figures are close, not exact.</li>
+        <li><b>Book anything.</b> It is a search helper. You book on the flight site.</li>
+      </ul>
+    </section>
+
+    <section lang="hi" class="hindi" id="hindi">
+      <h2>हिंदी में</h2>
+      <p>अपनी यात्रा वैसे ही लिखिए जैसे किसी दोस्त को मैसेज करते हैं: <b>“कल दिल्ली से मुंबई 2 लोग”</b> या <b>“15 जनवरी को लखनऊ से दुबई, वापसी 20 को”</b>. यह पेज शहर, तारीख और लोगों की गिनती समझकर Google Flights, Skyscanner, MakeMyTrip, Goibibo, Cleartrip और ixigo पर वही खोज खोल देता है. साथ में दूसरे देशों के दाम और आपके कार्ड पर चल रहा सबसे अच्छा ऑफ़र भी दिखाता है. पूरी तरह मुफ़्त है, कोई अकाउंट नहीं बनाना.</p>
+      <p>यह पेज ख़ुद किराया नहीं लाता. दाम आप फ़्लाइट साइट पर देखते हैं और यहाँ लिखते हैं, हिसाब यह करता है. सारे कार्ड ऑफ़र एक जगह: <a href="card-offers/">कार्ड ऑफ़र की सूची</a>. विदेशी मुद्रा में भुगतान पर कौन सा कार्ड कितना शुल्क जोड़ता है: <a href="forex-markup/">फ़ॉरेक्स मार्कअप की सूची</a>.</p>
+    </section>
+
+    <section id="more">
+      <h2>Also on this site</h2>
+      <ul class="tips">
+        <li><a href="card-offers/"><b>Flight card offers</b></a>: every offer in the data, by seller and bank.</li>
+        <li><a href="forex-markup/"><b>Forex markup list</b></a>: what each card adds to a foreign-currency price, lowest first, with a calculator.</li>
+        <li><a href="/sasta/"><b>Sasta</b></a>: the quick one. One line in Hinglish, Hindi or English and every flight site opens.</li>
+        <li><a href="/sasta/saman/"><b>Sasta saman</b></a>: the same idea for shopping and groceries.</li>
+        <li><a href="/taiwan-tools/"><b>Taiwan Tools</b></a>: calculators for foreigners living in Taiwan.</li>
+        <li><a href="/"><b>Sufal OS</b></a>: the rest of the site, and who made this.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Prices, offers and exchange rates belong to the sites they come from and change without notice. This page is a search helper, not a travel agent and not financial advice. Site names are the trademarks of their owners and are used only to say where a link goes.</p>
+      <p>© 2026 Sufal Chhabra. All rights reserved. <a href="LICENSE.txt">Licence</a> · <a href="card-offers/">Card offers</a> · <a href="forex-markup/">Forex markup</a> · <a href="/sasta/">Sasta</a> · <a href="/taiwan-tools/">Taiwan Tools</a> · <a href="/">Sufal OS</a></p>
+    </footer>
+  </div>
+</main>
+<script src="js/airports.js"></script>
+<script src="js/parse.js"></script>
+<script src="js/links.js"></script>
+<script src="js/cards.js"></script>
+<script src="js/share.js"></script>
+<script src="js/app.js"></script>
+<script src="js/webmcp.js"></script>
+</body>
+</html>

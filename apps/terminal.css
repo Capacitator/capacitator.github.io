@@ -1,0 +1,57 @@
+/* terminal.exe styles. Everything is scoped under .app-terminal (window body and hover card).
+   The window body itself is the dark screen: mint text on navy, like .os-screen. */
+
+.app-terminal.os-win__body { padding: 0; gap: 0; background: var(--ink); color: var(--screen); overflow: hidden; }
+.app-terminal .tm-log {
+  flex: 1 1 auto; min-height: 120px; overflow-y: auto; overscroll-behavior: contain;
+  padding: 12px 12px 6px;
+  font: 500 .8rem/1.55 var(--font-mono);
+}
+.app-terminal .tm-log:focus-visible { outline: 3px solid var(--wall); outline-offset: -3px; }
+.app-terminal .tm-line { white-space: pre-wrap; overflow-wrap: anywhere; min-height: 1.55em; }
+.app-terminal .tm-cmd { color: var(--win); margin-top: 6px; }
+.app-terminal .tm-prompt { color: var(--wall); font-weight: 600; white-space: nowrap; }
+.app-terminal .tm-hi { color: var(--win); font-weight: 600; }
+.app-terminal .tm-dim { opacity: .72; }
+.app-terminal .tm-err { color: var(--note); }
+.app-terminal .tm-key { display: inline-block; min-width: 9.5em; padding-right: 1em; color: var(--wall); }
+.app-terminal .tm-files { line-height: 2; }
+/* a word in the output that can be tapped: runs a command, or is a real link */
+.app-terminal .tm-link {
+  display: inline; padding: 0; border: 0; background: none; cursor: pointer;
+  font: inherit; color: var(--blue); text-align: left;
+  text-decoration: underline; text-underline-offset: 3px;
+}
+.app-terminal .tm-link:hover { background: var(--blue); color: var(--ink); text-decoration: none; }
+.app-terminal .tm-link:focus-visible { outline: 2px solid var(--wall); outline-offset: 2px; }
+
+.app-terminal .tm-form {
+  flex: none; display: flex; align-items: center; gap: 8px;
+  padding: 6px 12px 10px;
+  font: 500 .8rem/1.55 var(--font-mono);
+}
+.app-terminal .tm-input {
+  flex: 1; min-width: 0; padding: 4px 0;
+  background: transparent; color: var(--win); caret-color: var(--wall);
+  border: 0; border-bottom: 2px solid rgba(184, 255, 208, .35); border-radius: 0;
+  font: inherit;
+}
+.app-terminal .tm-input:focus { outline: none; border-bottom-color: var(--wall); }
+.app-terminal .tm-chips {
+  flex: none; display: flex; flex-wrap: wrap; gap: 6px;
+  padding: 8px 12px 10px;
+  background: var(--win); border-top: 2px solid var(--ink);
+}
+
+/* hover card */
+.app-terminal--peek .tm-peek { background: var(--ink); color: var(--screen); padding: 6px 8px; font: 600 .78rem/1.4 var(--font-mono); }
+
+@media (max-width: 760px) {
+  /* a sheet has no fixed height: keep the screen a sensible size and scroll inside it */
+  .app-terminal.os-win__body { overflow: hidden; }
+  .app-terminal .tm-log { min-height: 200px; max-height: 46vh; }
+  .app-terminal .tm-input { font-size: 16px; }   /* smaller text makes iOS zoom in on focus */
+  .app-terminal .tm-form { font-size: .78rem; }
+  .app-terminal .tm-key { min-width: 0; display: block; }
+  .app-terminal .tm-chips .os-btn { min-height: 44px; min-width: 44px; }   /* thumb-sized */
+}

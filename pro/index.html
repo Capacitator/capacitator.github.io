@@ -1,0 +1,566 @@
+<!doctype html>
+<!--
+  Formal page. Layout adapted from Bartosz Jarocki's CV (https://github.com/BartoszJarocki/cv, MIT licence):
+  header with name / tagline / location / icon links and a square photo, lowercase section labels,
+  company + dates rows, role, description, bullet list, dot-separated tags. Rebuilt by hand in plain HTML/CSS.
+  Colours: Flexoki by Steph Ango (https://stephango.com/flexoki, MIT licence).
+  Content comes from ../data/*.json. See docs/FORMAL.md.
+
+  How this file is put together:
+  - Styles are in cv.css, the script is cv.js. The Chinese copy of this page is zh/index.html and shares both.
+  - The CV between "cv:data:start" and "cv:data:end", and the JSON-LD between "ld:start" and "ld:end", are WRITTEN BY
+    tools/prerender_pro.py from the data files. Do not edit them by hand: edit ../data/*.json and run the tool.
+    (cv.js also rebuilds the CV in the browser, so a data edit shows even before the tool is run.)
+  - Everything else here is hand-written: the head, the breadcrumb, "questions", "elsewhere on this site", the footer.
+    The FAQ in the JSON-LD is copied from the "questions" section by the tool, so the two always match.
+-->
+<html lang="en">
+<head>
+<!-- Google tag (Analytics, property "capacitator.github.io" in sufalncut@gmail.com) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PSPFVVN2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+/* Runs before anything is drawn. Notes that JavaScript is on (the Save as PDF button needs it) and sends Chinese
+   readers to the Chinese copy: ?lang=zh, or the choice Sufal OS saved in localStorage "sufalos.lang".
+   Someone who just came from the Chinese copy asked for English, so they stay here. */
+(function(){document.documentElement.className+=' js';try{var q=/[?&]lang=(en|zh)\b/.exec(location.search),l=q?q[1]:localStorage.getItem('sufalos.lang');if(l==='zh'&&(q||!/\/pro\/zh\/(index\.html)?$/.test(document.referrer.split(/[?#]/)[0])))location.replace('zh/'+location.hash)}catch(e){}})();
+</script>
+<title>Sufal Chhabra CV · Speaker, MC, writer in Taichung, Taiwan</title>
+<meta name="description" content="Sufal Chhabra is an Indian speaker, MC, writer and English coach in Taichung, Taiwan. Talks and hosting in English or Hindi. CV, videos and business email.">
+<!-- SEO + AI: share cards, structured data (schema.org), llms.txt. See docs/SEO.md -->
+<link rel="canonical" href="https://capacitator.github.io/pro/">
+<link rel="alternate" hreflang="en" href="https://capacitator.github.io/pro/">
+<link rel="alternate" hreflang="zh-Hant" href="https://capacitator.github.io/pro/zh/">
+<link rel="alternate" hreflang="x-default" href="https://capacitator.github.io/pro/">
+<meta property="og:type" content="profile">
+<meta property="profile:first_name" content="Sufal">
+<meta property="profile:last_name" content="Chhabra">
+<meta property="og:site_name" content="Sufal">
+<meta property="og:title" content="Sufal Chhabra · Speaker, MC and writer in Taichung, Taiwan">
+<meta property="og:description" content="Indian speaker, MC, writer and English coach in Taichung, Taiwan. Talks and hosting in English or Hindi. CV, videos and business email.">
+<meta property="og:url" content="https://capacitator.github.io/pro/">
+<meta property="og:image" content="https://capacitator.github.io/pro/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sufal Chhabra: speaker, writer and video maker in Taichung, Taiwan. Available for speaking and hosting, writing and English coaching.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sufal Chhabra · Speaker, MC and writer in Taichung, Taiwan">
+<meta name="twitter:description" content="Indian speaker, MC, writer and English coach in Taichung, Taiwan. Talks and hosting in English or Hindi. CV, videos and business email.">
+<meta name="twitter:image" content="https://capacitator.github.io/pro/og.png">
+<meta name="twitter:image:alt" content="Sufal Chhabra: speaker, writer and video maker in Taichung, Taiwan. Available for speaking and hosting, writing and English coaching.">
+<meta name="author" content="Sufal Chhabra">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">
+<link rel="icon" href="/img/sufal-face.jpg">
+<!-- ld:start -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://capacitator.github.io/#sufal",
+   "url": "https://capacitator.github.io/",
+   "name": "Sufal Chhabra",
+   "givenName": "Sufal",
+   "familyName": "Chhabra",
+   "alternateName": [
+    "Sufal",
+    "NAI ATE",
+    "workingaway12",
+    "nai_ate",
+    "waipengyou",
+    "uglywriter",
+    "Capacitator"
+   ],
+   "jobTitle": "Speaker, writer and video maker",
+   "description": "Indian speaker, MC, writer and video maker living in Taichung, Taiwan, finishing a master's at National Chin-Yi University of Technology (NCUT). Available for talks, panels and MC work in English or Hindi, writing, and English coaching.",
+   "nationality": {
+    "@type": "Country",
+    "name": "India"
+   },
+   "homeLocation": {
+    "@type": "Place",
+    "name": "Taichung, Taiwan",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Taichung",
+     "addressCountry": "TW"
+    }
+   },
+   "knowsAbout": [
+    "Public speaking",
+    "Event hosting and MC work",
+    "Panel discussions",
+    "Writing articles and essays",
+    "Video scripts",
+    "English coaching",
+    "Spoken English",
+    "Presentation practice",
+    "Short videos about life in Taiwan"
+   ],
+   "image": "https://capacitator.github.io/img/sufal.jpg",
+   "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "National Chin-Yi University of Technology",
+    "alternateName": [
+     "NCUT",
+     "國立勤益科技大學"
+    ],
+    "url": "https://www.ncut.edu.tw/",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Taichung",
+     "addressCountry": "TW"
+    }
+   },
+   "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Bhilai Institute of Technology, Durg",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Durg",
+     "addressRegion": "Chhattisgarh",
+     "addressCountry": "IN"
+    }
+   },
+   "knowsLanguage": [
+    {
+     "@type": "Language",
+     "name": "English",
+     "alternateName": "en"
+    },
+    {
+     "@type": "Language",
+     "name": "Hindi",
+     "alternateName": "hi"
+    },
+    {
+     "@type": "Language",
+     "name": "Mandarin (Taiwan)",
+     "alternateName": "zh-Hant"
+    }
+   ],
+   "email": "sufalkchhabra@gmail.com",
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "business enquiries",
+    "email": "sufalkchhabra@gmail.com",
+    "availableLanguage": [
+     "English",
+     "Hindi"
+    ]
+   },
+   "makesOffer": [
+    {
+     "@type": "Offer",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Speaking and hosting",
+      "description": "Talks, panels and MC work, in English or Hindi.",
+      "provider": {
+       "@id": "https://capacitator.github.io/#sufal"
+      }
+     }
+    },
+    {
+     "@type": "Offer",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Writing",
+      "description": "Articles, essays and video scripts.",
+      "provider": {
+       "@id": "https://capacitator.github.io/#sufal"
+      }
+     }
+    },
+    {
+     "@type": "Offer",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "English coaching",
+      "description": "Spoken English and presentation practice.",
+      "provider": {
+       "@id": "https://capacitator.github.io/#sufal"
+      }
+     }
+    }
+   ],
+   "sameAs": [
+    "https://www.instagram.com/nai_ate/",
+    "https://www.instagram.com/waipengyou/",
+    "https://www.youtube.com/@workingaway12",
+    "https://www.tiktok.com/@workingaway12",
+    "https://uglywriter.substack.com/",
+    "https://github.com/Capacitator"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://capacitator.github.io/#site",
+   "url": "https://capacitator.github.io/",
+   "name": "Sufal OS"
+  },
+  {
+   "@type": "ProfilePage",
+   "@id": "https://capacitator.github.io/pro/#webpage",
+   "url": "https://capacitator.github.io/pro/",
+   "name": "Sufal Chhabra CV · Speaker, MC, writer in Taichung, Taiwan",
+   "description": "Sufal Chhabra is an Indian speaker, MC, writer and English coach in Taichung, Taiwan. Talks and hosting in English or Hindi. CV, videos and business email.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://capacitator.github.io/#site"
+   },
+   "about": {
+    "@id": "https://capacitator.github.io/#sufal"
+   },
+   "mainEntity": {
+    "@id": "https://capacitator.github.io/#sufal"
+   },
+   "breadcrumb": {
+    "@id": "https://capacitator.github.io/pro/#breadcrumb"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://capacitator.github.io/pro/og.png",
+    "width": 1200,
+    "height": 630
+   },
+   "dateCreated": "2026-11-28",
+   "dateModified": "2026-12-12",
+   "workTranslation": {
+    "@id": "https://capacitator.github.io/pro/zh/#webpage"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://capacitator.github.io/pro/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Sufal OS",
+     "item": "https://capacitator.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "CV",
+     "item": "https://capacitator.github.io/pro/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://capacitator.github.io/pro/#faq",
+   "url": "https://capacitator.github.io/pro/",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://capacitator.github.io/pro/#webpage"
+   },
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Who is Sufal Chhabra?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sufal Chhabra is an Indian speaker, writer and video maker who lives in Taichung, Taiwan. He is finishing a master's at National Chin-Yi University of Technology (NCUT) and posts short videos about life in Taiwan as NAI ATE (@workingaway12)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What can I hire Sufal for?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Three things: speaking and hosting (talks, panels and MC work, in English or Hindi), writing (articles, essays and video scripts) and English coaching (spoken English and presentation practice). All of it is freelance work."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which languages does he work in?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "English (fluent) and Hindi (native). He is learning Taiwan Mandarin and is at about A2, so talks and hosting are offered in English or Hindi."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where is he based?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Taichung, Taiwan (UTC+8). He moved there from India in 2025 to study. For an event in another city, ask by email."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I book him or ask about rates?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Write to sufalkchhabra@gmail.com and include your organisation and a rough date. This page does not list rates."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where did he study?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "He has been doing a master's at National Chin-Yi University of Technology (NCUT, 國立勤益科技大學) in Taichung since 2025 and expects to graduate around January or February 2027. Before that he spent four years at Bhilai Institute of Technology, Durg, in India, from 2016 to 2020."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where can I watch his videos or read his writing?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Videos: NAI ATE on YouTube (@workingaway12, 90+ uploads) and the same handle on TikTok. Writing: his Substack, also collected on the writing page of this site. The life log lists the videos and other milestones by date."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is this CV available in Chinese or as a PDF?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The Chinese version is at capacitator.github.io/pro/zh/. For a PDF, use the Save as PDF button at the top of this page, or print the page. The print layout is a plain A4 CV, one sheet at present."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are NAI ATE and @workingaway12 the same person?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, both are Sufal. NAI ATE is the name he posts under (the YouTube channel, and @nai_ate on Instagram). @workingaway12 is his handle on YouTube and TikTok."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- ld:end -->
+<!-- /SEO -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="cv.css">
+</head>
+<body>
+<main>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Sufal OS</a><span aria-hidden="true">/</span><span aria-current="page">CV</span></nav>
+  <div class="cv" id="cv" data-pro="">
+    <!-- cv:data:start -->
+    <header class="head">
+      <div class="head-main">
+        <h1>Sufal</h1>
+        <p class="tagline">Speaker, writer and video maker. Available for freelance work.</p>
+        <p class="loc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg><span>Taichung, Taiwan, UTC+8</span></p>
+        <p class="loc print-only"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>sufalkchhabra@gmail.com · capacitator.github.io/pro/</span></p>
+        <div class="icons">
+          <a class="icon-btn" title="The fun version of this site" aria-label="The fun version of this site" href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></a>
+          <a class="icon-btn" title="sufalkchhabra@gmail.com" aria-label="Email" href="mailto:sufalkchhabra@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a>
+          <a class="icon-btn" title="Instagram" aria-label="Instagram" rel="me noopener noreferrer" href="https://www.instagram.com/nai_ate/" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+          <a class="icon-btn" title="Instagram (外朋友)" aria-label="Instagram (外朋友)" rel="me noopener noreferrer" href="https://www.instagram.com/waipengyou/" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+          <a class="icon-btn" title="YouTube" aria-label="YouTube" rel="me noopener noreferrer" href="https://www.youtube.com/@workingaway12" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a>
+          <a class="icon-btn" title="TikTok" aria-label="TikTok" rel="me noopener noreferrer" href="https://www.tiktok.com/@workingaway12" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="18" r="4"/><path d="M12 18V2l7 4"/></svg></a>
+          <a class="icon-btn" title="Substack" aria-label="Substack" rel="me noopener noreferrer" href="https://uglywriter.substack.com/" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></a>
+          <a class="icon-btn" title="GitHub" aria-label="GitHub" rel="me noopener noreferrer" href="https://github.com/Capacitator" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></a>
+          <a class="icon-btn" title="Taiwan Tools" aria-label="Taiwan Tools" rel="noopener noreferrer" href="https://capacitator.github.io/taiwan-tools/" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></a>
+          <a class="lang" href="zh/" hreflang="zh-Hant" lang="zh-Hant" aria-label="切換成中文">中文</a>
+          <button class="lang js-print" type="button">Save as PDF</button>
+        </div>
+      </div>
+      <div class="photo">
+        <img src="../img/sufal-face.jpg" alt="Portrait of Sufal" width="400" height="400" decoding="async">
+      </div>
+    </header>
+    <section id="about">
+      <h2>about</h2>
+      <p class="about">I am from India and live in Taichung, Taiwan, where I am finishing a master's at National Chin-Yi University of Technology. Before Taiwan I worked in several fields in India. I speak English and Hindi, I am learning Mandarin, and I make short videos about life in Taiwan.</p>
+    </section>
+    <section id="available-for">
+      <h2>available for</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Speaking and hosting</h3>
+          <p class="desc">Talks, panels and MC work, in English or Hindi.</p>
+        </div>
+        <div class="card">
+          <h3>Writing</h3>
+          <p class="desc">Articles, essays and video scripts.</p>
+        </div>
+        <div class="card">
+          <h3>English coaching</h3>
+          <p class="desc">Spoken English and presentation practice.</p>
+        </div>
+      </div>
+    </section>
+    <section id="education">
+      <h2>education</h2>
+      <div class="items">
+        <div class="item">
+          <div class="item-top">
+            <h3>NCUT <span lang="zh-Hant">勤益科技大學</span>, Taichung</h3>
+            <span class="dates">2025 - Present</span>
+          </div>
+          <p class="role">Master's at NCUT</p>
+          <p class="desc">Doing a master's at NCUT in Taichung. Expected to graduate around Jan–Feb 2027.</p>
+        </div>
+        <div class="item">
+          <div class="item-top">
+            <h3>Durg, Chhattisgarh, India</h3>
+            <span class="dates">2016 - 2020</span>
+          </div>
+          <p class="role">College at Bhilai Institute of Technology, Durg</p>
+          <p class="desc">Four years of college, August 2016 to August 2020. Degree and branch still to be written in here.</p>
+        </div>
+      </div>
+    </section>
+    <section id="languages">
+      <h2>languages</h2>
+      <div class="rows">
+        <div class="row">
+          <span>English</span>
+          <span>Fluent</span>
+        </div>
+        <div class="row">
+          <span>Hindi</span>
+          <span>Native</span>
+        </div>
+        <div class="row">
+          <span>Mandarin (Taiwan)</span>
+          <span>Learning, around A2</span>
+        </div>
+      </div>
+    </section>
+    <section id="projects">
+      <h2>projects</h2>
+      <div class="grid">
+        <div class="card">
+          <h3><a href="../"><span>Sufal OS</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></h3>
+          <p class="desc">My personal site built as a fake desktop, in English and Chinese.</p>
+          <p class="tags">HTML · CSS · JavaScript</p>
+        </div>
+        <div class="card">
+          <h3><a href="https://www.youtube.com/@workingaway12" target="_blank" rel="noopener noreferrer"><span>NAI ATE on YouTube</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></h3>
+          <p class="desc">Short videos about daily life, food and language in Taiwan. 90+ uploads.</p>
+          <p class="tags">Video · Taiwan</p>
+        </div>
+        <div class="card">
+          <h3><a href="https://www.youtube.com/shorts/HzMu4mwLPQQ" target="_blank" rel="noopener noreferrer"><span>100-day Mandarin speaking challenge</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></h3>
+          <p class="desc">Speaking Mandarin on camera every day, mistakes included.</p>
+          <p class="tags">Mandarin · Video</p>
+        </div>
+      </div>
+    </section>
+    <section id="videos">
+      <h2>selected videos</h2>
+      <div class="items">
+        <div class="item">
+          <div class="item-top">
+            <h3><a href="https://www.youtube.com/shorts/_WCnJMvXddY" target="_blank" rel="noopener noreferrer"><span>Cars going nowhere - Poem by sufal</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></h3>
+            <span class="dates">2026-11</span>
+          </div>
+          <p class="desc">Short on my YouTube channel.</p>
+        </div>
+        <div class="item">
+          <div class="item-top">
+            <h3><a href="https://www.youtube.com/shorts/zSlnNKDO-V0" target="_blank" rel="noopener noreferrer"><span>Mandrin practice Day 2/100</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></h3>
+            <span class="dates">2026-10</span>
+          </div>
+          <p class="desc">Short on my YouTube channel.</p>
+        </div>
+        <div class="item">
+          <div class="item-top">
+            <h3><a href="https://www.youtube.com/shorts/G-ZnYP5d-wY" target="_blank" rel="noopener noreferrer"><span>Hey everyone, I am weenie #weenie #oscar</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></h3>
+            <span class="dates">2025-07</span>
+          </div>
+          <p class="desc">Short on my YouTube channel. 1,516 views when I last checked.</p>
+        </div>
+        <div class="item">
+          <div class="item-top">
+            <h3><a href="https://www.youtube.com/shorts/TW64-bLDAaY" target="_blank" rel="noopener noreferrer"><span>What's stopping you from getting this gaming set-up? #gaming #setup</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></h3>
+            <span class="dates">2025-06</span>
+          </div>
+          <p class="desc">Short on my YouTube channel. 1,731 views when I last checked.</p>
+        </div>
+      </div>
+    </section>
+    <section id="contact">
+      <h2>contact</h2>
+      <p class="contact">For business queries, write to <span class="mail">sufalkchhabra@gmail.com</span>. Please include your organisation and a rough date.</p>
+    </section>
+    <!-- cv:data:end -->
+
+    <section id="questions" class="extra">
+      <h2>questions</h2>
+      <div class="items">
+        <div class="item">
+          <h3>Who is Sufal Chhabra?</h3>
+          <p class="desc">Sufal Chhabra is an Indian speaker, writer and video maker who lives in Taichung, Taiwan. He is finishing a master's at National Chin-Yi University of Technology (NCUT) and posts short videos about life in Taiwan as NAI ATE (@workingaway12).</p>
+        </div>
+        <div class="item">
+          <h3>What can I hire Sufal for?</h3>
+          <p class="desc">Three things: speaking and hosting (talks, panels and MC work, in English or Hindi), writing (articles, essays and video scripts) and English coaching (spoken English and presentation practice). All of it is freelance work.</p>
+        </div>
+        <div class="item">
+          <h3>Which languages does he work in?</h3>
+          <p class="desc">English (fluent) and Hindi (native). He is learning Taiwan Mandarin and is at about A2, so talks and hosting are offered in English or Hindi.</p>
+        </div>
+        <div class="item">
+          <h3>Where is he based?</h3>
+          <p class="desc">Taichung, Taiwan (UTC+8). He moved there from India in 2025 to study. For an event in another city, ask by email.</p>
+        </div>
+        <div class="item">
+          <h3>How do I book him or ask about rates?</h3>
+          <p class="desc">Write to sufalkchhabra@gmail.com and include your organisation and a rough date. This page does not list rates.</p>
+        </div>
+        <div class="item">
+          <h3>Where did he study?</h3>
+          <p class="desc">He has been doing a master's at National Chin-Yi University of Technology (NCUT, <span lang="zh-Hant">國立勤益科技大學</span>) in Taichung since 2025 and expects to graduate around January or February 2027. Before that he spent four years at Bhilai Institute of Technology, Durg, in India, from 2016 to 2020.</p>
+        </div>
+        <div class="item">
+          <h3>Where can I watch his videos or read his writing?</h3>
+          <p class="desc">Videos: NAI ATE on <a href="https://www.youtube.com/@workingaway12" target="_blank" rel="me noopener noreferrer">YouTube</a> (@workingaway12, 90+ uploads) and the same handle on <a href="https://www.tiktok.com/@workingaway12" target="_blank" rel="me noopener noreferrer">TikTok</a>. Writing: his <a href="https://uglywriter.substack.com/" target="_blank" rel="me noopener noreferrer">Substack</a>, also collected on the <a href="../writing/">writing page</a> of this site. The <a href="../life/">life log</a> lists the videos and other milestones by date.</p>
+        </div>
+        <div class="item">
+          <h3>Is this CV available in Chinese or as a PDF?</h3>
+          <p class="desc">Yes. The Chinese version is at <a href="zh/" hreflang="zh-Hant">capacitator.github.io/pro/zh/</a>. For a PDF, use the Save as PDF button at the top of this page, or print the page. The print layout is a plain A4 CV, one sheet at present.</p>
+        </div>
+        <div class="item">
+          <h3>Are NAI ATE and @workingaway12 the same person?</h3>
+          <p class="desc">Yes, both are Sufal. NAI ATE is the name he posts under (the YouTube channel, and @nai_ate on Instagram). @workingaway12 is his handle on YouTube and TikTok.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="elsewhere" class="extra">
+      <h2>elsewhere on this site</h2>
+      <nav class="rows" aria-label="Elsewhere on this site">
+        <div class="row"><span><a href="../about/">About</a></span><span>the longer story</span></div>
+        <div class="row"><span><a href="../writing/">Writing</a></span><span>essays, diary pages, poems</span></div>
+        <div class="row"><span><a href="../life/">Life log</a></span><span>dated timeline, with videos</span></div>
+        <div class="row"><span><a href="../links.html">All links</a></span><span>every profile and site</span></div>
+        <div class="row"><span><a href="../sasta/">Sasta</a></span><span>flight search, typed in Hinglish</span></div>
+        <div class="row"><span><a href="../sasta/saman/">Sasta saman</a></span><span>shopping and grocery search</span></div>
+        <div class="row"><span><a href="../flights/">Sasti Flight</a></span><span>country editions, card offers</span></div>
+        <div class="row"><span><a href="../taiwan-tools/">Taiwan Tools</a></span><span>calculators for foreigners</span></div>
+      </nav>
+    </section>
+
+    <footer>
+      <span><a href="../">The unserious version of this site →</a></span>
+      <span>Layout after <a href="https://github.com/BartoszJarocki/cv" target="_blank" rel="noopener noreferrer">BartoszJarocki/cv</a> (MIT)</span>
+      <span>Sufal Chhabra · updated <time id="updated" datetime="2026-12-12">12 Dec 2026</time></span>
+    </footer>
+  </div>
+</main>
+<script src="cv.js"></script>
+</body>
+</html>

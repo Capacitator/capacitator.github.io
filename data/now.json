@@ -1,0 +1,34 @@
+{
+  "_readme": "What Sufal is doing right now. Shown by the now.txt app (apps/extras.js). Edit by hand, then change 'updated' (YYYY-MM-DD). Each item: icon = ONE Traditional Chinese character, title, text, and optional 'when' (free text; the string PLACEHOLDER shows as 'date: to be decided'). Chinese twins: where_zh, title_zh, text_zh, when_zh are shown when the site is in Chinese (English is used when one is missing). 'mandarin_tracker_url' is used by the 學中文 app (apps/mandarin.js); while it is PLACEHOLDER the button is disabled and reads 'coming soon'.",
+  "updated": "2026-11-29",
+  "where": "Taichung, Taiwan",
+  "where_zh": "台灣台中",
+  "items": [
+    {
+      "icon": "論",
+      "title": "Finishing my master's",
+      "title_zh": "把碩士念完",
+      "text": "Master's at NCUT (勤益科技大學). The plan is to graduate around Jan–Feb 2027. The degree and I are in a committed relationship now.",
+      "text_zh": "勤益科技大學（NCUT）碩士班。計畫在 2027 年 1 到 2 月左右畢業。我和這個學位現在是穩定交往中。",
+      "when": "graduating around Jan–Feb 2027",
+      "when_zh": "預計 2027 年 1–2 月左右畢業"
+    },
+    {
+      "icon": "學",
+      "title": "Learning Taiwan Mandarin",
+      "title_zh": "學中文（台灣版）",
+      "text": "Around A2. I can order food with confidence and understand the reply with luck.",
+      "text_zh": "大約 A2。點餐的時候靠自信，聽懂對方回什麼的時候靠運氣。",
+      "when": "every day, allegedly",
+      "when_zh": "每天，據說"
+    },
+    {
+      "icon": "網",
+      "title": "Building this site",
+      "title_zh": "蓋這個網站",
+      "text": "One home for everything I make, disguised as a tiny operating system. You are standing in it. Mind the windows.",
+      "text_zh": "把我做的所有東西放在同一個家，還偽裝成一個迷你作業系統。你現在就站在裡面，小心視窗。"
+    }
+  ],
+  "mandarin_tracker_url": "https://capacitator.github.io/mandarin/"
+}

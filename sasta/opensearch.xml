@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Lets a browser add Sasta as a search engine: the typed words go into ?q= on the flight page. -->
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>Sasta flights</ShortName>
+  <Description>Type a trip in Hinglish, Hindi or English. Sasta opens every flight site with it filled in. It does not fetch prices.</Description>
+  <InputEncoding>UTF-8</InputEncoding>
+  <Language>en-IN</Language>
+  <Language>hi-IN</Language>
+  <Developer>Sufal Chhabra</Developer>
+  <Url type="text/html" method="get" template="https://capacitator.github.io/sasta/?q={searchTerms}"/>
+</OpenSearchDescription>
