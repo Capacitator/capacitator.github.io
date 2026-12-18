@@ -1,0 +1,197 @@
+/* Sasti Flight. Copyright (c) 2026 Sufal Chhabra. All rights reserved.
+   Colours, fonts and the hard-shadow window come from the Sufal OS desktop (../css/os.css, ../links.html). */
+:root { --wall:#ffc83d; --ink:#14183a; --win:#fffdf5; --bar:#2a37b8; --note:#ff8fa3; --blue:#8fd6ff; --screen:#b8ffd0;
+  --pixel:"Pixelify Sans","IBM Plex Mono",ui-monospace,monospace;
+  --body:"DM Sans","Noto Sans Devanagari","Kohinoor Devanagari",system-ui,sans-serif;
+  --mono:"IBM Plex Mono","Kohinoor Devanagari",ui-monospace,Menlo,monospace; }
+* { box-sizing:border-box; }
+[hidden] { display:none !important; }
+html { background:var(--wall); }
+body { margin:0; min-height:100vh; padding:22px 14px 48px; color:var(--ink); font:16px/1.55 var(--body);
+  background:radial-gradient(rgba(20,24,58,.13) 1.5px, transparent 1.5px) 0 0/18px 18px; }
+.win { max-width:860px; margin:0 auto; background:var(--win); border:3px solid var(--ink); box-shadow:6px 6px 0 var(--ink); }
+.bar { display:flex; align-items:center; gap:8px; background:var(--bar); color:#fff; border-bottom:3px solid var(--ink); padding:7px 10px; font:700 17px/1 var(--pixel); }
+.bar span { margin-right:auto; }
+.bar a { color:#fff; font:500 12px/1 var(--mono); text-decoration:none; border:2px solid #fff; padding:4px 7px; }
+.bar a:hover { background:#fff; color:var(--bar); }
+.in { padding:22px 18px 18px; }
+h1 { margin:0 0 6px; font:700 40px/1 var(--pixel); }
+h2 { margin:0 0 8px; font:700 22px/1.15 var(--pixel); }
+h3 { margin:16px 0 8px; font:600 12px/1.3 var(--mono); text-transform:uppercase; letter-spacing:.06em; }
+.lead { margin:0 0 18px; max-width:62ch; }
+section { margin-top:28px; padding-top:20px; border-top:3px solid var(--ink); }
+a { color:var(--bar); }
+:focus-visible { outline:3px solid var(--bar); outline-offset:2px; }
+input, select, button { font:inherit; color:inherit; }
+input, select { background:#fff; border:2px solid var(--ink); padding:7px 8px; border-radius:0; min-width:0; }
+
+.ask label { display:block; font:600 12px/1.3 var(--mono); text-transform:uppercase; letter-spacing:.06em; margin-bottom:6px; }
+.ask__row { display:flex; gap:10px; }
+.ask__row input { flex:1; font-size:19px; padding:12px; border-width:3px; box-shadow:3px 3px 0 var(--ink); }
+.btn { display:inline-flex; align-items:center; justify-content:center; gap:6px; cursor:pointer; text-decoration:none; color:var(--ink);
+  background:#fff; border:2px solid var(--ink); box-shadow:3px 3px 0 var(--ink); padding:9px 12px; font:600 14px/1.2 var(--mono); }
+.btn:hover { background:var(--blue); }
+.btn:active { transform:translate(2px,2px); box-shadow:1px 1px 0 var(--ink); }
+.btn--go { background:var(--note); border-width:3px; font:700 20px/1 var(--pixel); padding:0 22px; }
+.btn--go:hover { background:var(--wall); }
+.btn small { font:500 10px/1 var(--mono); background:var(--ink); color:#fff; padding:2px 4px; }
+.btn[aria-disabled="true"] { opacity:.5; pointer-events:none; }
+
+.chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:10px; }
+.chip { font:500 13px/1.3 var(--mono); background:#fff; border:2px solid var(--ink); padding:4px 8px; }
+button.chip { cursor:pointer; }
+button.chip:hover { background:var(--blue); }
+.chip b { font-weight:600; }
+.chip--lang { background:var(--ink); color:var(--screen); }
+.chip--guess { background:var(--wall); }
+.chip--miss { background:var(--note); }
+
+.got { background:var(--screen); border:3px solid var(--ink); padding:14px; margin-top:18px; }
+.got h2 { font-size:18px; }
+.got details { margin-top:10px; }
+summary { cursor:pointer; font:600 13px/1.4 var(--mono); }
+.fix, .fx { display:grid; grid-template-columns:repeat(auto-fill,minmax(170px,1fr)); gap:10px; margin-top:10px; }
+.fix label, .fx label { display:flex; flex-direction:column; gap:3px; font:500 11px/1.3 var(--mono); text-transform:uppercase; letter-spacing:.04em; }
+.fix input, .fix select, .fx input, .fx select { font:400 15px/1.3 var(--body); text-transform:none; letter-spacing:0; }
+
+.note { margin:0 0 12px; max-width:68ch; font-size:15px; }
+.small { font:400 12px/1.5 var(--mono); margin:6px 0 0; }
+.warn { margin:10px 0 0; padding:8px 10px; background:var(--wall); border:2px solid var(--ink); font-size:14px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:10px; }
+.grid .btn { justify-content:space-between; }
+.inline { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-top:12px; font:500 13px/1.4 var(--mono); }
+.rupee { white-space:nowrap; }
+.rupee input { width:130px; }
+
+.scroll { overflow-x:auto; }
+table { border-collapse:collapse; width:100%; font-size:14px; }
+th, td { border:2px solid var(--ink); padding:7px 9px; text-align:left; vertical-align:top; }
+th { background:var(--ink); color:#fff; font:600 12px/1.3 var(--mono); text-transform:uppercase; letter-spacing:.04em; }
+td a { font-weight:500; }
+td.num { font:600 15px/1.3 var(--mono); white-space:nowrap; }
+tr.best td { background:var(--screen); }
+td .code { font:600 13px/1 var(--mono); background:var(--wall); border:1px dashed var(--ink); padding:2px 5px; white-space:nowrap; }
+td .muted, .muted { color:#4a4e6e; font-size:12.5px; }
+
+#cardBox { margin-top:4px; border:2px solid var(--ink); padding:8px 10px; background:#fff; }
+#cardFilter { width:100%; margin:8px 0; }
+.cards { max-height:260px; overflow:auto; display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:2px 12px; }
+.cards label { display:flex; gap:7px; align-items:baseline; font-size:14px; padding:2px 0; }
+.cards label span { color:#4a4e6e; font:400 11px/1 var(--mono); }
+#offersMine, #offersOther, #sellerExtras { margin-top:16px; }
+
+.verdict { margin:14px 0 0; font:600 16px/1.45 var(--mono); }
+.verdict:empty { display:none; }
+.verdict { background:var(--ink); color:var(--screen); padding:12px; }
+.tips { margin:0; padding-left:20px; }
+.tips li { margin-bottom:7px; }
+section > details { border-bottom:2px solid var(--ink); padding:9px 0; }
+section > details p { margin:8px 0 2px; max-width:68ch; }
+.hindi p { font-size:17px; line-height:1.8; }
+footer { margin-top:28px; padding-top:14px; border-top:3px solid var(--ink); font:400 12px/1.6 var(--mono); }
+footer p { margin:0 0 8px; }
+
+@media (max-width:560px) {
+  body { padding:10px 8px 32px; }
+  .in { padding:16px 12px; }
+  h1 { font-size:32px; }
+  .ask__row { flex-direction:column; }
+  .btn--go { padding:12px; }
+  .grid { grid-template-columns:1fr 1fr; }
+}
+
+textarea { width:100%; background:#fff; border:2px solid var(--ink); padding:8px; font:400 13px/1.5 var(--mono); color:var(--ink); border-radius:0; }
+code { font:500 13px/1 var(--mono); background:var(--wall); padding:2px 5px; }
+td.rank { font:700 18px/1 var(--pixel); text-align:center; }
+#foundOut h3 { margin-top:18px; }
+
+/* the answer block and the checked-trip chips */
+.runs { margin-top:16px; }
+.runs > span { font:600 12px/1.3 var(--mono); text-transform:uppercase; letter-spacing:.06em; }
+.runs .chip { background:var(--screen); }
+.answer .verdict { display:flex; flex-direction:column; gap:6px; padding:16px; margin-top:4px; box-shadow:4px 4px 0 var(--bar); }
+.answer .verdict:empty { display:none; }
+.verdict__label { font:600 11px/1 var(--mono); text-transform:uppercase; letter-spacing:.08em; color:#fff; }
+.verdict__price { font:600 27px/1.15 var(--mono); color:var(--wall); white-space:pre-wrap; }
+.verdict__where { font:500 14px/1.45 var(--body); color:#fff; }
+.points { margin-top:14px; max-width:70ch; }
+.points:empty { display:none; }
+.runnote { margin-top:16px; padding:10px 12px; background:#fff; border:2px dashed var(--ink); font-size:14.5px; }
+.runnote p { margin:0 0 6px; max-width:70ch; }
+#foundBox { margin-top:16px; }
+#foundOut details { border-bottom:0; margin-top:10px; }
+#foundBox .inline label { display:flex; align-items:center; gap:6px; }
+#foundOut td .muted { font:400 12.5px/1.4 var(--body); white-space:normal; }
+@media (max-width:560px) { .verdict__price { font-size:20px; } #foundOut th, #foundOut td { padding:6px; } }
+
+/* ---- added 12 Dec 2026: breadcrumb, sub-line under the title, the read-without-JavaScript sections, the two data pages ---- */
+.crumbs { margin:0 0 12px; font:500 12px/1.4 var(--mono); }
+.crumbs a { color:var(--ink); }
+h1 span { display:block; margin-top:9px; max-width:48ch; font:500 14px/1.45 var(--mono); }
+.share { margin-top:12px; }
+.share .small { margin:0; overflow-wrap:anywhere; }
+.steps { margin:0; padding-left:24px; max-width:70ch; }
+.steps li { margin-bottom:8px; }
+.steps li::marker { font:600 14px/1 var(--mono); }
+a.chip { color:var(--ink); text-decoration:none; }
+a.chip:hover { background:var(--blue); }
+.got--still { margin-top:0; }
+.tag { display:inline-block; font:600 10.5px/1 var(--mono); background:var(--ink); color:#fff; padding:3px 5px; white-space:nowrap; vertical-align:1px; }
+.tag--soft { background:var(--wall); color:var(--ink); box-shadow:inset 0 0 0 1px var(--ink); }
+code { overflow-wrap:anywhere; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+li code, td code { line-height:1.75; }
+#link td:first-child code { white-space:nowrap; }
+td.src { font-size:12.5px; overflow-wrap:anywhere; }
+td.num .muted { font:400 12.5px/1.4 var(--body); white-space:normal; min-width:12ch; }
+td.till time { white-space:nowrap; }
+table.stack td.src { min-width:24ch; }
+table + .small, .scroll + .small { margin-top:8px; }
+section > h3:first-of-type { margin-top:14px; }
+tr.grp th { background:var(--blue); color:var(--ink); font:700 16px/1.2 var(--pixel); text-transform:none; letter-spacing:0; scroll-margin-top:8px; }
+tr.grp th span { margin-left:8px; font:500 12px/1.2 var(--mono); }
+tbody.bank { scroll-margin-top:8px; }
+tr.ended td { color:#4a4e6e; background:#f3f1e8; }
+tr.ended td.till time { text-decoration:line-through; }
+.count { font:600 13px/1.4 var(--mono); }
+.count:empty { display:none; }
+nav.chips { margin:0 0 4px; }
+pre { margin:0 0 4px; padding:10px 12px; overflow-x:auto; background:#fff; border:2px solid var(--ink); }
+pre code { background:none; padding:0; font:400 13px/1.6 var(--mono); overflow-wrap:normal; white-space:pre; }
+ol.steps + h3 { margin-top:20px; }
+
+/* wide data tables become stacked rows on a phone, so nothing has to be scrolled sideways */
+@media (max-width:640px) {
+  table.stack, table.stack tbody, table.stack tr, table.stack td { display:block; width:auto; }
+  table.stack thead { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  table.stack tr { border:2px solid var(--ink); margin:0 0 10px; background:#fff; }
+  table.stack tr.best { background:var(--screen); }
+  table.stack td { border:0; border-bottom:1px solid rgba(20,24,58,.2); padding:6px 9px 6px 39%; position:relative; min-height:42px; white-space:normal; }
+  table.stack td::before { content:attr(data-th); position:absolute; left:9px; top:8px; width:calc(39% - 16px); font:600 10.5px/1.3 var(--mono); text-transform:uppercase; letter-spacing:.04em; color:var(--ink); text-decoration:none; }
+  table.stack td:last-child { border-bottom:0; }
+  table.stack td.full { padding-left:9px; }
+  table.stack td.full::before { position:static; display:block; width:auto; margin-bottom:3px; }
+  table.stack td:empty { display:none; }
+  table.stack tbody.bank { margin-top:16px; }
+  table.stack tr.grp { border:0; margin:0 0 8px; background:none; }
+  table.stack tr.grp th { display:block; border:2px solid var(--ink); }
+}
+
+/* above that, the eight-column offer tables have to fit the 860px window: tighter cells, and a pair of codes may wrap at the slash */
+@media (min-width:641px) {
+  table.stack th, table.stack td { padding:6px; }
+  table.stack thead th { font-size:11px; letter-spacing:0; }
+  table.stack td.num { font-size:14px; }
+  table.stack td .code { display:inline-block; white-space:normal; line-height:1.35; font-size:12px; padding:2px 3px; }
+  table.stack td.src { min-width:19ch; }
+}
+
+/* fingers: 44px targets on touch screens. Small things keep their look and get a bigger invisible hit area. */
+@media (pointer:coarse) {
+  .btn, input, select { min-height:44px; }
+  input[type="checkbox"] { min-height:0; width:20px; height:20px; }
+  button.chip, a.chip, .bar a, td > a:only-child { position:relative; }
+  button.chip::after, a.chip::after, .bar a::after, td > a:only-child::after { content:""; position:absolute; left:-2px; right:-2px; top:50%; height:44px; transform:translateY(-50%); }
+  summary { padding:13px 0; margin:-13px 0; }
+  section > details > summary { margin:-9px 0; }
+  .cards label { min-height:44px; align-items:center; }
+}

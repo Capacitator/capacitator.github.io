@@ -1,0 +1,140 @@
+/*
+  Formal CV: /pro/ (English) and /pro/zh/ (Chinese) share this sheet.
+  Layout adapted from Bartosz Jarocki's CV (https://github.com/BartoszJarocki/cv, MIT licence).
+  Colours: Flexoki by Steph Ango (https://stephango.com/flexoki, MIT licence). See docs/FORMAL.md.
+*/
+/* Flexoki light */
+:root{
+  --paper:#FFFCF0; --ui:#F2F0E5; --ui-2:#E6E4D9; --line:#CECDC3;
+  --faint:#878580; --muted:#6F6E69; --body:#403E3C; --ink:#100F0F;
+  --accent:#24837B; --accent-2:#205EA6;
+  --mono:"Geist Mono",ui-monospace,SFMono-Regular,"Roboto Mono",Menlo,Consolas,monospace;
+  --cjk:"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;
+}
+/* Flexoki dark */
+@media (prefers-color-scheme: dark){
+  :root{ --paper:#100F0F; --ui:#1C1B1A; --ui-2:#282726; --line:#403E3C;
+    --faint:#878580; --muted:#B7B5AC; --body:#CECDC3; --ink:#FFFCF0;
+    --accent:#3AA99F; --accent-2:#4385BE; color-scheme:dark }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.5 var(--mono),var(--cjk)}
+main{max-width:calc(42rem + 2rem);margin:0 auto;padding:1rem}
+@media (min-width:768px){ main{padding:4rem 1rem} }
+.cv{display:flex;flex-direction:column;gap:2rem}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+/* breadcrumb: one small line above the header. On wide screens it sits in the page's top padding, so the header stays where it was. */
+.crumbs{display:flex;align-items:center;gap:.375rem;margin:0 0 .75rem;font-size:12px;line-height:16px;color:var(--faint)}
+.crumbs a{color:var(--muted);padding:.875rem .5rem;margin:-.875rem -.5rem;position:relative;z-index:1} /* 44px tall tap area; it reaches a few px into the space above the name, so it stays on top */
+.crumbs a:hover{color:var(--accent)}
+.crumbs a + span + a{padding-left:.625rem;margin-left:-.625rem;padding-right:1.25rem;margin-right:-1.25rem} /* a short middle crumb ("CV"): its tap area runs over the slash after it */
+@media (min-width:768px){ .crumbs{margin:-2rem 0 1rem} }
+
+/* header */
+.head{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.head-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:.375rem}
+h1{font:500 28px/1 var(--mono),var(--cjk);margin:0;letter-spacing:-.01em}
+@media (min-width:640px){ h1{font-size:32px} }
+.tagline{margin:0;max-width:28rem;font-size:14px;line-height:20px;color:var(--body);text-wrap:pretty}
+.loc{margin:0;font-size:12px;line-height:16px;display:flex;align-items:center;gap:.25rem}
+.print-only{display:none}
+.icons{display:flex;flex-wrap:wrap;gap:.25rem;padding-top:.25rem;align-items:center}
+.icon-btn{width:2rem;height:2rem;display:grid;place-items:center;border-radius:.5rem;color:var(--muted)}
+.icon-btn:hover{background:var(--ui);color:var(--accent)}
+svg{width:1rem;height:1rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.loc svg{width:.75rem;height:.75rem}
+/* .lang is the small outlined pill: the language link and the Save as PDF button both use it */
+.lang{margin-left:.5rem;font:500 12px/1 var(--mono),var(--cjk);color:var(--muted);background:none;border:1px solid var(--line);border-radius:.5rem;padding:.4rem .6rem;cursor:pointer;white-space:nowrap}
+.lang:hover{color:var(--accent);border-color:var(--accent)}
+html:not(.js) .js-print{display:none} /* the PDF button needs JavaScript (window.print) */
+.photo{flex:none;width:7rem;height:7rem;border-radius:.75rem;overflow:hidden;background:var(--ui-2);display:grid;place-items:center;font:500 2.5rem/1 var(--mono);color:var(--faint)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:420px){ .photo{width:5rem;height:5rem;font-size:1.8rem} }
+/* narrow screens and touch screens: the two pills take their own line under the icons instead of trailing one by one */
+@media (max-width:420px),(pointer:coarse){
+  .icons::after{content:"";flex-basis:100%;order:1}
+  .lang{order:2}
+  a.lang{margin-left:0}
+}
+/* fingers: 44px targets. Glyphs, pills and text keep their size and place; only the tap area grows. */
+@media (pointer:coarse){
+  .icons{gap:0;margin-left:-.375rem}
+  .icon-btn{width:2.75rem;height:2.75rem}
+  a.lang{margin-left:.375rem}
+  .lang,h3 a,footer a,.extra .row{position:relative}
+  .lang::after,h3 a::after,footer a::after,.extra .row a::after{content:"";position:absolute}
+  .lang::after{inset:0 -.25rem -1.125rem}  /* the pills are the last line of the header: they grow down into the gap */
+  a.lang::after{left:-.5rem}
+  h3 a::after{inset:-.8rem 0}
+  .extra .row{padding:.75rem 0}
+  .extra .row a{position:static;padding:0;margin:0}
+  .extra .row a::after{inset:0}            /* the whole row is the link */
+  footer span:first-child a::after{inset:-1.5rem 0 -.25rem} /* the two footer links sit on neighbouring lines: one grows up, one down */
+  footer span:nth-child(2) a::after{inset:-.25rem 0 -1.5rem}
+}
+
+/* sections */
+section{display:flex;flex-direction:column;gap:.75rem;min-height:0;scroll-margin-top:1rem}
+h2{font:400 14px/1.4 var(--mono),var(--cjk);text-transform:lowercase;color:var(--muted);margin:0}
+.about{margin:0;font-size:14px;line-height:1.6;color:var(--body);text-wrap:pretty}
+.items{display:flex;flex-direction:column;gap:1.5rem}
+.item{display:flex;flex-direction:column;gap:.25rem;min-width:0}
+.item-top{display:flex;align-items:baseline;justify-content:space-between;gap:1rem}
+h3{font:500 14px/1.375 var(--mono),var(--cjk);margin:0;min-width:0}
+h3 a{display:inline-flex;align-items:center;gap:.25rem}
+h3 svg{width:.75rem;height:.75rem;color:var(--muted)}
+.dates{flex:none;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.role{font-size:14px;line-height:1.4;margin:0}
+.desc{margin:.125rem 0 0;font-size:12px;line-height:16px;color:var(--body);text-wrap:pretty}
+.desc a,.row a{text-decoration:underline;text-decoration-color:var(--line);text-decoration-thickness:1px;text-underline-offset:3px}
+.desc a:hover,.row a:hover{text-decoration-color:var(--accent)}
+.tags{margin:.375rem 0 0;font-size:12px;line-height:16px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1rem}
+.card{border:1px solid var(--line);border-radius:.5rem;padding:.75rem;display:flex;flex-direction:column;gap:.25rem;min-width:0}
+.card:hover{border-color:var(--accent)}
+.rows{display:flex;flex-direction:column}
+.row{display:flex;justify-content:space-between;gap:1rem;font-size:14px;padding:.375rem 0;border-top:1px solid var(--ui-2)}
+.row:first-child{border-top:0}
+.row span:last-child{color:var(--muted);font-size:12px;text-align:right}
+.extra .row span:first-child{flex:none} /* link rows: the name stays on one line, the note beside it may wrap */
+.row a{display:inline-block;padding:.375rem 0;margin:-.375rem 0} /* the whole row height is tappable */
+.todo{opacity:.75}
+.todo h3::after{content:" · to be added";font-weight:400;color:var(--accent)}
+.todo .desc{border-left:2px dashed var(--line);padding-left:.5rem}
+.contact{font-size:14px;line-height:1.6;color:var(--body);margin:0}
+.mail{user-select:all;-webkit-user-select:all;color:var(--ink);border-bottom:1px solid var(--accent);overflow-wrap:anywhere}
+.btn{display:inline-flex;align-items:center;gap:.375rem;font:500 12px/1 var(--mono),var(--cjk);border:1px solid var(--line);border-radius:.5rem;padding:.55rem .75rem;margin-top:.5rem}
+.btn:hover{border-color:var(--accent)}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:12px;color:var(--faint);border-top:1px solid var(--ui-2);padding-top:1rem}
+footer a{color:var(--muted)}
+[hidden]{display:none!important}
+
+/* Print: the CV only, on one A4 sheet. Always the light palette, whatever the screen was using. */
+@page{size:A4;margin:12mm 14mm}
+@media print{
+  :root{ --paper:#fff; --ui:#F2F0E5; --ui-2:#E6E4D9; --line:#CECDC3;
+    --faint:#878580; --muted:#6F6E69; --body:#403E3C; --ink:#100F0F;
+    --accent:#24837B; --accent-2:#205EA6; color-scheme:light }
+  body{background:#fff;color:#000;font-size:12px}
+  main{padding:0;max-width:none} .cv{gap:.8rem}
+  .crumbs,.icons,.lang,footer,.btn,.extra{display:none}
+  .print-only{display:flex}
+  .todo{display:none} .item,.card,.row{break-inside:avoid} h2{break-after:avoid}
+  h1{font-size:24px}
+  .photo{width:5.5rem;height:5.5rem}
+  section{gap:.4rem}
+  .tagline,.about,.contact,.role,.row,h2,h3{font-size:12px}
+  .tagline{line-height:17px;max-width:none}
+  .about,.contact{line-height:1.5}
+  .desc,.tags,.dates,.loc,.row span:last-child{font-size:10px;line-height:14px}
+  .tags{margin-top:.125rem}
+  .items{gap:.55rem} .item{gap:.1rem}
+  .grid{gap:.5rem;grid-template-columns:repeat(3,1fr)} .card{padding:.45rem .6rem}
+  .row{padding:.2rem 0}
+  h3 svg{display:none}
+  .mail{border-bottom:0}
+}

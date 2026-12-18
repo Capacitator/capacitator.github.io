@@ -1,0 +1,24 @@
+/* 學中文 app. Everything scoped under .app-mandarin (window body and hover peek). */
+.app-mandarin .os-row { justify-content: space-between; }
+.app-mandarin .md-card { display: flex; flex-direction: column; gap: 4px; background: #fff; }
+.app-mandarin .md-zh { font-size: 2.6rem; line-height: 1.15; font-weight: 700; color: var(--bar); overflow-wrap: anywhere; }
+.app-mandarin .md-py { font: 600 1.05rem/1.3 var(--font-mono); }
+.app-mandarin .md-zy { font-size: .95rem; letter-spacing: .04em; color: rgba(20, 24, 58, .75); }
+.app-mandarin .md-en { font-weight: 700; margin-top: 4px; }
+.app-mandarin .md-note { margin: 2px 0 0; }
+.app-mandarin .md-about { margin: 0; font-size: .92rem; line-height: 1.5; }
+.app-mandarin .md-tracker { display: flex; flex-direction: column; gap: 6px; background: var(--blue); }
+.app-mandarin .md-tracker .os-muted { color: var(--ink); }
+.app-mandarin .md-link { display: flex; }
+
+/* hover peek: same card, smaller */
+.app-mandarin--peek .md-card { padding: 8px; box-shadow: none; }
+.app-mandarin--peek .md-zh { font-size: 1.7rem; }
+.app-mandarin--peek .md-py { font-size: .85rem; }
+.app-mandarin--peek .md-zy { font-size: .78rem; }
+.app-mandarin--peek .md-en { font-size: .85rem; margin-top: 2px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .app-mandarin .md-slot .md-card { animation: md-in .18s ease-out; }
+  @keyframes md-in { from { transform: translateY(5px); opacity: 0; } to { transform: none; opacity: 1; } }
+}

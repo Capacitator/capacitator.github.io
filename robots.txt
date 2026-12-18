@@ -1,0 +1,19 @@
+# Everyone, including search engines and AI assistants, may read this site.
+User-agent: *
+Allow: /
+
+# AI crawlers named explicitly so nobody wonders.
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://capacitator.github.io/sitemap.xml
+Sitemap: https://capacitator.github.io/taiwan-tools/sitemap.xml

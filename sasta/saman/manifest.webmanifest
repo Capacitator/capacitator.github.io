@@ -1,0 +1,24 @@
+{
+  "name": "Sasta saman",
+  "short_name": "Sasta saman",
+  "description": "Grocery and shopping price compare for India. Type the prices you see and get the cheapest per kg, litre or piece. Your price list stays on this phone.",
+  "id": "/sasta/saman/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFFCF0",
+  "theme_color": "#FFFCF0",
+  "lang": "en-IN",
+  "dir": "ltr",
+  "categories": ["shopping", "food", "utilities"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Meri list", "short_name": "Meri list", "url": "./#list", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Atta 5 kg", "short_name": "Atta", "url": "./?q=atta+5+kg", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] }
+  ]
+}

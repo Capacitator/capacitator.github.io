@@ -1,0 +1,28 @@
+{
+  "runs": [
+    {
+      "title": "Taipei to Delhi, 15 Feb to 7 Mar 2027",
+      "q": "taipei to delhi 15 feb return 7 mar",
+      "from": "TPE", "to": "DEL", "depart": "2027-02-15", "ret": "2027-03-07",
+      "checked": "2026-12-10",
+      "prices": [
+        "Skyscanner | Taiwan | TWD | 13301 | Two one-way tickets: Vietjet out (20h35, night in Ho Chi Minh) and Vietnam Airlines back",
+        "Skyscanner | US | USD | 408 | Two one-way tickets: Vietjet out and Vietnam Airlines back",
+        "Skyscanner | India | INR | 41723 | Two one-way tickets: Vietjet out and Vietnam Airlines back",
+        "Skyscanner | Taiwan | TWD | 13954 | One return ticket, Vietnam Airlines both ways (11h05 out through Hanoi)",
+        "Skyscanner | India | INR | 39086 | One return ticket, Vietnam Airlines both ways",
+        "Skyscanner | US | USD | 423 | One return ticket, Vietnam Airlines both ways",
+        "Skyscanner | Taiwan | TWD | 16662 | Two one-way tickets, Vietnam Airlines both ways",
+        "Skyscanner | Taiwan | TWD | 21932 | One return ticket, EVA Air and Air India (11h20 out through Bangkok)",
+        "Skyscanner | India | INR | 61210 | One return ticket, EVA Air and Air India",
+        "Skyscanner | US | USD | 669 | One return ticket, EVA Air and Air India"
+      ],
+      "pick": "Better value than the cheapest: the Vietnam Airlines return ticket. It costs NT$653 more than the cheapest pair, the flight out is nine hours shorter, and both legs sit on one booking.",
+      "unchecked": [
+        "What baggage each fare includes. Vietjet usually charges extra for a checked bag.",
+        "Which seller each Skyscanner price comes from.",
+        "Google Flights and the Indian booking sites for the flight back."
+      ]
+    }
+  ]
+}

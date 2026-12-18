@@ -1,0 +1,161 @@
+/* memories app. Every selector is scoped under .app-memories (window body, peek card, and the
+   lightbox overlay, which is appended to <body> with the same class). See docs/MEMORIES.md. */
+
+.app-memories p { margin: 0; }
+.app-memories .mem-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---------- lock screen ---------- */
+.app-memories .mem-lock { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.app-memories .mem-lock__glyph {
+  width: 72px; height: 72px; display: grid; place-items: center;
+  font-size: 2.4rem; font-weight: 700; line-height: 1;
+  background: var(--note); border: 2px solid var(--ink); border-radius: 14px; box-shadow: var(--shadow-sm);
+}
+.app-memories .mem-lock__status { min-height: 1.3em; }
+.app-memories .mem-lock__truth { display: flex; flex-direction: column; gap: 6px; font-size: .85rem; background: #fff7d6; }
+.app-memories .mem-lock__truth strong { font: 700 .75rem var(--font-mono); letter-spacing: .06em; text-transform: uppercase; }
+
+/* ---------- demo banner ---------- */
+.app-memories .mem-demo {
+  display: flex; gap: 10px; align-items: center; justify-content: space-between; flex-wrap: wrap;
+  padding: 8px 10px; border: 2px dashed var(--ink);
+  background: repeating-linear-gradient(135deg, #fff 0 10px, #ffe9ee 10px 20px);
+  font: 500 .78rem/1.4 var(--font-mono);
+}
+.app-memories .mem-demo__text { flex: 1 1 200px; min-width: 0; }
+
+/* ---------- placeholder media ---------- */
+.app-memories .mem-media {
+  position: relative; display: block; width: 100%; aspect-ratio: 4 / 3; overflow: hidden;
+  background-color: var(--blue); border-bottom: 2px solid var(--ink);
+}
+.app-memories .mem-pat-0 { background-color: var(--blue); background-image: radial-gradient(rgba(20, 24, 58, .28) 2px, transparent 2px); background-size: 12px 12px; }
+.app-memories .mem-pat-1 { background-color: #ffe27a; background-image: repeating-linear-gradient(45deg, rgba(20, 24, 58, .16) 0 4px, transparent 4px 12px); }
+.app-memories .mem-pat-2 { background-color: var(--note); background-image: linear-gradient(rgba(20, 24, 58, .16) 2px, transparent 2px), linear-gradient(90deg, rgba(20, 24, 58, .16) 2px, transparent 2px); background-size: 14px 14px; }
+.app-memories .mem-pat-3 { background-color: var(--screen); background-image: repeating-linear-gradient(-45deg, rgba(20, 24, 58, .14) 0 2px, transparent 2px 9px), repeating-linear-gradient(45deg, rgba(20, 24, 58, .14) 0 2px, transparent 2px 9px); }
+.app-memories .mem-media--note { background-color: var(--win); background-image: repeating-linear-gradient(transparent 0 15px, rgba(42, 55, 184, .3) 15px 17px); }
+.app-memories .mem-media img, .app-memories .mem-media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.app-memories .mem-media--big img, .app-memories .mem-media--big video { object-fit: contain; background: var(--ink); }
+.app-memories .mem-media__type {
+  position: absolute; left: 6px; bottom: 6px;
+  font: 600 .62rem/1.3 var(--font-mono); letter-spacing: .06em; text-transform: uppercase;
+  background: var(--ink); color: var(--win); padding: 1px 6px;
+}
+.app-memories .mem-media__none {
+  position: absolute; inset: 0; display: grid; place-items: center; text-align: center; padding: 12px;
+  font: 600 .8rem var(--font-mono);
+}
+.app-memories .mem-media__none::before { content: ""; position: absolute; }
+
+/* ---------- on this day ---------- */
+.app-memories .mem-otd { background: var(--ink); color: var(--win); padding: 10px; display: flex; flex-direction: column; gap: 8px; }
+.app-memories .mem-otd__h { color: var(--wall); font-size: 1.05rem; }
+.app-memories .mem-otd__sub { font: 500 .76rem/1.4 var(--font-mono); color: var(--screen); }
+.app-memories .mem-otd .os-muted { color: rgba(255, 253, 245, .75); }
+.app-memories .mem-otd__strip { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 2px; }
+.app-memories .mem-otd__item {
+  flex: 0 0 auto; width: min(240px, 100%); display: flex; align-items: stretch; gap: 0; padding: 0;
+  background: var(--win); color: var(--ink); border: 2px solid var(--win); cursor: pointer; text-align: left;
+}
+.app-memories .mem-otd__item .mem-media { width: 72px; flex: none; aspect-ratio: auto; min-height: 60px; border-bottom: 0; border-right: 2px solid var(--ink); }
+.app-memories .mem-otd__item .mem-media__type { display: none; }
+.app-memories .mem-otd__txt { display: flex; flex-direction: column; justify-content: center; gap: 2px; padding: 6px 8px; min-width: 0; font-size: .8rem; line-height: 1.3; }
+.app-memories .mem-otd__txt .os-muted { color: rgba(20, 24, 58, .68); font: 500 .68rem var(--font-mono); }
+.app-memories .mem-otd__item:hover, .app-memories .mem-otd__item:focus-visible { border-color: var(--wall); background: #fff; }
+.app-memories .mem-otd :focus-visible { outline-color: var(--wall); }
+
+/* ---------- filters ---------- */
+.app-memories .mem-filter { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; align-items: center; }
+/* 16px by default: iOS Safari zooms the page when a focused control is smaller. Shrunk on desktop only (below). */
+.app-memories .mem-filter__sel { font-size: 1rem; padding: 6px 4px; }
+@media (min-width: 761px) { .app-memories .mem-filter__sel { font-size: .78rem; } }
+.app-memories .mem-filter .os-btn { justify-self: start; }
+.app-memories .mem-filter__count { grid-column: 2 / -1; text-align: right; font-family: var(--font-mono); }
+
+/* ---------- albums ---------- */
+.app-memories .mem-albumbox { border: 2px solid var(--ink); background: #fff; padding: 0 10px; }
+.app-memories .mem-albumbox > summary { cursor: pointer; padding: 7px 0; font: 700 .8rem var(--font-mono); }
+.app-memories .mem-albumbox[open] { padding-bottom: 10px; }
+.app-memories .mem-albums { list-style: none; margin: 0 0 8px; padding: 0; display: flex; flex-direction: column; }
+.app-memories .mem-album { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 6px 0; border-top: 2px dotted rgba(20, 24, 58, .3); }
+.app-memories .mem-album__name { flex: 1 1 110px; min-width: 0; text-align: left; background: none; border: 0; padding: 2px 4px; cursor: pointer; font-size: .88rem; }
+.app-memories .mem-album__name:hover { background: var(--wall); }
+.app-memories .mem-album.is-on .mem-album__name { background: var(--ink); color: var(--win); }
+.app-memories .mem-album.is-on .mem-album__name .os-muted { color: inherit; }
+
+/* ---------- timeline ---------- */
+.app-memories .mem-timeline { display: flex; flex-direction: column; gap: 8px; }
+.app-memories .mem-year { color: var(--bar); font-size: 1.5rem; border-bottom: 2px solid var(--ink); padding-bottom: 2px; margin-top: 4px; }
+.app-memories .mem-month { margin: 0; font: 600 .72rem var(--font-mono); letter-spacing: .08em; text-transform: uppercase; }
+.app-memories .mem-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 10px; }
+.app-memories .mem-tile {
+  position: relative; display: flex; flex-direction: column; min-width: 0; padding: 0;
+  background: #fff; color: var(--ink); border: 2px solid var(--ink); box-shadow: var(--shadow-sm);
+  cursor: pointer; text-align: left;
+}
+.app-memories .mem-tile:hover, .app-memories .mem-tile:focus-visible { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--ink); }
+.app-memories .mem-tile:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+.app-memories .mem-tile__day {
+  position: absolute; top: 6px; left: 6px; min-width: 26px; text-align: center;
+  font: 700 .82rem/1.4 var(--font-mono); background: var(--win); border: 2px solid var(--ink); padding: 0 4px;
+}
+.app-memories .mem-tile__lock {
+  position: absolute; top: 6px; right: 6px; width: 24px; height: 24px; display: grid; place-items: center;
+  font-size: .8rem; font-weight: 700; background: var(--note); border: 2px solid var(--ink); border-radius: 50%;
+}
+.app-memories .mem-tile__cap { display: flex; flex-direction: column; gap: 2px; padding: 6px 8px 8px; min-width: 0; }
+.app-memories .mem-tile__title { font-size: .8rem; font-weight: 700; line-height: 1.25; }
+.app-memories .mem-tile__place { font-size: .7rem; color: rgba(20, 24, 58, .68); }
+.app-memories .mem-foot { font-family: var(--font-mono); font-size: .7rem; }
+
+/* ---------- lightbox (on <body>) ---------- */
+.app-memories.mem-lb {
+  position: fixed; inset: 0; z-index: 9700;
+  display: flex; align-items: center; justify-content: center; padding: 12px;
+  background: rgba(20, 24, 58, .82);
+  overflow-y: auto; overscroll-behavior: contain;
+}
+.app-memories .mem-lb__panel {
+  width: min(560px, 100%); max-height: 100%; overflow-y: auto; margin: auto;
+  display: flex; flex-direction: column; gap: 10px;
+  background: var(--win); color: var(--ink); border: 2px solid var(--ink); box-shadow: 8px 8px 0 var(--wall);
+  padding: 0 12px 12px; font-size: .9rem; overflow-wrap: anywhere; outline: none;
+}
+.app-memories .mem-lb__bar {
+  position: sticky; top: 0; z-index: 1; margin: 0 -12px; padding: 5px 8px 5px 10px;
+  display: flex; align-items: center; gap: 8px; background: var(--bar); color: #fff;
+}
+.app-memories .mem-lb__bar :focus-visible { outline-color: var(--wall); }
+.app-memories .mem-lb__count { flex: 1; font: 700 .9rem var(--font-pixel); }
+.app-memories .mem-lb__stage .mem-media { border: 2px solid var(--ink); aspect-ratio: 16 / 10; max-height: 46vh; }
+.app-memories .mem-lb__meta { display: flex; flex-direction: column; gap: 6px; }
+.app-memories .mem-lb__row { display: flex; gap: 10px; align-items: baseline; }
+.app-memories .mem-lb__k { flex: 0 0 52px; font: 600 .66rem var(--font-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--bar); }
+.app-memories .mem-lb__v { min-width: 0; }
+.app-memories .mem-lb__note { border-left: 4px solid var(--note); padding: 2px 0 2px 10px; }
+.app-memories .mem-lb__nav { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.app-memories .mem-lb__keys { text-align: center; font-family: var(--font-mono); font-size: .68rem; }
+
+/* ---------- peek card ---------- */
+.app-memories .mem-peek { display: flex; align-items: center; gap: 8px; }
+.app-memories .mem-peek__glyph { width: 34px; height: 34px; flex: none; display: grid; place-items: center; font-weight: 700; background: var(--note); border: 2px solid var(--ink); border-radius: 8px; }
+.app-memories .mem-peek__otd { font: 500 .72rem/1.4 var(--font-mono); background: var(--ink); color: var(--screen); padding: 5px 7px; }
+
+/* ---------- small screens ---------- */
+/* phones: filters stack so the 16px selects fit; album names get a taller tap target */
+@media (max-width: 760px) {
+  .app-memories .mem-filter { grid-template-columns: minmax(0, 1fr); }
+  .app-memories .mem-filter__count { grid-column: auto; text-align: left; }
+  .app-memories .mem-album__name { padding: 9px 4px; }
+}
+@media (max-width: 420px) {
+  .app-memories .mem-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .app-memories .mem-lb__keys { display: none; }
+  .app-memories.mem-lb { padding: 8px; align-items: flex-start; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .app-memories .mem-tile { transition: transform .12s ease, box-shadow .12s ease; }
+  .app-memories .mem-lb__panel { animation: mem-pop .16s ease-out; }
+  @keyframes mem-pop { from { transform: translateY(8px) scale(.97); opacity: 0; } to { transform: none; opacity: 1; } }
+}

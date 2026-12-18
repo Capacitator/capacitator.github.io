@@ -1,0 +1,17 @@
+/* writing.txt. Everything scoped under .app-writing */
+.app-writing .wr-intro { margin: 0; }
+.app-writing .wr-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.app-writing .wr-chip[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.app-writing .wr-list { display: flex; flex-direction: column; gap: 16px; }
+.app-writing .wr-post { display: flex; flex-direction: column; gap: 8px; background: #fff; }
+.app-writing .wr-meta { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.app-writing .wr-date { font: 500 .75rem var(--font-mono); }
+.app-writing .wr-title { margin: 0; font: 700 1.25rem/1.2 var(--font-pixel), var(--font-cjk); }
+.app-writing .wr-body { font: 400 1rem/1.7 var(--font-body), var(--font-cjk); overflow-wrap: anywhere; position: relative; }
+.app-writing .wr-body p { margin: 0 0 .7em; }
+.app-writing .wr-body blockquote { margin: 0 0 .9em; padding-left: 12px; border-left: 3px solid var(--ink); }
+.app-writing .wr-body blockquote p { margin-bottom: .2em; }
+.app-writing .wr-body img { max-width: 100%; height: auto; border: 2px solid var(--ink); }
+.app-writing .wr-body pre { white-space: pre-wrap; font: inherit; margin: 0 0 .7em; }
+.app-writing .wr-body.is-clipped { max-height: 15em; overflow: hidden; }
+.app-writing .wr-body.is-clipped::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 4em; background: linear-gradient(transparent, #fff); }

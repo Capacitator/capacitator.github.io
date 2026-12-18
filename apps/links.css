@@ -1,0 +1,28 @@
+/* links.url. Everything scoped under .app-links */
+.app-links p { margin: 0; }
+.app-links .lk-btn {
+  width: 100%; justify-content: flex-start; gap: 12px;
+  padding: 10px 12px; min-height: 58px; text-align: left;
+  box-shadow: var(--shadow-sm);
+}
+.app-links .lk-badge {
+  flex: none; width: 36px; height: 36px;
+  display: grid; place-items: center;
+  font: 700 1.2rem var(--font-pixel);
+  background: var(--blue); border: 2px solid var(--ink); border-radius: 9px;
+}
+.app-links .os-list > li:nth-child(4n+2) .lk-badge { background: var(--note); }
+.app-links .os-list > li:nth-child(4n+3) .lk-badge { background: var(--wall); }
+.app-links .os-list > li:nth-child(4n+4) .lk-badge { background: var(--screen); }
+.app-links .lk-btn[disabled] { box-shadow: none; }
+.app-links .lk-btn[disabled] .lk-badge { background: transparent; border-style: dashed; }
+.app-links .lk-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.app-links .lk-text strong { font-size: 1rem; }
+.app-links .lk-text .os-muted { font: 400 .78rem/1.3 var(--font-body); }
+.app-links .lk-go { flex: none; font-size: 1.1rem; }
+.app-links .lk-share { display: flex; flex-direction: column; gap: 8px; background: var(--win); }
+.app-links .lk-url {
+  font: 500 .8rem var(--font-mono); overflow-wrap: anywhere;
+  background: #fff; border: 2px dashed var(--ink); padding: 6px 8px;
+}
+.app-links--peek .lk-chips { gap: 5px; }

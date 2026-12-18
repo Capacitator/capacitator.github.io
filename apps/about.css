@@ -1,0 +1,156 @@
+/* about.txt styles. Everything is scoped under .app-about (window body and hover card). */
+
+.app-about .ab-label {
+  display: block;
+  font: 600 .66rem var(--font-mono);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  opacity: .7;
+}
+.app-about .ab-todo { color: rgba(20, 24, 58, .68); font-style: italic; }
+.app-about p { margin: 0; }
+
+/* ---------- tabs ---------- */
+.app-about .ab-tabs {
+  display: flex;
+  gap: 6px;
+  border-bottom: 2px solid var(--ink);
+  padding: 0 2px;
+}
+.app-about .ab-tab {
+  font: 700 .8rem var(--font-mono);
+  background: transparent;
+  border: 2px solid var(--ink);
+  border-bottom: 0;
+  padding: 7px 12px;
+  cursor: pointer;
+  position: relative;
+  top: 0;
+  opacity: .65;
+}
+.app-about .ab-tab:hover { opacity: 1; background: #fff; }
+.app-about .ab-tab[aria-selected="true"] {
+  background: var(--wall);
+  opacity: 1;
+  box-shadow: 0 2px 0 var(--wall);   /* covers the tab bar line so the tab looks attached */
+}
+.app-about .ab-tab:focus-visible { outline-offset: -5px; }
+.app-about .ab-panel { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.app-about .ab-panel:focus-visible { outline-offset: 4px; }
+
+/* ---------- about me ---------- */
+.app-about .ab-head { display: flex; gap: 14px; align-items: flex-start; }
+.app-about .ab-head__text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.app-about .ab-oneliner { font-weight: 500; line-height: 1.35; }
+
+.app-about .ab-photo {
+  flex: none;
+  width: 108px;
+  aspect-ratio: 4 / 5;
+  border: 2px solid var(--ink);
+  box-shadow: var(--shadow-sm);
+  background: #fff;
+  overflow: hidden;
+  transform: rotate(-2deg);
+}
+.app-about .ab-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.app-about .ab-photo.is-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  background-color: var(--blue);
+  background-image: repeating-linear-gradient(135deg, rgba(255, 255, 255, .45) 0 8px, transparent 8px 16px);
+}
+.app-about .ab-photo__glyph { font-size: 2.6rem; line-height: 1; font-weight: 700; }
+.app-about .ab-photo__cap {
+  font: 600 .58rem var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  text-align: center;
+  background: var(--win);
+  border: 2px solid var(--ink);
+  padding: 1px 5px;
+}
+
+.app-about .ab-facts { margin: 2px 0 0; display: flex; flex-direction: column; gap: 3px; }
+.app-about .ab-facts > div { display: flex; gap: 8px; align-items: baseline; font-size: .84rem; line-height: 1.35; }
+.app-about .ab-facts dt {
+  flex: none;
+  width: 6.6em;
+  white-space: nowrap;
+  font: 600 .66rem var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  opacity: .7;
+}
+.app-about .ab-facts dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+
+.app-about .ab-bio { display: flex; flex-direction: column; gap: 9px; font-size: .95rem; line-height: 1.5; }
+.app-about .ab-bio p:first-child::first-letter { font: 700 1.5em var(--font-pixel); color: var(--bar); }
+.app-about .ab-wants { display: flex; flex-direction: column; gap: 6px; }
+.app-about .ab-signoff { border-top: 2px dashed rgba(20, 24, 58, .3); padding-top: 8px; }
+
+/* ---------- counter ---------- */
+.app-about .ab-counter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+  min-height: 0;
+  padding: 9px 12px;
+  font-size: .9rem;
+}
+.app-about .ab-counter strong { font: 700 1.5rem/1 var(--font-mono); color: var(--wall); }
+.app-about .ab-counter small { font: 500 .68rem var(--font-mono); text-transform: uppercase; letter-spacing: .06em; opacity: .75; }
+.app-about .ab-counter__note { flex-basis: 100%; text-transform: none; letter-spacing: 0; }
+
+/* ---------- timeline ---------- */
+.app-about .ab-tl {
+  list-style: none;
+  margin: 0;
+  padding: 2px 0 2px 26px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.app-about .ab-tl::before {   /* the vertical line */
+  content: "";
+  position: absolute;
+  left: 8px; top: 8px; bottom: 8px;
+  width: 2px;
+  background: var(--ink);
+}
+.app-about .ab-tl__item { position: relative; display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.app-about .ab-tl__dot {
+  position: absolute;
+  left: -24px; top: 4px;
+  width: 14px; height: 14px;
+  background: var(--wall);
+  border: 2px solid var(--ink);
+}
+.app-about .ab-tl__when { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.app-about .ab-tl__title { font-size: 1rem; line-height: 1.3; }
+.app-about .ab-tl__note { font-size: .88rem; line-height: 1.4; overflow-wrap: anywhere; }
+.app-about .ab-tl__item.is-latest .ab-tl__dot { background: var(--note); }
+.app-about .ab-tl__item.is-planned .ab-tl__dot { background: var(--win); border-style: dashed; }
+.app-about .ab-tl__item.is-planned .ab-tl__title { opacity: .8; }
+.app-about .ab-tl__item.has-gap .ab-tl__dot { background: var(--win); }
+
+/* ---------- hover card ---------- */
+.app-about--peek { min-height: 78px; }
+.app-about--peek strong { display: block; font-size: .9rem; line-height: 1.35; }
+.app-about--peek .ab-peek-last { display: block; margin-top: 6px; }
+
+@media (max-width: 400px) {
+  .app-about .ab-photo { width: 84px; }
+  .app-about .ab-photo__glyph { font-size: 2rem; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .app-about .ab-tab { transition: background-color .12s ease, opacity .12s ease; }
+  .app-about .ab-tl__item.is-latest .ab-tl__dot { animation: ab-blink 1.6s steps(2, jump-none) infinite; }
+  @keyframes ab-blink { from { background: var(--note); } to { background: var(--wall); } }
+}

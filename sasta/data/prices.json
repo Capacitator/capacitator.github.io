@@ -1,0 +1,89 @@
+{
+  "_about": "Flight prices already read, shown on /sasta/ with no clicking. Each trip is one table. Rows come from reading the site by hand in a browser ('read_by': 'hand') or from tools/fetch_prices.py ('read_by': 'serpapi'). Never type a price that was not seen on the site. Delete trips once their dates have passed.",
+  "updated": "2026-12-18",
+  "trips": [
+    {
+      "id": "tpe-ktm-jan",
+      "title": "Taipei → Kathmandu, mid-January 2027",
+      "from": "TPE", "to": "KTM",
+      "dates": ["2027-01-13", "2027-01-14", "2027-01-15"],
+      "adults": 1, "cabin": "economy", "oneway": true,
+      "read": "2026-12-18", "read_by": "hand", "source": "Google Flights (India edition)", "currency": "INR",
+      "auto": { "from": "TPE", "to": "KTM", "dates": ["2027-01-12", "2027-01-13", "2027-01-14", "2027-01-15", "2027-01-16"] },
+      "rows": [
+        { "date": "2027-01-15", "what": "AirAsia + Batik Air via Kuala Lumpur", "price": 31660, "note": "cheapest, but self-transfer: two tickets, you carry the risk" },
+        { "date": "2027-01-15", "what": "Air China, 2 stops, 22h", "price": 33671, "note": "airport change" },
+        { "date": "2027-01-13", "what": "EVA + SriLankan, 2 stops (SIN, CMB), 28h", "price": 34301, "note": "arrives 14 Jan" },
+        { "date": "2027-01-13", "what": "THAI via Bangkok, 1 stop, 11h45, 13:55 → 23:25", "price": 34647, "note": "best simple option, one ticket", "best": true },
+        { "date": "2027-01-15", "what": "China Southern via Guangzhou, 9h15", "price": 37718, "note": "fastest of the cheaper ones" },
+        { "date": "2027-01-14", "what": "THAI via Bangkok, 18:50, 12h30 layover", "price": 37790, "note": "arrives next day" },
+        { "date": "2027-01-15", "what": "THAI via Bangkok (same flight as 13 Jan)", "price": 44525, "note": "Google called this price high" }
+      ]
+    },
+    {
+      "id": "ktm-plans-jan",
+      "title": "Cheapest way to Kathmandu in January, any route (two tickets)",
+      "from": "TPE", "to": "KTM",
+      "read": "2026-12-18", "read_by": "hand", "source": "Google Flights, each leg read separately", "currency": "INR",
+      "rows": [
+        { "date": "2027-01-07 / 12", "what": "TPE → Kuala Lumpur (from ₹10,766) + KUL → KTM 12 Jan (from ₹14,168)", "price": 24934, "note": "about ₹25,000 to ₹26,800 depending on the day", "best": true },
+        { "date": "2027-01-11 / 12", "what": "TPE → Kolkata (₹17,950 to ₹19,183) + Kolkata → KTM, Air India via Delhi (₹11,103)", "price": 29053, "note": "up to about ₹30,300" },
+        { "date": "2027-01-09", "what": "One ticket TPE → KTM, Batik Air via KUL, 16h40 layover", "price": 29582, "note": "up to ₹33,027" },
+        { "date": "2027-01-08 / 11", "what": "TPE → Bangkok, Thai Vietjet (₹9,683) + Bangkok → KTM, THAI (₹22,102)", "price": 31785 },
+        { "date": "2027-01-08 / 11", "what": "TPE → Ho Chi Minh City, Vietjet (₹8,533) + HCMC → KTM (₹24,163)", "price": 32696 },
+        { "date": "", "what": "Also checked, more expensive: via Hanoi ₹33.1k, Delhi ₹34k+, Kaohsiung start ₹34.3k, Singapore ₹36.4k, Hong Kong ₹39.7k, Colombo ₹43.9k, Dhaka ₹46.7k", "price": null }
+      ]
+    },
+    {
+      "id": "ktm-plans-feb",
+      "title": "Taipei → Kathmandu, mid-February 2027, any route",
+      "from": "TPE", "to": "KTM",
+      "read": "2026-12-18", "read_by": "hand", "source": "Google Flights; the Kolkata → Kathmandu train/bus is an estimate from Cleartrip, not a live fare", "currency": "INR",
+      "rows": [
+        { "date": "2027-02-12", "what": "TPE → Kolkata ₹14,001 + train/bus Kolkata → Kathmandu (about ₹1,700, 20 to 28 hours)", "price": 15700, "note": "about; the ground part is an estimate", "best": true },
+        { "date": "2027-02-12 / 14", "what": "TPE → Kolkata + Kolkata → KTM flight (₹12,204)", "price": 26205 },
+        { "date": "2027-02-12 / 14", "what": "TPE → Kuala Lumpur ₹10,674 + KUL → KTM ₹16,924", "price": 27598 },
+        { "date": "2027-02-12 / 14", "what": "TPE → Delhi ₹23,779 + DEL → KTM ₹7,129", "price": 30908 },
+        { "date": "", "what": "TPE → Jakarta ₹12,874 + CGK → KTM ₹19,774", "price": 32648 },
+        { "date": "2027-02-12", "what": "Direct one ticket TPE → KTM", "price": 35196 },
+        { "date": "", "what": "TPE → Manila ₹5,597 + MNL → KTM ₹30,623", "price": 36220 },
+        { "date": "", "what": "TPE → Dubai ₹20,644 + DXB → KTM ₹15,783", "price": 36427 }
+      ]
+    },
+    {
+      "id": "tpe-ccu-feb",
+      "title": "Taipei → Kolkata, February 2027, by day",
+      "from": "TPE", "to": "CCU",
+      "adults": 1, "cabin": "economy", "oneway": true,
+      "read": "2026-12-18", "read_by": "hand", "source": "Google Flights (India edition)", "currency": "INR",
+      "auto": { "from": "TPE", "to": "CCU", "dates": ["2027-02-08", "2027-02-09", "2027-02-10", "2027-02-11", "2027-02-12", "2027-02-13", "2027-02-14"] },
+      "rows": [
+        { "date": "2027-02-08", "what": "cheapest that day", "price": 24863 },
+        { "date": "2027-02-09", "what": "cheapest that day", "price": 25329 },
+        { "date": "2027-02-10", "what": "cheapest that day", "price": 19708 },
+        { "date": "2027-02-11", "what": "cheapest that day", "price": 19771 },
+        { "date": "2027-02-12", "what": "cheapest that day", "price": 14001, "best": true },
+        { "date": "2027-02-13", "what": "cheapest that day", "price": 24094 },
+        { "date": "2027-02-14", "what": "cheapest that day", "price": 15562 }
+      ]
+    },
+    {
+      "id": "legs-jan",
+      "title": "Single legs read for the January plans",
+      "from": "", "to": "",
+      "read": "2026-12-18", "read_by": "hand", "source": "Google Flights (India edition)", "currency": "INR",
+      "rows": [
+        { "date": "2027-01-15", "what": "Raipur → Lucknow, IndiGo (then bus/train to the Nepal border)", "price": 5840 },
+        { "date": "2027-01-13", "what": "Kolkata → Raipur, IndiGo", "price": 6079 },
+        { "date": "2027-01-08", "what": "TPE → Ho Chi Minh City, Vietjet non-stop", "price": 8533 },
+        { "date": "2027-01-08", "what": "TPE → Bangkok, Thai Vietjet non-stop", "price": 9683 },
+        { "date": "2027-01-15", "what": "Raipur → Kathmandu, Air India via Delhi", "price": 10051 },
+        { "date": "2027-01-14", "what": "Kolkata → Kathmandu, Air India Express via Delhi", "price": 11119 },
+        { "date": "2027-01-11", "what": "Bangkok → Kolkata, Thai Vietjet non-stop", "price": 14886 },
+        { "date": "2027-01-11", "what": "HCMC → Kolkata, Thai AirAsia via Bangkok", "price": 19167 },
+        { "date": "2027-01-11", "what": "TPE → Kolkata, AirAsia via KUL (15h layover)", "price": 19183, "note": "5 Jan: ₹41,082" },
+        { "date": "2027-01-11", "what": "HCMC → Delhi, Vietjet non-stop", "price": 25081 }
+      ]
+    }
+  ]
+}
